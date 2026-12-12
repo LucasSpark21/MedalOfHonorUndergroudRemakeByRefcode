@@ -2,11 +2,13 @@
 dist/
 
 # Temporary files and MOHRadiant's backup / q3map
-map_sources/*.bak
-map_sources/*.lin
-map_sources/*.prt
-map_sources/*.srf
-map_sources/*autosave*
+/map_sources/*/*.bsp
+/map_sources/*/*.prt
+/map_sources/*/*.lin
+/map_sources/*/*.srf
+/map_sources/*/*.vis
+/map_sources/*/Builder.bat
+/map_sources/*/*autosave*
 
 # Excel
 *Releases.xlsx
