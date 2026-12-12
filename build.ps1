@@ -1,5 +1,17 @@
-# Ce script ne sert qu'uniquement à créer les archives pk3
-# Utilise l'outil mohbuilder pour compiler les .map en .bsp
+<#
+.SYNOPSIS
+    Ce script ne sert qu'uniquement à créer les archives pk3.
+.DESCRIPTION
+    Utilise l'outil mohbuilder pour compiler les .map en .bsp et génère les archives.
+.PARAMETER Version
+    Numéro de version de release à ajouter en suffixe (ex: v1.0.0).
+#>
+[CmdletBinding()]
+param (
+    [Parameter(Mandatory = $false)]
+    [string]$Version = ""
+)
+
 $Languages = @("fr-FR", "en-US")
 $ModName = "zzz_monmod"
 
@@ -54,13 +66,13 @@ foreach ($Lang in $Languages) {
             $Content = $Content.Replace("[$Key]", $SafeValue)
         }
 
-        # Maintenant $DestFile est un chemin complet (D:\Jeux\...\temp_fr-FR\maps\...)
         [System.IO.File]::WriteAllText($DestFile, $Content, $AnsiEncoding)
     }
 
-    # 5. Créer le .pk3
-    $ZipPath = Join-Path $DistDir "${ModName}_${Lang}.zip"
-    $Pk3Path = Join-Path $DistDir "${ModName}_${Lang}.pk3"
+    # 5. Créer le .pk3 (avec gestion du suffixe de version si présent)
+    $VersionSuffix = if (-not [string]::IsNullOrEmpty($Version)) { "_$Version" } else { "" }
+    $ZipPath = Join-Path $DistDir "${ModName}_${Lang}${VersionSuffix}.zip"
+    $Pk3Path = Join-Path $DistDir "${ModName}_${Lang}${VersionSuffix}.pk3"
     
     Compress-Archive -Path "$TempBuild\*" -DestinationPath $ZipPath -Force
     Move-Item -Path $ZipPath -Destination $Pk3Path -Force
