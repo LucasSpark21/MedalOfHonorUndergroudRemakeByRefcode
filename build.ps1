@@ -14,7 +14,7 @@ param (
 )
 
 $Languages = @("fr-FR", "en-US")
-$ModName = "zzz_monmod"
+$ModName = "zzz_mohu_remake"
 
 # Utilisation de $PSScriptRoot pour garantir des chemins absolus fiables
 $RootDir = $PSScriptRoot
@@ -69,10 +69,10 @@ foreach ($Lang in $Languages) {
             New-Item -ItemType Directory -Path (Split-Path $DestFile) -Force | Out-Null
             $Content = Get-Content $_.FullName -Raw -Encoding UTF8
 
-        foreach ($Key in $Translations.Keys) {
-            $SafeValue = $Translations[$Key] -replace '"', '\"'
-            $Content = $Content.Replace("[$Key]", $SafeValue)
-        }
+            foreach ($Key in $Translations.Keys) {
+                $SafeValue = $Translations[$Key] -replace '"', '\"'
+                $Content = $Content.Replace("[$Key]", $SafeValue)
+            }
 
             [System.IO.File]::WriteAllText($DestFile, $Content, $AnsiEncoding)
         }
@@ -84,12 +84,9 @@ foreach ($Lang in $Languages) {
     $Pk3Path = Join-Path $DistDir $Pk3Name
     
     # Un .pk3 étant un .zip renommé, on compresse le dossier temporaire en .pk3
-    # On crée d'abord l'archive au format .zip standard
-	$TempZipPath = $Pk3Path + ".zip"
-	Compress-Archive -Path "$TempBuild\*" -DestinationPath $TempZipPath -Force
-
-	# On renomme le .zip en .pk3
-	Rename-Item -Path $TempZipPath -NewName $Pk3Path -Force
+    $TempZipPath = $Pk3Path + ".zip"
+    Compress-Archive -Path "$TempBuild\*" -DestinationPath $TempZipPath -Force
+    Rename-Item -Path $TempZipPath -NewName $Pk3Path -Force
 
     # 6. Créer le .zip final de distribution (contient le .pk3 + le contenu de assets/)
     $ZipStaging = Join-Path $DistDir "staging_$Lang"
@@ -110,6 +107,9 @@ foreach ($Lang in $Languages) {
     # Nettoyage des dossiers temporaires
     Remove-Item $TempBuild -Recurse -Force
     Remove-Item $ZipStaging -Recurse -Force
+
+    # Suppression du .pk3 devenu inutile dans dist (puisqu'intégré dans le .zip final)
+    Remove-Item -Path $Pk3Path -Force
 
     Write-Host "Archive ZIP générée : $FinalZipPath (contient le .pk3 et les assets)" -ForegroundColor Green
 }
