@@ -1,8 +1,9 @@
 <#
 .SYNOPSIS
-    Ce script ne sert qu'uniquement à créer les archives pk3.
+    Ce script sert à créer les archives .pk3 et les .zip de distribution par langue.
 .DESCRIPTION
-    Utilise l'outil mohbuilder pour compiler les .map en .bsp et génère les archives.
+    Utilise l'outil mohbuilder pour compiler les .map en .bsp, génère les archives .pk3 
+    et les combine avec le dossier assets/ dans un fichier .zip final.
 .PARAMETER Version
     Numéro de version de release à ajouter en suffixe (ex: v1.0.0).
 #>
@@ -21,6 +22,7 @@ $DistDir = Join-Path $RootDir "dist"
 $SrcCoreDir = Join-Path $RootDir "src_core"
 $LocDir = Join-Path $RootDir "loc"
 $TemplatesDir = Join-Path $RootDir "templates"
+$AssetsDir = Join-Path $RootDir "assets"
 
 # Nettoyage et création du dossier de sortie
 if (Test-Path $DistDir) { Remove-Item $DistDir -Recurse -Force }
@@ -37,9 +39,11 @@ foreach ($Lang in $Languages) {
     $Translations = @{}
     $StringsFile = Join-Path $LocDir "$Lang\strings.txt"
     
-    Get-Content $StringsFile -Encoding UTF8 | ForEach-Object {
-        if ($_ -match '^\s*([^#;=\s]+)\s*=\s*"(.*)"\s*$') {
-            $Translations[$matches[1]] = $matches[2]
+    if (Test-Path $StringsFile) {
+        Get-Content $StringsFile -Encoding UTF8 | ForEach-Object {
+            if ($_ -match '^\s*([^#;=\s]+)\s*=\s*"(.*)"\s*$') {
+                $Translations[$matches[1]] = $matches[2]
+            }
         }
     }
 
@@ -49,34 +53,63 @@ foreach ($Lang in $Languages) {
     }
 
     # 3. Copier les assets spécifiques à la langue
-    Get-ChildItem -Path (Join-Path $LocDir $Lang) -Exclude "strings.txt" | ForEach-Object {
-        Copy-Item -Path $_.FullName -Destination $TempBuild -Recurse -Force
+    $LangSpecificDir = Join-Path $LocDir $Lang
+    if (Test-Path $LangSpecificDir) {
+        Get-ChildItem -Path $LangSpecificDir -Exclude "strings.txt" | ForEach-Object {
+            Copy-Item -Path $_.FullName -Destination $TempBuild -Recurse -Force
+        }
     }
 
     # 4. Traiter les templates (.scr)
-    Get-ChildItem -Path $TemplatesDir -Recurse -File | ForEach-Object {
-        $RelativePath = $_.FullName.Substring($TemplatesDir.Length).TrimStart('\')
-        $DestFile = Join-Path $TempBuild $RelativePath
-        
-        New-Item -ItemType Directory -Path (Split-Path $DestFile) -Force | Out-Null
-        $Content = Get-Content $_.FullName -Raw -Encoding UTF8
+    if (Test-Path $TemplatesDir) {
+        Get-ChildItem -Path $TemplatesDir -Recurse -File | ForEach-Object {
+            $RelativePath = $_.FullName.Substring($TemplatesDir.Length).TrimStart('\', '/')
+            $DestFile = Join-Path $TempBuild $RelativePath
+            
+            New-Item -ItemType Directory -Path (Split-Path $DestFile) -Force | Out-Null
+            $Content = Get-Content $_.FullName -Raw -Encoding UTF8
 
         foreach ($Key in $Translations.Keys) {
             $SafeValue = $Translations[$Key] -replace '"', '\"'
             $Content = $Content.Replace("[$Key]", $SafeValue)
         }
 
-        [System.IO.File]::WriteAllText($DestFile, $Content, $AnsiEncoding)
+            [System.IO.File]::WriteAllText($DestFile, $Content, $AnsiEncoding)
+        }
     }
 
-    # 5. Créer le .pk3 (avec gestion du suffixe de version si présent)
+    # 5. Créer le fichier .pk3
     $VersionSuffix = if (-not [string]::IsNullOrEmpty($Version)) { "_$Version" } else { "" }
-    $ZipPath = Join-Path $DistDir "${ModName}_${Lang}${VersionSuffix}.zip"
-    $Pk3Path = Join-Path $DistDir "${ModName}_${Lang}${VersionSuffix}.pk3"
+    $Pk3Name = "${ModName}_${Lang}${VersionSuffix}.pk3"
+    $Pk3Path = Join-Path $DistDir $Pk3Name
     
-    Compress-Archive -Path "$TempBuild\*" -DestinationPath $ZipPath -Force
-    Move-Item -Path $ZipPath -Destination $Pk3Path -Force
+    # Un .pk3 étant un .zip renommé, on compresse le dossier temporaire en .pk3
+    # On crée d'abord l'archive au format .zip standard
+	$TempZipPath = $Pk3Path + ".zip"
+	Compress-Archive -Path "$TempBuild\*" -DestinationPath $TempZipPath -Force
 
+	# On renomme le .zip en .pk3
+	Rename-Item -Path $TempZipPath -NewName $Pk3Path -Force
+
+    # 6. Créer le .zip final de distribution (contient le .pk3 + le contenu de assets/)
+    $ZipStaging = Join-Path $DistDir "staging_$Lang"
+    New-Item -ItemType Directory -Path $ZipStaging | Out-Null
+
+    # Copier le .pk3 généré dans le dossier de staging
+    Copy-Item -Path $Pk3Path -Destination $ZipStaging
+
+    # Copier le contenu du dossier assets/ global (s'il existe)
+    if ((Test-Path $AssetsDir) -and (Get-ChildItem -Path $AssetsDir)) {
+        Copy-Item -Path "$AssetsDir\*" -Destination $ZipStaging -Recurse -Force
+    }
+
+    # Compresser le tout dans le .zip final
+    $FinalZipPath = Join-Path $DistDir "${ModName}_${Lang}${VersionSuffix}.zip"
+    Compress-Archive -Path "$ZipStaging\*" -DestinationPath $FinalZipPath -Force
+
+    # Nettoyage des dossiers temporaires
     Remove-Item $TempBuild -Recurse -Force
-    Write-Host "Généré : $Pk3Path" -ForegroundColor Green
+    Remove-Item $ZipStaging -Recurse -Force
+
+    Write-Host "Archive ZIP générée : $FinalZipPath (contient le .pk3 et les assets)" -ForegroundColor Green
 }
