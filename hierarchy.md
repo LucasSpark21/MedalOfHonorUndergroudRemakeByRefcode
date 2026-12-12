@@ -1,3 +1,4 @@
+````
 mohu-remake/
 ├── .gitignore                  # Ignores the dist/ and map_sources/ folders
 ├── build.ps1                   # PowerShell build script
@@ -20,3 +21,4 @@ mohu-remake/
 │       ├── strings.txt
 │       └── sound/              # (Optional) Specific French voiceovers
 └── dist/                       # .pk3 deliverables (ignored by Git)
+````
