@@ -1,0 +1,3 @@
+$include models/human/allied_oss_man_m1.tik
+$include models/human/animation/scripted/lockpick.tik
+$include models/human/animation/scripted/opeltruck.tik

@@ -1,0 +1,12 @@
+# Generated build
+dist/
+
+# Temporary files and MOHRadiant's backup / q3map
+map_sources/*.bak
+map_sources/*.lin
+map_sources/*.prt
+map_sources/*.srf
+map_sources/*autosave*
+
+# Excel
+*Releases.xlsx
