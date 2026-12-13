@@ -10,7 +10,6 @@ level waittill spawn
 	// Armes
 	$player item weapons/p38.tik
 	$player ammo pistol 24
-	//$player useweaponclass pistol
 	
 	// Sons
 	soundtrack music/MOHU_M1L2.mus
@@ -20,7 +19,6 @@ level waittill spawn
 	waitthread global/objectives.scr::add_objectives 1 2 "[localized_mohu_m1l2_1]" $endlevel.origin
 	waitthread global/objectives.scr::current_objectives 1
 	
-	//wait 4
 	$player stufftext "tmstartloop sound/music/mus_15a_mystery.mp3"
 end
 

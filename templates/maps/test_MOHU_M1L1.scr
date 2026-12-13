@@ -43,6 +43,7 @@ level waittill spawn
 	$right_gate dmg 0
 	$garage_truck lock
 	$garage_truck nodamage
+	$garage_truck vehicleanim idlenolights
 
 	for (local.i = 1; local.i < level.friendlynodes + 1; local.i++)
 	{
@@ -286,6 +287,7 @@ flagthread20:
 	self exec global/disable_ai.scr
 	self holster
 	$garage_truck AttachDriverSlot 0 self
+	$garage_truck vehicleanim idlelights
 	self anim_scripted opel_driver
 	level.truck_ready = 1
 	waitthread global/objectives.scr::add_objectives 4 3 "[localized_mohu_m1l1_04]" self.origin
@@ -442,6 +444,6 @@ library_soldier local.origin:
 end
 
 endlevel:
-	waitthread global/objectives.scr::add_objectives 1 3 "[localized_mohu_m1l1_08]" $endlevel.origin
+	waitthread global/objectives.scr::add_objectives 6 3 "[localized_mohu_m1l1_08]" $endlevel.origin
 	exec global/missioncomplete.scr test_MOHU_M1L2 1
 end
