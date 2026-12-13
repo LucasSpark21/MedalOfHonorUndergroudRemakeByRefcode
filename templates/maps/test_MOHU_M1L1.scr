@@ -325,6 +325,7 @@ use_garage_switch:
 	if (!(isalive $friendly))
 		end
 
+	waitthread global/objectives.scr::add_objectives 5 3
 	$garage_truck drive $garage_truck_path1 70 35 40 128
 	local.next_warning = level.time + 15
 	local.truck_position = $garage_truck.origin
@@ -373,7 +374,6 @@ truck_ambush:
 	$garage_truck unlock
 	$garage_truck takedamage
 	$garage_truck damage $world 5000 $world (0 0 0) (0 0 0) (0 0 0) 0 9 0 0
-	waitthread global/objectives.scr::add_objectives 5 3 "[localized_mohu_m1l1_05]" $garage_switch_trigger.origin
 	waitthread global/objectives.scr::add_objectives 6 2 "[localized_mohu_m1l1_08]" $endlevel.origin
 	waitthread global/objectives.scr::current_objectives 6
 end
