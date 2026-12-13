@@ -1,0 +1,34 @@
+main:
+	exec global/ai.scr
+	exec global/bomber.scr
+
+level waittill prespawn
+	$player item weapons/M2frag_grenade_sp_start.tik
+	$player item weapons/steilhandgranate_start.tik
+
+level waittill spawn
+	// Armes
+	$player item weapons/p38.tik
+	$player ammo pistol 24
+	
+	// Sons
+	soundtrack music/MOHU_M1L2.mus
+	exec global/door_locked.scr
+
+	// Objectifs
+	waitthread global/objectives.scr::add_objectives 1 2 "[localized_mohu_m1l2_1]" $endlevel.origin
+	waitthread global/objectives.scr::current_objectives 1
+	
+	$player stufftext "tmstartloop sound/music/mus_15a_mystery.mp3"
+end
+
+objective1:
+	$logbook remove
+	waitthread global/objectives.scr::add_objectives 1 3 "[localized_mohu_m1l2_1]" $endlevel.origin
+	waitthread global/objectives.scr::current_objectives 2
+end
+
+endlevel:
+	$endlevel waittill trigger
+	exec global/missioncomplete.scr test_MOHU_M2L1 1
+end
