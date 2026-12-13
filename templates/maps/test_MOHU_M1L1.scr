@@ -205,7 +205,7 @@ flagthread19:
 	$lock bind $right_gate
 	$left_gate time 0.4
 	$right_gate time 0.6
-	$left_gate playsound gate_iron_open
+	$left_gate playsound door_wood_open_move1
 	$left_gate thread rotateup 85
 	level.gate_opened = 0
 	thread watch_gate_opening
@@ -306,6 +306,7 @@ use_garage_switch:
 		end
 	level.garage_opening = 1
 	local.closed_position = $garage_door.origin
+	$garage_door playsound door_metal_open_move1
 	$garage_door open $player
 	local.next_warning = level.time + 10
 	local.door_position = $garage_door.origin
@@ -358,6 +359,15 @@ truck_ambush:
 	if (!(isalive $friendly))
 		end
 	level.truck_exploding = 1
+	local.wreck_origin = $garage_truck.origin
+	local.wreck_angles = $garage_truck.angles
+	local.wreck = spawn script_model
+	local.wreck model "models/vehicles/opeltruckgreen_d.tik"
+	local.wreck.origin = local.wreck_origin
+	local.wreck.angles = local.wreck_angles
+	local.explosion = spawn script_model
+	local.explosion model "models/fx/fx_truck_explosion.tik"
+	local.explosion.origin = local.wreck_origin
 	$garage_truck unlock
 	$garage_truck takedamage
 	$garage_truck damage $world 5000 $world (0 0 0) (0 0 0) (0 0 0) 0 9 0 0
