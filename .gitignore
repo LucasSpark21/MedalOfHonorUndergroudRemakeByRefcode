@@ -7,6 +7,7 @@ dist/
 /map_sources/*/*.lin
 /map_sources/*/*.srf
 /map_sources/*/*.vis
+/map_sources/*/*.bak
 /map_sources/*/Builder.bat
 /map_sources/*/*autosave*
 
