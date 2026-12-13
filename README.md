@@ -138,6 +138,14 @@ Chaque PK3 utilise le format ZIP avec compression Deflate et des chemins interne
 
 - **Pour une release :** `.\build.ps1 -Version "v1.0.0"`
 
+Sur certains PC, la stratégie d'exécution PowerShell bloque les scripts `.ps1` par défaut. Si c'est le cas, utilisez cette commande depuis le dossier du projet pour autoriser l'exécution uniquement pendant ce lancement :
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
+```
+
+Pour une release, ajoutez `-Version "v1.0.0"` à la commande. N'utilisez cette option que pour un script dont vous avez vérifié le contenu ; une stratégie de groupe peut aussi empêcher son exécution.
+
 ## 5. Fichier .gitignore recommandé
 ````
 # Generated build
