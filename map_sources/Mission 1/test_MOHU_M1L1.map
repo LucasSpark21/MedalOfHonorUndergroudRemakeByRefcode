@@ -111474,7 +111474,7 @@
 // entity 1338
 {
 "setthread" "endlevel"
-"targetname" "t1"
+"targetname" "endlevel"
 "classname" "trigger_multiple"
 // brush 0
 {
