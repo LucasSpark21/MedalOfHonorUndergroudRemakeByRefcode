@@ -1,3 +1,6 @@
+localized_mohu_subtitle_m1l1_01 = "Manon, tu est venue. Suis moi et ouvre l'oeil, les miliciens sont partout !"
+localized_mohu_subtitle_m1l1_02 = "Dépêche toi, soeurette !"
+localized_mohu_subtitle_m1l1_03 = "Plus vite, Manon !"
 localized_mohu_m1l1_01 = "Retrouver Jacques"
 localized_mohu_m1l1_02 = "Suivre Jacques jusqu'a la bibliotheque"
 localized_mohu_m1l1_03 = "Couvrir Jacques pendant qu'il ouvre la porte"

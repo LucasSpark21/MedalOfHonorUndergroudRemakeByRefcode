@@ -130,11 +130,21 @@ end
 Ce script génère automatiquement un `.pk3` par langue trouvée dans `loc/` (ex: `zz_mohu-remake_en-US_v1.0.0.pk3` et `zz_mohu-remake_fr-FR_v1.0.0.pk3`), en injectant `src_core/`, les doublages spécifiques de la langue, et les scripts compilés depuis `templates/`.
 Attention, cela ne génère que les pk3, pour générer les .bsp, il faut passer par l'outil MOHAA builder.
 
+Chaque PK3 utilise le format ZIP avec compression Deflate et des chemins internes séparés par `/`. Il est inclus avec les assets dans le ZIP de distribution correspondant, dans `dist/`.
+
 ### Utilisation du script
 
-- **En développement rapide :** `.\build.ps1` (génère `zz_mohu-remake_fr-FR_dev.pk3` et `en-US_dev.pk3`).
+- **En développement rapide :** `.\build.ps1` (génère un ZIP de distribution par langue).
 
 - **Pour une release :** `.\build.ps1 -Version "v1.0.0"`
+
+Sur certains PC, la stratégie d'exécution PowerShell bloque les scripts `.ps1` par défaut. Si c'est le cas, utilisez cette commande depuis le dossier du projet pour autoriser l'exécution uniquement pendant ce lancement :
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
+```
+
+Pour une release, ajoutez `-Version "v1.0.0"` à la commande. N'utilisez cette option que pour un script dont vous avez vérifié le contenu ; une stratégie de groupe peut aussi empêcher son exécution.
 
 ## 5. Fichier .gitignore recommandé
 ````

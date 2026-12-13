@@ -83,10 +83,26 @@ foreach ($Lang in $Languages) {
     $Pk3Name = "${ModName}_${Lang}${VersionSuffix}.pk3"
     $Pk3Path = Join-Path $DistDir $Pk3Name
     
-    # Un .pk3 étant un .zip renommé, on compresse le dossier temporaire en .pk3
-    $TempZipPath = $Pk3Path + ".zip"
-    Compress-Archive -Path "$TempBuild\*" -DestinationPath $TempZipPath -Force
-    Rename-Item -Path $TempZipPath -NewName $Pk3Path -Force
+    # Les PK3 sont des ZIP Deflate avec des chemins internes séparés par des /.
+    Add-Type -AssemblyName System.IO.Compression
+    Add-Type -AssemblyName System.IO.Compression.FileSystem
+    $Pk3 = [System.IO.Compression.ZipFile]::Open($Pk3Path, [System.IO.Compression.ZipArchiveMode]::Create)
+    try {
+        Get-ChildItem -LiteralPath $TempBuild -Recurse -ErrorAction Stop | ForEach-Object {
+            $EntryName = $_.FullName.Substring($TempBuild.Length).TrimStart('\').Replace('\', '/')
+            if ($_.PSIsContainer) {
+                if (-not (Get-ChildItem -LiteralPath $_.FullName -ErrorAction Stop)) {
+                    $Pk3.CreateEntry("$EntryName/") | Out-Null
+                }
+            } else {
+                [System.IO.Compression.ZipFileExtensions]::CreateEntryFromFile(
+                    $Pk3, $_.FullName, $EntryName, [System.IO.Compression.CompressionLevel]::Optimal
+                ) | Out-Null
+            }
+        }
+    } finally {
+        $Pk3.Dispose()
+    }
 
     # 6. Créer le .zip final de distribution (contient le .pk3 + le contenu de assets/)
     $ZipStaging = Join-Path $DistDir "staging_$Lang"
