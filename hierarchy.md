@@ -2,6 +2,7 @@
 mohu-remake/
 ├── .gitignore                  # Ignores the dist/ and map_sources/ folders
 ├── build.ps1                   # PowerShell build script
+├── assets/                     # Delivrables files tu put in MOHAA/main/
 ├── map_sources
 │   └── test_MOHU_M1L1.map      # Source .map file (ignored by Git)
 ├── src_core/                   # Identical files regardless of language

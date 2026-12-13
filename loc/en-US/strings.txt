@@ -1,4 +1,7 @@
-localized_mohu_m1l1_01 = "Find Jacques"
+localized_mohu_subtitle_m1l1_01 = "Manon, you come ! Follow me and open your eyes, the milicians are everywhere !"
+localized_mohu_subtitle_m1l1_02 = "Speed up, sister !"
+localized_mohu_subtitle_m1l1_03 = "Faster, Manon !"
+localized_mohu_m1l1_01 = "Meet Jacques"
 localized_mohu_m1l1_02 = "Follow Jacques to the library"
 localized_mohu_m1l1_03 = "Cover Jacques while he opens the door"
 localized_mohu_m1l1_04 = "Follow Jacques to the truck"
