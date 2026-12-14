@@ -366,6 +366,8 @@ truck_ambush:
 	level.truck_exploding = 1
 	local.wreck_origin = $garage_truck.origin
 	local.wreck_angles = $garage_truck.angles
+	local.engine_origin = $garage_truck gettagposition "engine1"
+	local.engine_angles = $garage_truck gettagangles "engine1"
 	local.wreck = spawn script_model
 	local.wreck model "models/vehicles/opeltruckgreen_d.tik"
 	local.wreck.origin = local.wreck_origin
@@ -373,6 +375,12 @@ truck_ambush:
 	local.explosion = spawn script_model
 	local.explosion model "models/fx/fx_truck_explosion.tik"
 	local.explosion.origin = local.wreck_origin
+	local.engine_fire = spawn script_model
+	local.engine_fire model "models/emitters/fireandsmoke.tik"
+	local.engine_fire.origin = local.engine_origin
+	local.engine_fire.angles = local.engine_angles
+	local.engine_fire notsolid
+	local.engine_fire anim start
 	$garage_truck unlock
 	$garage_truck takedamage
 	$garage_truck damage $world 5000 $world (0 0 0) (0 0 0) (0 0 0) 0 9 0 0
