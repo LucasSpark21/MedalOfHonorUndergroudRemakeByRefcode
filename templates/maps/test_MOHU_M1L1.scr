@@ -43,6 +43,7 @@ level waittill spawn
 	$right_gate dmg 0
 	$garage_truck lock
 	$garage_truck nodamage
+	$garage_truck vehicleanim idlenolights
 
 	for (local.i = 1; local.i < level.friendlynodes + 1; local.i++)
 	{
@@ -286,6 +287,7 @@ flagthread20:
 	self exec global/disable_ai.scr
 	self holster
 	$garage_truck AttachDriverSlot 0 self
+	$garage_truck vehicleanim idlelights
 	self anim_scripted opel_driver
 	level.truck_ready = 1
 	waitthread global/objectives.scr::add_objectives 4 3 "[localized_mohu_m1l1_04]" self.origin
@@ -323,6 +325,9 @@ use_garage_switch:
 	if (!(isalive $friendly))
 		end
 
+	$player stufftext "tmstop"
+	$player stufftext "tmstart sound/music/Script_M1_Paris_truck.mp3"
+	waitthread global/objectives.scr::add_objectives 5 3
 	$garage_truck drive $garage_truck_path1 70 35 40 128
 	local.next_warning = level.time + 15
 	local.truck_position = $garage_truck.origin
@@ -361,6 +366,8 @@ truck_ambush:
 	level.truck_exploding = 1
 	local.wreck_origin = $garage_truck.origin
 	local.wreck_angles = $garage_truck.angles
+	local.engine_origin = $garage_truck gettagposition "engine1"
+	local.engine_angles = $garage_truck gettagangles "engine1"
 	local.wreck = spawn script_model
 	local.wreck model "models/vehicles/opeltruckgreen_d.tik"
 	local.wreck.origin = local.wreck_origin
@@ -368,10 +375,15 @@ truck_ambush:
 	local.explosion = spawn script_model
 	local.explosion model "models/fx/fx_truck_explosion.tik"
 	local.explosion.origin = local.wreck_origin
+	local.engine_fire = spawn script_model
+	local.engine_fire model "models/emitters/fireandsmoke.tik"
+	local.engine_fire.origin = local.engine_origin
+	local.engine_fire.angles = local.engine_angles
+	local.engine_fire notsolid
+	local.engine_fire anim start
 	$garage_truck unlock
 	$garage_truck takedamage
 	$garage_truck damage $world 5000 $world (0 0 0) (0 0 0) (0 0 0) 0 9 0 0
-	waitthread global/objectives.scr::add_objectives 5 3 "[localized_mohu_m1l1_05]" $garage_switch_trigger.origin
 	waitthread global/objectives.scr::add_objectives 6 2 "[localized_mohu_m1l1_08]" $endlevel.origin
 	waitthread global/objectives.scr::current_objectives 6
 end
@@ -442,6 +454,6 @@ library_soldier local.origin:
 end
 
 endlevel:
-	waitthread global/objectives.scr::add_objectives 1 3 "[localized_mohu_m1l1_08]" $endlevel.origin
+	waitthread global/objectives.scr::add_objectives 6 3 "[localized_mohu_m1l1_08]" $endlevel.origin
 	exec global/missioncomplete.scr test_MOHU_M1L2 1
 end
