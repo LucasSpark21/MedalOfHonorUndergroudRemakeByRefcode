@@ -22,13 +22,9 @@ level waittill spawn
 	$player stufftext "tmstartloop sound/music/mus_15a_mystery.mp3"
 end
 
-objective1:
-	$logbook remove
-	waitthread global/objectives.scr::add_objectives 1 3 "[localized_mohu_m1l2_1]" $endlevel.origin
-	waitthread global/objectives.scr::current_objectives 2
-end
-
 endlevel:
 	$endlevel waittill trigger
+	waitthread global/objectives.scr::add_objectives 1 3 "[localized_mohu_m1l2_1]" $endlevel.origin
+	waitthread global/objectives.scr::current_objectives 2
 	exec global/missioncomplete.scr test_MOHU_M2L1 1
 end
