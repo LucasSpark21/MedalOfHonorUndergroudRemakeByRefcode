@@ -6,6 +6,8 @@ main:
 level waittill spawn
 	// Armes
 	thread take_weapons
+	$player ammo pistol 24
+	$player useweaponclass pistol
 	
 	// Son
 	soundtrack music/MOHU_M2L1.mus
