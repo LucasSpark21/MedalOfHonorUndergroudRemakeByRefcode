@@ -44,5 +44,5 @@ end
 
 endlevel:
 	waitthread global/objectives.scr::add_objectives 1 3 "[localized_mohu_m2l1_1]" $endlevel.origin
-	exec global/missioncomplete.scr transfer//test_MOH_M1L2 1
+	exec global/missioncomplete.scr test_MOHU_M2L2 1
 end

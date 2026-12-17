@@ -1,0 +1,27 @@
+TIKI
+setup
+{
+	scale 0.52
+	path models/items/documents
+	skelmodel documents2.skd
+	surface material1 shader pulsating_envelope
+	surface material2 shader pulsating_book2
+	surface material3 shader pulsating_document1
+	surface material4 shader pulsating_book1
+}
+
+init
+{
+	server
+	{
+		classname object
+	}
+}
+
+animations
+{
+	idle     documents2.skc
+}
+
+/*QUAKED static_items_documents2a_pulsating(0.0 0.75 0.5) (-8 -8 0) (8 8 16)
+*/
