@@ -221,7 +221,7 @@
 ( 5888 -640 0 ) ( 5824 -640 0 ) ( 5824 -832 0 ) common/blank_lightmap 0 0 0.00 1 1 0 0 0 
 ( 5824 -832 128 ) ( 5824 -640 128 ) ( 5888 -640 128 ) common/blank_lightmap 0 0 0.00 1 1 0 0 0 
 ( 5824 -768 64 ) ( 5888 -768 64 ) ( 5888 -768 -64 ) algiers/arzewpj_2 0 0 0.00 -0.500000 0.500000 0 16384 0 
-( 5952 -832 0 ) ( 5952 -640 0 ) ( 5952 -640 -128 ) common/blank_lightmap 0 0 0.00 1 1 0 0 0 
+( 5952 -832 0 ) ( 5952 -640 0 ) ( 5952 -640 -128 ) algiers/arzewpj_2 0 0 0.00 -0.500000 0.500000 0 16384 0 
 ( 5888 -640 0 ) ( 5824 -640 0 ) ( 5824 -640 -128 ) algiers/arzewpj_2 0 0 0.00 -0.500000 0.500000 0 16384 0 
 ( 5824 -640 64 ) ( 5824 -832 64 ) ( 5824 -832 -64 ) algiers/arzewpj_2 0 0 0.00 -0.500000 0.500000 0 16384 0 
 }
@@ -9918,6 +9918,14 @@
 }
 // entity 1
 {
+"origin" "4640.00 -1216.00 -14.00"
+"testanim" "idle"
+"model" "human/german_afrika_officer.tik"
+"scale" "1.0"
+"classname" "ai_german_afrikacorps_officer"
+}
+// entity 2
+{
 "wait" ".5"
 "targetname" "message_send_trigger"
 "setthread" "message_send"
@@ -9932,7 +9940,7 @@
 ( -2843 -1504 298 ) ( -2843 -1515 298 ) ( -2843 -1515 274 ) common/trigger -20 34 0.00 1 1 0 128 0 
 }
 }
-// entity 2
+// entity 3
 {
 "setthread" "diguise"
 "classname" "trigger_useonce"
@@ -9946,7 +9954,7 @@
 ( 647 -928 188 ) ( 647 -934 188 ) ( 647 -934 172 ) common/trigger -32 58 0.00 1 1 0 128 0 
 }
 }
-// entity 3
+// entity 4
 {
 "origin" "659.65 -940.58 170.00"
 "$targetname" "papers"
@@ -9956,7 +9964,7 @@
 "scale" "1.0"
 "classname" "script_object"
 }
-// entity 4
+// entity 5
 {
 "origin" "683.22 -938.32 170.00"
 "targetname" "suit"
@@ -9966,7 +9974,7 @@
 "scale" "1.0"
 "classname" "script_object"
 }
-// entity 5
+// entity 6
 {
 "angle" "0"
 "testanim" "idle"
@@ -9974,7 +9982,7 @@
 "origin" "460 -1154 192"
 "classname" "sound_speaker"
 }
-// entity 6
+// entity 7
 {
 "targetname" "us_radio"
 "angle" "90"
@@ -9983,7 +9991,7 @@
 "model" "animate/pulse_military_radio.tik"
 "classname" "script_model"
 }
-// entity 7
+// entity 8
 {
 "target" "move_chair"
 "setthread" "move_chair"
@@ -9998,7 +10006,7 @@
 ( 448 -1171 212 ) ( 448 -1183 212 ) ( 448 -1183 148 ) common/trigger 59 48 0.00 1 1 0 128 0 
 }
 }
-// entity 8
+// entity 9
 {
 "targetname" "chair_notmoved"
 "angles" "0.00 90.00 0.00"
@@ -10009,7 +10017,7 @@
 "spawnflags" "1"
 "classname" "script_model"
 }
-// entity 9
+// entity 10
 {
 "targetname" "chair_moved"
 "angles" "0 90 335"
@@ -10020,7 +10028,7 @@
 "spawnflags" "2049"
 "classname" "script_model"
 }
-// entity 10
+// entity 11
 {
 "setthread" "endlevel"
 "targetname" "endlevel"
@@ -10035,7 +10043,7 @@
 ( -3264 -686 283 ) ( -3264 -998 283 ) ( -3264 -998 191 ) common/trigger -17 32 0.00 1 1 0 128 0 
 }
 }
-// entity 11
+// entity 12
 {
 "setthread" "start_music"
 "$targetname" "trigger_start_music"
@@ -10050,12 +10058,12 @@
 ( 3616 -256 304 ) ( 3616 -688 304 ) ( 3616 -688 0 ) common/trigger 0 0 0.00 1 1 0 128 0 
 }
 }
-// entity 12
+// entity 13
 {
 "origin" "7576 -960 60"
 "classname" "info_player_start"
 }
-// entity 13
+// entity 14
 {
 "doortype" "metal"
 "wait" "1.0"
@@ -10083,14 +10091,14 @@
 ( 4806 -1269 160 ) ( 4804 -1269 160 ) ( 4804 -1269 -448 ) blasted/bunkerdoor2 -97 0 -180.00 0.593750 -0.500000 0 32768 0 
 }
 }
-// entity 14
+// entity 15
 {
 "_color" "1.0 0.9 0.8"
 "classname" "light"
 "origin" "4768 -1041 120"
 "light" "125"
 }
-// entity 15
+// entity 16
 {
 "_color" "1.000000 0.925490 0.623529"
 "origin" "-3019 -1238 350"
@@ -10098,7 +10106,7 @@
 "light" "30"
 "overbright_range" "0.10"
 }
-// entity 16
+// entity 17
 {
 "_color" "1.0 0.9 0.8"
 "light" "40"
@@ -10106,7 +10114,7 @@
 "classname" "light"
 "spawnflags" "2"
 }
-// entity 17
+// entity 18
 {
 "overbright_range" "0.10"
 "overbright_range " "0.30"
@@ -10115,7 +10123,7 @@
 "origin" "-2821 -1238 330"
 "_color" "1.000000 0.925490 0.623529"
 }
-// entity 18
+// entity 19
 {
 "spawnflags" "2"
 "classname" "light"
@@ -10123,7 +10131,7 @@
 "light" "40"
 "_color" "1.0 0.9 0.8"
 }
-// entity 19
+// entity 20
 {
 "spawnflags" "2"
 "classname" "light"
@@ -10131,7 +10139,7 @@
 "light" "3"
 "_color" "1.0 0.9 0.8"
 }
-// entity 20
+// entity 21
 {
 "_color" "1.0 0.9 0.8"
 "light" "3"
@@ -10139,7 +10147,7 @@
 "classname" "light"
 "spawnflags" "2"
 }
-// entity 21
+// entity 22
 {
 "spawnflags" "2"
 "classname" "light"
@@ -10147,7 +10155,7 @@
 "light" "3"
 "_color" "1.0 0.9 0.8"
 }
-// entity 22
+// entity 23
 {
 "_color" "1.0 0.9 0.8"
 "light" "3"
@@ -10155,7 +10163,7 @@
 "classname" "light"
 "spawnflags" "2"
 }
-// entity 23
+// entity 24
 {
 "_color" "1.0 0.9 0.8"
 "light" "3"
@@ -10163,7 +10171,7 @@
 "classname" "light"
 "spawnflags" "2"
 }
-// entity 24
+// entity 25
 {
 "spawnflags" "2"
 "classname" "light"
@@ -10171,7 +10179,7 @@
 "light" "3"
 "_color" "1.0 0.9 0.8"
 }
-// entity 25
+// entity 26
 {
 "_color" "1.0 0.9 0.8"
 "light" "3"
@@ -10179,7 +10187,7 @@
 "classname" "light"
 "spawnflags" "2"
 }
-// entity 26
+// entity 27
 {
 "spawnflags" "2"
 "classname" "light"
@@ -10187,7 +10195,7 @@
 "light" "3"
 "_color" "1.0 0.9 0.8"
 }
-// entity 27
+// entity 28
 {
 "_color" "1.000000 0.925490 0.623529"
 "origin" "-3139 -1454 350"
@@ -10195,7 +10203,7 @@
 "light" "30"
 "overbright_range" "0.10"
 }
-// entity 28
+// entity 29
 {
 "_color" "1.0 0.9 0.8"
 "light" "40"
@@ -10203,7 +10211,7 @@
 "classname" "light"
 "spawnflags" "2"
 }
-// entity 29
+// entity 30
 {
 "overbright_range" "0.10"
 "overbright_range " "0.30"
@@ -10212,7 +10220,7 @@
 "origin" "-2821 -1410 330"
 "_color" "1.000000 0.925490 0.623529"
 }
-// entity 30
+// entity 31
 {
 "spawnflags" "2"
 "classname" "light"
@@ -10220,7 +10228,7 @@
 "light" "40"
 "_color" "1.0 0.9 0.8"
 }
-// entity 31
+// entity 32
 {
 "spawnflags" "2"
 "classname" "light"
@@ -10228,7 +10236,7 @@
 "light" "3"
 "_color" "1.0 0.9 0.8"
 }
-// entity 32
+// entity 33
 {
 "_color" "1.0 0.9 0.8"
 "light" "3"
@@ -10236,7 +10244,7 @@
 "classname" "light"
 "spawnflags" "2"
 }
-// entity 33
+// entity 34
 {
 "spawnflags" "2"
 "classname" "light"
@@ -10244,7 +10252,7 @@
 "light" "3"
 "_color" "1.0 0.9 0.8"
 }
-// entity 34
+// entity 35
 {
 "_color" "1.0 0.9 0.8"
 "light" "3"
@@ -10252,7 +10260,7 @@
 "classname" "light"
 "spawnflags" "2"
 }
-// entity 35
+// entity 36
 {
 "_color" "1.0 0.9 0.8"
 "light" "3"
@@ -10260,7 +10268,7 @@
 "classname" "light"
 "spawnflags" "2"
 }
-// entity 36
+// entity 37
 {
 "spawnflags" "2"
 "classname" "light"
@@ -10268,7 +10276,7 @@
 "light" "3"
 "_color" "1.0 0.9 0.8"
 }
-// entity 37
+// entity 38
 {
 "_color" "1.0 0.9 0.8"
 "light" "3"
@@ -10276,7 +10284,7 @@
 "classname" "light"
 "spawnflags" "2"
 }
-// entity 38
+// entity 39
 {
 "spawnflags" "2"
 "classname" "light"
@@ -10284,7 +10292,7 @@
 "light" "3"
 "_color" "1.0 0.9 0.8"
 }
-// entity 39
+// entity 40
 {
 "classname" "func_rotatingdoor"
 "angle" "270"
@@ -10307,20 +10315,20 @@
 ( -3172 -1371 400 ) ( -3172 -1375 400 ) ( -3172 -1375 224 ) central_europe/frenchdoor_wood1 56 -126 0.00 0.562500 0.578125 0 16384 0 
 }
 }
-// entity 40
+// entity 41
 {
 "light" "20"
 "classname" "light"
 "origin" "-1072 -881 59"
 "_color" "1.000000 0.925490 0.623529"
 }
-// entity 41
+// entity 42
 {
 "classname" "light"
 "origin" "-1072 -881 75"
 "light" "10"
 }
-// entity 42
+// entity 43
 {
 "spawnflags" "2"
 "light" "20"
@@ -10329,7 +10337,7 @@
 "_color" "1.0 0.9 0.8"
 "overbright_range" "0.15"
 }
-// entity 43
+// entity 44
 {
 "overbright_range" "0.10"
 "_color" "1.000000 0.925490 0.723529"
@@ -10338,46 +10346,46 @@
 "light" "20"
 "spawnflags" "0"
 }
-// entity 44
+// entity 45
 {
 "light" "20"
 "classname" "light"
 "origin" "-1072 -881 59"
 "_color" "1.000000 0.925490 0.623529"
 }
-// entity 45
+// entity 46
 {
 "classname" "light"
 "origin" "-1072 -881 75"
 "light" "10"
 }
-// entity 46
+// entity 47
 {
 "light" "20"
 "classname" "light"
 "origin" "-888 -881 163"
 "_color" "1.000000 0.925490 0.623529"
-}
-// entity 47
-{
-"classname" "light"
-"origin" "-888 -881 179"
-"light" "10"
 }
 // entity 48
 {
+"classname" "light"
+"origin" "-888 -881 179"
+"light" "10"
+}
+// entity 49
+{
 "light" "20"
 "classname" "light"
 "origin" "-888 -881 163"
 "_color" "1.000000 0.925490 0.623529"
 }
-// entity 49
+// entity 50
 {
 "classname" "light"
 "origin" "-888 -881 179"
 "light" "10"
 }
-// entity 50
+// entity 51
 {
 "overbright_range" "0.10"
 "overbright_range " "0.30"
@@ -10386,7 +10394,7 @@
 "origin" "607 -1246 227"
 "_color" "1.000000 0.925490 0.623529"
 }
-// entity 51
+// entity 52
 {
 "spawnflags" "2"
 "classname" "light"
@@ -10394,7 +10402,7 @@
 "light" "40"
 "_color" "1.0 0.9 0.8"
 }
-// entity 52
+// entity 53
 {
 "_color" "1.0 0.9 0.8"
 "light" "3"
@@ -10402,7 +10410,7 @@
 "classname" "light"
 "spawnflags" "2"
 }
-// entity 53
+// entity 54
 {
 "spawnflags" "2"
 "classname" "light"
@@ -10410,7 +10418,7 @@
 "light" "3"
 "_color" "1.0 0.9 0.8"
 }
-// entity 54
+// entity 55
 {
 "_color" "1.0 0.9 0.8"
 "light" "3"
@@ -10418,7 +10426,7 @@
 "classname" "light"
 "spawnflags" "2"
 }
-// entity 55
+// entity 56
 {
 "spawnflags" "2"
 "classname" "light"
@@ -10426,7 +10434,7 @@
 "light" "3"
 "_color" "1.0 0.9 0.8"
 }
-// entity 56
+// entity 57
 {
 "overbright_range" "0.10"
 "overbright_range " "0.30"
@@ -10435,7 +10443,7 @@
 "origin" "607 -1022 227"
 "_color" "1.000000 0.925490 0.623529"
 }
-// entity 57
+// entity 58
 {
 "spawnflags" "2"
 "classname" "light"
@@ -10443,7 +10451,7 @@
 "light" "40"
 "_color" "1.0 0.9 0.8"
 }
-// entity 58
+// entity 59
 {
 "_color" "1.0 0.9 0.8"
 "light" "3"
@@ -10451,7 +10459,7 @@
 "classname" "light"
 "spawnflags" "2"
 }
-// entity 59
+// entity 60
 {
 "spawnflags" "2"
 "classname" "light"
@@ -10459,7 +10467,7 @@
 "light" "3"
 "_color" "1.0 0.9 0.8"
 }
-// entity 60
+// entity 61
 {
 "_color" "1.0 0.9 0.8"
 "light" "3"
@@ -10467,7 +10475,7 @@
 "classname" "light"
 "spawnflags" "2"
 }
-// entity 61
+// entity 62
 {
 "spawnflags" "2"
 "classname" "light"
@@ -10475,7 +10483,7 @@
 "light" "3"
 "_color" "1.0 0.9 0.8"
 }
-// entity 62
+// entity 63
 {
 "overbright_range" "0.10"
 "overbright_range " "0.30"
@@ -10484,7 +10492,7 @@
 "origin" "607 -354 227"
 "_color" "1.000000 0.925490 0.623529"
 }
-// entity 63
+// entity 64
 {
 "spawnflags" "2"
 "classname" "light"
@@ -10492,7 +10500,7 @@
 "light" "40"
 "_color" "1.0 0.9 0.8"
 }
-// entity 64
+// entity 65
 {
 "_color" "1.0 0.9 0.8"
 "light" "3"
@@ -10500,7 +10508,7 @@
 "classname" "light"
 "spawnflags" "2"
 }
-// entity 65
+// entity 66
 {
 "spawnflags" "2"
 "classname" "light"
@@ -10508,7 +10516,7 @@
 "light" "3"
 "_color" "1.0 0.9 0.8"
 }
-// entity 66
+// entity 67
 {
 "_color" "1.0 0.9 0.8"
 "light" "3"
@@ -10516,7 +10524,7 @@
 "classname" "light"
 "spawnflags" "2"
 }
-// entity 67
+// entity 68
 {
 "spawnflags" "2"
 "classname" "light"
@@ -10524,7 +10532,7 @@
 "light" "3"
 "_color" "1.0 0.9 0.8"
 }
-// entity 68
+// entity 69
 {
 "overbright_range" "0.10"
 "overbright_range " "0.30"
@@ -10533,7 +10541,7 @@
 "origin" "607 -578 227"
 "_color" "1.000000 0.925490 0.623529"
 }
-// entity 69
+// entity 70
 {
 "spawnflags" "2"
 "classname" "light"
@@ -10541,7 +10549,7 @@
 "light" "40"
 "_color" "1.0 0.9 0.8"
 }
-// entity 70
+// entity 71
 {
 "_color" "1.0 0.9 0.8"
 "light" "3"
@@ -10549,7 +10557,7 @@
 "classname" "light"
 "spawnflags" "2"
 }
-// entity 71
+// entity 72
 {
 "spawnflags" "2"
 "classname" "light"
@@ -10557,7 +10565,7 @@
 "light" "3"
 "_color" "1.0 0.9 0.8"
 }
-// entity 72
+// entity 73
 {
 "_color" "1.0 0.9 0.8"
 "light" "3"
@@ -10565,7 +10573,7 @@
 "classname" "light"
 "spawnflags" "2"
 }
-// entity 73
+// entity 74
 {
 "spawnflags" "2"
 "classname" "light"
@@ -10573,7 +10581,7 @@
 "light" "3"
 "_color" "1.0 0.9 0.8"
 }
-// entity 74
+// entity 75
 {
 "$type" "wood"
 "targetname" "t1"
@@ -10588,7 +10596,7 @@
 ( 788 -800 -64 ) ( 792 -800 -64 ) ( 792 -800 -80 ) common/trigger 40 -16 -180.00 0.500000 -0.500000 0 128 0 
 }
 }
-// entity 75
+// entity 76
 {
 "$type" "wood"
 "targetname" "t1"
@@ -10603,7 +10611,7 @@
 ( 788 -854 -64 ) ( 792 -854 -64 ) ( 792 -854 -80 ) common/trigger 40 -16 -180.00 0.500000 -0.500000 0 128 0 
 }
 }
-// entity 76
+// entity 77
 {
 "doortype" "metal"
 "angle" "0"
@@ -10631,7 +10639,7 @@
 ( 71.000122 -1320.000122 280 ) ( 71.000061 -1318.000366 280 ) ( 71.000061 -1318.000366 -328 ) blasted/bunkerdoor3 -64 239 -180.00 0.500000 -0.500000 0 32768 0 
 }
 }
-// entity 77
+// entity 78
 {
 "doortype" "metal"
 "angle" "0"
@@ -10659,70 +10667,70 @@
 ( -664 -1333 280 ) ( -666 -1333 280 ) ( -666 -1333 -328 ) blasted/bunkerdoor3 -64 238 0.00 0.500000 0.500000 0 32768 0 
 }
 }
-// entity 78
+// entity 79
 {
 "light" "125"
 "origin" "-704 -1280 271"
 "classname" "light"
 "_color" "1.0 0.9 0.8"
 }
-// entity 79
+// entity 80
 {
 "light" "125"
 "origin" "-704 -1472 271"
 "classname" "light"
 "_color" "1.0 0.9 0.8"
 }
-// entity 80
+// entity 81
 {
 "light" "125"
 "origin" "-352 -1472 271"
 "classname" "light"
 "_color" "1.0 0.9 0.8"
 }
-// entity 81
+// entity 82
 {
 "light" "125"
 "origin" "0 -1472 271"
 "classname" "light"
 "_color" "1.0 0.9 0.8"
 }
-// entity 82
+// entity 83
 {
 "light" "125"
 "origin" "0 -576 271"
 "classname" "light"
 "_color" "1.0 0.9 0.8"
 }
-// entity 83
+// entity 84
 {
 "light" "125"
 "origin" "-352 -576 271"
 "classname" "light"
 "_color" "1.0 0.9 0.8"
 }
-// entity 84
+// entity 85
 {
 "light" "125"
 "origin" "-704 -576 271"
 "classname" "light"
 "_color" "1.0 0.9 0.8"
 }
-// entity 85
+// entity 86
 {
 "light" "125"
 "origin" "0 -864 271"
 "classname" "light"
 "_color" "1.0 0.9 0.8"
 }
-// entity 86
+// entity 87
 {
 "light" "125"
 "origin" "0 -1152 271"
 "classname" "light"
 "_color" "1.0 0.9 0.8"
 }
-// entity 87
+// entity 88
 {
 "classname" "script_object"
 "#set" "1"
@@ -10745,7 +10753,7 @@
   }
  }
 }
-// entity 88
+// entity 89
 {
 "classname" "script_object"
 "#set" "1"
@@ -10768,7 +10776,7 @@
   }
  }
 }
-// entity 89
+// entity 90
 {
 "classname" "script_object"
 "#set" "1"
@@ -10787,7 +10795,7 @@
   }
  }
 }
-// entity 90
+// entity 91
 {
 "classname" "script_object"
 "#set" "1"
@@ -10806,34 +10814,11 @@
   }
  }
 }
-// entity 91
-{
-"classname" "script_object"
-"#set" "1"
-"targetname" "t4"
-// brush 0
- {
-  patchDef2
-  {
-   general_structure/stonebricks1drk
-   ( 7 5 0 -2147483648 0 -surfaceparm solid +surfaceparm weaponclip  )
-(
-( ( 3328 -672 112 0 0 ) ( 3328 -672 224 0 0.625000 ) ( 3456 -672 224 0 1.375000 ) ( 3584 -672 224 0 2.125000 ) ( 3584 -672 112 0 2.750000 ) )
-( ( 3338.666748 -672 112 0.062500 0 ) ( 3338.666748 -672 212.799988 0.062500 0.625000 ) ( 3456 -672 212.799988 0.062500 1.375000 ) ( 3573.333496 -672 212.799988 0.062500 2.125000 ) ( 3573.333496 -672 112 0.062500 2.750000 ) )
-( ( 3349.333252 -672 112 0.125000 0 ) ( 3349.333252 -672 201.599945 0.125000 0.625000 ) ( 3456 -672 201.599945 0.125000 1.375000 ) ( 3562.666504 -672 201.599945 0.125000 2.125000 ) ( 3562.666504 -672 112 0.125000 2.750000 ) )
-( ( 3349.333252 -661.334473 112 0.687499 0 ) ( 3349.333252 -661.334473 201.599945 0.687499 0.625000 ) ( 3456 -661.334473 201.599945 0.687499 1.375000 ) ( 3562.666504 -661.334473 201.599945 0.687499 2.125000 ) ( 3562.666504 -661.334473 112 0.687499 2.750000 ) )
-( ( 3349.333252 -640 112 1.812500 0 ) ( 3349.333252 -640 201.599945 1.812500 0.625000 ) ( 3456 -640 201.599945 1.812500 1.375000 ) ( 3562.666504 -640 201.599945 1.812500 2.125000 ) ( 3562.666504 -640 112 1.812500 2.750000 ) )
-( ( 3338.666748 -640 112 1.875000 0 ) ( 3338.666748 -640 212.799988 1.875000 0.625000 ) ( 3456 -640 212.799988 1.875000 1.375000 ) ( 3573.333496 -640 212.799988 1.875000 2.125000 ) ( 3573.333496 -640 112 1.875000 2.750000 ) )
-( ( 3328 -640 112 1.937500 0 ) ( 3328 -640 224 1.937500 0.625000 ) ( 3456 -640 224 1.937500 1.375000 ) ( 3584 -640 224 1.937500 2.125000 ) ( 3584 -640 112 1.937500 2.750000 ) )
-)
-  }
- }
-}
 // entity 92
 {
 "classname" "script_object"
 "#set" "1"
-"targetname" "t5"
+"targetname" "t4"
 // brush 0
  {
   patchDef2
@@ -10856,6 +10841,29 @@
 {
 "classname" "script_object"
 "#set" "1"
+"targetname" "t5"
+// brush 0
+ {
+  patchDef2
+  {
+   general_structure/stonebricks1drk
+   ( 7 5 0 -2147483648 0 -surfaceparm solid +surfaceparm weaponclip  )
+(
+( ( 3328 -672 112 0 0 ) ( 3328 -672 224 0 0.625000 ) ( 3456 -672 224 0 1.375000 ) ( 3584 -672 224 0 2.125000 ) ( 3584 -672 112 0 2.750000 ) )
+( ( 3338.666748 -672 112 0.062500 0 ) ( 3338.666748 -672 212.799988 0.062500 0.625000 ) ( 3456 -672 212.799988 0.062500 1.375000 ) ( 3573.333496 -672 212.799988 0.062500 2.125000 ) ( 3573.333496 -672 112 0.062500 2.750000 ) )
+( ( 3349.333252 -672 112 0.125000 0 ) ( 3349.333252 -672 201.599945 0.125000 0.625000 ) ( 3456 -672 201.599945 0.125000 1.375000 ) ( 3562.666504 -672 201.599945 0.125000 2.125000 ) ( 3562.666504 -672 112 0.125000 2.750000 ) )
+( ( 3349.333252 -661.334473 112 0.687499 0 ) ( 3349.333252 -661.334473 201.599945 0.687499 0.625000 ) ( 3456 -661.334473 201.599945 0.687499 1.375000 ) ( 3562.666504 -661.334473 201.599945 0.687499 2.125000 ) ( 3562.666504 -661.334473 112 0.687499 2.750000 ) )
+( ( 3349.333252 -640 112 1.812500 0 ) ( 3349.333252 -640 201.599945 1.812500 0.625000 ) ( 3456 -640 201.599945 1.812500 1.375000 ) ( 3562.666504 -640 201.599945 1.812500 2.125000 ) ( 3562.666504 -640 112 1.812500 2.750000 ) )
+( ( 3338.666748 -640 112 1.875000 0 ) ( 3338.666748 -640 212.799988 1.875000 0.625000 ) ( 3456 -640 212.799988 1.875000 1.375000 ) ( 3573.333496 -640 212.799988 1.875000 2.125000 ) ( 3573.333496 -640 112 1.875000 2.750000 ) )
+( ( 3328 -640 112 1.937500 0 ) ( 3328 -640 224 1.937500 0.625000 ) ( 3456 -640 224 1.937500 1.375000 ) ( 3584 -640 224 1.937500 2.125000 ) ( 3584 -640 112 1.937500 2.750000 ) )
+)
+  }
+ }
+}
+// entity 94
+{
+"classname" "script_object"
+"#set" "1"
 "targetname" "t6"
 // brush 0
  {
@@ -10871,7 +10879,7 @@
   }
  }
 }
-// entity 94
+// entity 95
 {
 "classname" "script_object"
 "#set" "1"
@@ -10890,7 +10898,7 @@
   }
  }
 }
-// entity 95
+// entity 96
 {
 "classname" "script_object"
 "#set" "1"
@@ -10909,7 +10917,7 @@
   }
  }
 }
-// entity 96
+// entity 97
 {
 "classname" "script_object"
 "#set" "1"
@@ -10928,7 +10936,7 @@
   }
  }
 }
-// entity 97
+// entity 98
 {
 "classname" "script_object"
 "#set" "1"
@@ -10947,7 +10955,7 @@
   }
  }
 }
-// entity 98
+// entity 99
 {
 "classname" "script_object"
 "#set" "1"
@@ -10966,7 +10974,7 @@
   }
  }
 }
-// entity 99
+// entity 100
 {
 "classname" "script_object"
 "#set" "1"
@@ -10989,7 +10997,7 @@
   }
  }
 }
-// entity 100
+// entity 101
 {
 "classname" "script_object"
 "#set" "1"
@@ -11012,7 +11020,7 @@
   }
  }
 }
-// entity 101
+// entity 102
 {
 "classname" "script_object"
 "#set" "1"
@@ -11031,7 +11039,7 @@
   }
  }
 }
-// entity 102
+// entity 103
 {
 "classname" "script_object"
 "#set" "1"
@@ -11050,34 +11058,11 @@
   }
  }
 }
-// entity 103
-{
-"classname" "script_object"
-"#set" "1"
-"targetname" "t14"
-// brush 0
- {
-  patchDef2
-  {
-   general_structure/stonebricks1drk
-   ( 7 5 0 -2147483648 0 -surfaceparm solid +surfaceparm weaponclip  )
-(
-( ( 3584 -928 112 0 0 ) ( 3584 -928 224 0 0.625000 ) ( 3456 -928 224 0 1.375000 ) ( 3328 -928 224 0 2.125000 ) ( 3328 -928 112 0 2.750000 ) )
-( ( 3573.333252 -928 112 0.062500 0 ) ( 3573.333252 -928 212.799988 0.062500 0.625000 ) ( 3456 -928 212.799988 0.062500 1.375000 ) ( 3338.666504 -928 212.799988 0.062500 2.125000 ) ( 3338.666504 -928 112 0.062500 2.750000 ) )
-( ( 3562.666748 -928 112 0.125000 0 ) ( 3562.666748 -928 201.599945 0.125000 0.625000 ) ( 3456 -928 201.599945 0.125000 1.375000 ) ( 3349.333496 -928 201.599945 0.125000 2.125000 ) ( 3349.333496 -928 112 0.125000 2.750000 ) )
-( ( 3562.666748 -938.665527 112 0.687499 0 ) ( 3562.666748 -938.665527 201.599945 0.687499 0.625000 ) ( 3456 -938.665527 201.599945 0.687499 1.375000 ) ( 3349.333496 -938.665527 201.599945 0.687499 2.125000 ) ( 3349.333496 -938.665527 112 0.687499 2.750000 ) )
-( ( 3562.666748 -960 112 1.812500 0 ) ( 3562.666748 -960 201.599945 1.812500 0.625000 ) ( 3456 -960 201.599945 1.812500 1.375000 ) ( 3349.333496 -960 201.599945 1.812500 2.125000 ) ( 3349.333496 -960 112 1.812500 2.750000 ) )
-( ( 3573.333252 -960 112 1.875000 0 ) ( 3573.333252 -960 212.799988 1.875000 0.625000 ) ( 3456 -960 212.799988 1.875000 1.375000 ) ( 3338.666504 -960 212.799988 1.875000 2.125000 ) ( 3338.666504 -960 112 1.875000 2.750000 ) )
-( ( 3584 -960 112 1.937500 0 ) ( 3584 -960 224 1.937500 0.625000 ) ( 3456 -960 224 1.937500 1.375000 ) ( 3328 -960 224 1.937500 2.125000 ) ( 3328 -960 112 1.937500 2.750000 ) )
-)
-  }
- }
-}
 // entity 104
 {
 "classname" "script_object"
 "#set" "1"
-"targetname" "t15"
+"targetname" "t14"
 // brush 0
  {
   patchDef2
@@ -11100,6 +11085,29 @@
 {
 "classname" "script_object"
 "#set" "1"
+"targetname" "t15"
+// brush 0
+ {
+  patchDef2
+  {
+   general_structure/stonebricks1drk
+   ( 7 5 0 -2147483648 0 -surfaceparm solid +surfaceparm weaponclip  )
+(
+( ( 3584 -928 112 0 0 ) ( 3584 -928 224 0 0.625000 ) ( 3456 -928 224 0 1.375000 ) ( 3328 -928 224 0 2.125000 ) ( 3328 -928 112 0 2.750000 ) )
+( ( 3573.333252 -928 112 0.062500 0 ) ( 3573.333252 -928 212.799988 0.062500 0.625000 ) ( 3456 -928 212.799988 0.062500 1.375000 ) ( 3338.666504 -928 212.799988 0.062500 2.125000 ) ( 3338.666504 -928 112 0.062500 2.750000 ) )
+( ( 3562.666748 -928 112 0.125000 0 ) ( 3562.666748 -928 201.599945 0.125000 0.625000 ) ( 3456 -928 201.599945 0.125000 1.375000 ) ( 3349.333496 -928 201.599945 0.125000 2.125000 ) ( 3349.333496 -928 112 0.125000 2.750000 ) )
+( ( 3562.666748 -938.665527 112 0.687499 0 ) ( 3562.666748 -938.665527 201.599945 0.687499 0.625000 ) ( 3456 -938.665527 201.599945 0.687499 1.375000 ) ( 3349.333496 -938.665527 201.599945 0.687499 2.125000 ) ( 3349.333496 -938.665527 112 0.687499 2.750000 ) )
+( ( 3562.666748 -960 112 1.812500 0 ) ( 3562.666748 -960 201.599945 1.812500 0.625000 ) ( 3456 -960 201.599945 1.812500 1.375000 ) ( 3349.333496 -960 201.599945 1.812500 2.125000 ) ( 3349.333496 -960 112 1.812500 2.750000 ) )
+( ( 3573.333252 -960 112 1.875000 0 ) ( 3573.333252 -960 212.799988 1.875000 0.625000 ) ( 3456 -960 212.799988 1.875000 1.375000 ) ( 3338.666504 -960 212.799988 1.875000 2.125000 ) ( 3338.666504 -960 112 1.875000 2.750000 ) )
+( ( 3584 -960 112 1.937500 0 ) ( 3584 -960 224 1.937500 0.625000 ) ( 3456 -960 224 1.937500 1.375000 ) ( 3328 -960 224 1.937500 2.125000 ) ( 3328 -960 112 1.937500 2.750000 ) )
+)
+  }
+ }
+}
+// entity 106
+{
+"classname" "script_object"
+"#set" "1"
 "targetname" "t16"
 // brush 0
  {
@@ -11115,7 +11123,7 @@
   }
  }
 }
-// entity 106
+// entity 107
 {
 "classname" "script_object"
 "#set" "1"
@@ -11134,7 +11142,7 @@
   }
  }
 }
-// entity 107
+// entity 108
 {
 "classname" "script_object"
 "#set" "1"
@@ -11153,7 +11161,7 @@
   }
  }
 }
-// entity 108
+// entity 109
 {
 "classname" "script_object"
 "#set" "1"
@@ -11172,7 +11180,7 @@
   }
  }
 }
-// entity 109
+// entity 110
 {
 "classname" "script_object"
 "#set" "1"
@@ -11191,7 +11199,7 @@
   }
  }
 }
-// entity 110
+// entity 111
 {
 "classname" "script_object"
 "#set" "1"
@@ -11210,7 +11218,7 @@
   }
  }
 }
-// entity 111
+// entity 112
 {
 "classname" "script_object"
 "#set" "1"
@@ -11229,7 +11237,7 @@
   }
  }
 }
-// entity 112
+// entity 113
 {
 "classname" "script_object"
 "#set" "1"
@@ -11248,34 +11256,11 @@
   }
  }
 }
-// entity 113
-{
-"classname" "script_object"
-"#set" "1"
-"targetname" "t22"
-// brush 0
- {
-  patchDef2
-  {
-   general_structure/stonebricks1drk
-   ( 7 5 0 -2147483648 0 -surfaceparm solid +surfaceparm weaponclip  )
-(
-( ( 3040 -672 112 0 0 ) ( 3040 -672 224 0 0.625000 ) ( 3168 -672 224 0 1.375000 ) ( 3296 -672 224 0 2.125000 ) ( 3296 -672 112 0 2.750000 ) )
-( ( 3050.666748 -672 112 0.062500 0 ) ( 3050.666748 -672 212.799988 0.062500 0.625000 ) ( 3168 -672 212.799988 0.062500 1.375000 ) ( 3285.333496 -672 212.799988 0.062500 2.125000 ) ( 3285.333496 -672 112 0.062500 2.750000 ) )
-( ( 3061.333252 -672 112 0.125000 0 ) ( 3061.333252 -672 201.599945 0.125000 0.625000 ) ( 3168 -672 201.599945 0.125000 1.375000 ) ( 3274.666504 -672 201.599945 0.125000 2.125000 ) ( 3274.666504 -672 112 0.125000 2.750000 ) )
-( ( 3061.333252 -661.334473 112 0.687499 0 ) ( 3061.333252 -661.334473 201.599945 0.687499 0.625000 ) ( 3168 -661.334473 201.599945 0.687499 1.375000 ) ( 3274.666504 -661.334473 201.599945 0.687499 2.125000 ) ( 3274.666504 -661.334473 112 0.687499 2.750000 ) )
-( ( 3061.333252 -640 112 1.812500 0 ) ( 3061.333252 -640 201.599945 1.812500 0.625000 ) ( 3168 -640 201.599945 1.812500 1.375000 ) ( 3274.666504 -640 201.599945 1.812500 2.125000 ) ( 3274.666504 -640 112 1.812500 2.750000 ) )
-( ( 3050.666748 -640 112 1.875000 0 ) ( 3050.666748 -640 212.799988 1.875000 0.625000 ) ( 3168 -640 212.799988 1.875000 1.375000 ) ( 3285.333496 -640 212.799988 1.875000 2.125000 ) ( 3285.333496 -640 112 1.875000 2.750000 ) )
-( ( 3040 -640 112 1.937500 0 ) ( 3040 -640 224 1.937500 0.625000 ) ( 3168 -640 224 1.937500 1.375000 ) ( 3296 -640 224 1.937500 2.125000 ) ( 3296 -640 112 1.937500 2.750000 ) )
-)
-  }
- }
-}
 // entity 114
 {
 "classname" "script_object"
 "#set" "1"
-"targetname" "t23"
+"targetname" "t22"
 // brush 0
  {
   patchDef2
@@ -11298,6 +11283,29 @@
 {
 "classname" "script_object"
 "#set" "1"
+"targetname" "t23"
+// brush 0
+ {
+  patchDef2
+  {
+   general_structure/stonebricks1drk
+   ( 7 5 0 -2147483648 0 -surfaceparm solid +surfaceparm weaponclip  )
+(
+( ( 3040 -672 112 0 0 ) ( 3040 -672 224 0 0.625000 ) ( 3168 -672 224 0 1.375000 ) ( 3296 -672 224 0 2.125000 ) ( 3296 -672 112 0 2.750000 ) )
+( ( 3050.666748 -672 112 0.062500 0 ) ( 3050.666748 -672 212.799988 0.062500 0.625000 ) ( 3168 -672 212.799988 0.062500 1.375000 ) ( 3285.333496 -672 212.799988 0.062500 2.125000 ) ( 3285.333496 -672 112 0.062500 2.750000 ) )
+( ( 3061.333252 -672 112 0.125000 0 ) ( 3061.333252 -672 201.599945 0.125000 0.625000 ) ( 3168 -672 201.599945 0.125000 1.375000 ) ( 3274.666504 -672 201.599945 0.125000 2.125000 ) ( 3274.666504 -672 112 0.125000 2.750000 ) )
+( ( 3061.333252 -661.334473 112 0.687499 0 ) ( 3061.333252 -661.334473 201.599945 0.687499 0.625000 ) ( 3168 -661.334473 201.599945 0.687499 1.375000 ) ( 3274.666504 -661.334473 201.599945 0.687499 2.125000 ) ( 3274.666504 -661.334473 112 0.687499 2.750000 ) )
+( ( 3061.333252 -640 112 1.812500 0 ) ( 3061.333252 -640 201.599945 1.812500 0.625000 ) ( 3168 -640 201.599945 1.812500 1.375000 ) ( 3274.666504 -640 201.599945 1.812500 2.125000 ) ( 3274.666504 -640 112 1.812500 2.750000 ) )
+( ( 3050.666748 -640 112 1.875000 0 ) ( 3050.666748 -640 212.799988 1.875000 0.625000 ) ( 3168 -640 212.799988 1.875000 1.375000 ) ( 3285.333496 -640 212.799988 1.875000 2.125000 ) ( 3285.333496 -640 112 1.875000 2.750000 ) )
+( ( 3040 -640 112 1.937500 0 ) ( 3040 -640 224 1.937500 0.625000 ) ( 3168 -640 224 1.937500 1.375000 ) ( 3296 -640 224 1.937500 2.125000 ) ( 3296 -640 112 1.937500 2.750000 ) )
+)
+  }
+ }
+}
+// entity 116
+{
+"classname" "script_object"
+"#set" "1"
 "targetname" "t24"
 // brush 0
  {
@@ -11313,7 +11321,7 @@
   }
  }
 }
-// entity 116
+// entity 117
 {
 "classname" "script_object"
 "#set" "1"
@@ -11332,7 +11340,7 @@
   }
  }
 }
-// entity 117
+// entity 118
 {
 "classname" "script_object"
 "#set" "1"
@@ -11355,7 +11363,7 @@
   }
  }
 }
-// entity 118
+// entity 119
 {
 "classname" "script_object"
 "#set" "1"
@@ -11378,7 +11386,7 @@
   }
  }
 }
-// entity 119
+// entity 120
 {
 "classname" "script_object"
 "#set" "1"
@@ -11397,7 +11405,7 @@
   }
  }
 }
-// entity 120
+// entity 121
 {
 "classname" "script_object"
 "#set" "1"
@@ -11416,7 +11424,7 @@
   }
  }
 }
-// entity 121
+// entity 122
 {
 "classname" "script_object"
 "#set" "1"
@@ -11435,7 +11443,7 @@
   }
  }
 }
-// entity 122
+// entity 123
 {
 "classname" "script_object"
 "#set" "1"
@@ -11454,7 +11462,7 @@
   }
  }
 }
-// entity 123
+// entity 124
 {
 "classname" "script_object"
 "#set" "1"
@@ -11477,7 +11485,7 @@
   }
  }
 }
-// entity 124
+// entity 125
 {
 "classname" "script_object"
 "#set" "1"
@@ -11500,7 +11508,7 @@
   }
  }
 }
-// entity 125
+// entity 126
 {
 "classname" "script_object"
 "#set" "1"
@@ -11519,7 +11527,7 @@
   }
  }
 }
-// entity 126
+// entity 127
 {
 "classname" "script_object"
 "#set" "1"
@@ -11538,7 +11546,7 @@
   }
  }
 }
-// entity 127
+// entity 128
 {
 "classname" "script_object"
 "#set" "1"
@@ -11557,7 +11565,7 @@
   }
  }
 }
-// entity 128
+// entity 129
 {
 "classname" "script_object"
 "#set" "1"
@@ -11576,7 +11584,7 @@
   }
  }
 }
-// entity 129
+// entity 130
 {
 "classname" "script_object"
 "#set" "1"
@@ -11595,7 +11603,7 @@
   }
  }
 }
-// entity 130
+// entity 131
 {
 "angle" "90"
 "classname" "func_ladder"
@@ -11609,7 +11617,7 @@
 ( 848 -1202 144 ) ( 848 -1206 144 ) ( 848 -1206 -80 ) common/ladder -20 40 0.00 1 1 0 136 0 
 }
 }
-// entity 131
+// entity 132
 {
 "angle" "180"
 "classname" "func_ladder"
@@ -11623,7 +11631,7 @@
 ( 2246 -1336 224 ) ( 2250 -1336 224 ) ( 2250 -1336 0 ) common/ladder 0 -8 -180.00 1 -1 0 136 0 
 }
 }
-// entity 132
+// entity 133
 {
 "doortype" "wood"
 "angle" "0"
@@ -11651,7 +11659,7 @@
 ( -2551 -984.000122 160 ) ( -2551 -982.000366 160 ) ( -2551 -982.000366 -448 ) general_structure/door_offwhite2 -45 0 -180.00 0.531251 -0.500000 0 16384 0 
 }
 }
-// entity 133
+// entity 134
 {
 "doortype" "wood"
 "angle" "0"
@@ -11679,7 +11687,7 @@
 ( -2557 -968 160 ) ( -2557 -970 160 ) ( -2557 -970 -448 ) general_structure/door_offwhite2 45 0 0.00 0.531250 0.500000 0 16384 0 
 }
 }
-// entity 134
+// entity 135
 {
 "doortype" "metal"
 "angle" "0"
@@ -11707,7 +11715,7 @@
 ( -779 -840 280 ) ( -779 -842 280 ) ( -779 -842 -328 ) blasted/bunkerdoor3 32 238 0.00 0.500000 0.500000 0 32768 0 
 }
 }
-// entity 135
+// entity 136
 {
 "classname" "trigger_multiple"
 "$targetname" "exterior"
@@ -11721,7 +11729,7 @@
 ( 4636 -384 32 ) ( 4604 -384 32 ) ( 4604 -384 0 ) common/trigger 23 8 0.00 1 1 0 128 0 
 }
 }
-// entity 136
+// entity 137
 {
 "classname" "trigger_multiple"
 "$targetname" "interior"
@@ -11735,7 +11743,7 @@
 ( 4572 -384 32 ) ( 4540 -384 32 ) ( 4540 -384 0 ) common/trigger 23 8 0.00 1 1 0 128 0 
 }
 }
-// entity 137
+// entity 138
 {
 "classname" "trigger_multiple"
 "$targetname" "exterior"
@@ -11749,7 +11757,7 @@
 ( 996 -1152 32 ) ( 1028 -1152 32 ) ( 1028 -1152 0 ) common/trigger -41 7 -180.00 1 -1 0 128 0 
 }
 }
-// entity 138
+// entity 139
 {
 "classname" "trigger_multiple"
 "$targetname" "interior"
@@ -11763,7 +11771,7 @@
 ( 1060 -1152 32 ) ( 1092 -1152 32 ) ( 1092 -1152 0 ) common/trigger -41 7 -180.00 1 -1 0 128 0 
 }
 }
-// entity 139
+// entity 140
 {
 "classname" "trigger_multiple"
 "$targetname" "exterior"
@@ -11777,7 +11785,7 @@
 ( 1644 -960 152 ) ( 1612 -960 152 ) ( 1612 -960 120 ) common/trigger 7 0 0.00 1 1 0 128 0 
 }
 }
-// entity 140
+// entity 141
 {
 "classname" "trigger_multiple"
 "$targetname" "interior"
@@ -11791,7 +11799,7 @@
 ( 1580 -960 152 ) ( 1548 -960 152 ) ( 1548 -960 120 ) common/trigger 7 0 0.00 1 1 0 128 0 
 }
 }
-// entity 141
+// entity 142
 {
 "classname" "trigger_multiple"
 "$targetname" "exterior"
@@ -11805,7 +11813,7 @@
 ( -2100 -944 -48 ) ( -2068 -944 -48 ) ( -2068 -944 -80 ) common/trigger -1 -7 -180.00 1 -1 0 128 0 
 }
 }
-// entity 142
+// entity 143
 {
 "classname" "trigger_multiple"
 "$targetname" "interior"
@@ -11819,7 +11827,7 @@
 ( -2036 -944 -48 ) ( -2004 -944 -48 ) ( -2004 -944 -80 ) common/trigger -1 -7 -180.00 1 -1 0 128 0 
 }
 }
-// entity 143
+// entity 144
 {
 "classname" "trigger_multiple"
 "$targetname" "exterior"
@@ -11833,7 +11841,7 @@
 ( -1704 -914 -13 ) ( -1736 -914 -13 ) ( -1736 -914 -45 ) common/trigger 27 27 0.00 1 1 0 128 0 
 }
 }
-// entity 144
+// entity 145
 {
 "classname" "trigger_multiple"
 "$targetname" "interior"
@@ -11847,7 +11855,7 @@
 ( -1768 -914 -13 ) ( -1800 -914 -13 ) ( -1800 -914 -45 ) common/trigger 27 27 0.00 1 1 0 128 0 
 }
 }
-// entity 145
+// entity 146
 {
 "target" "takearchives"
 "setthread" "takearchives"
@@ -11862,7 +11870,7 @@
 ( 4560 -992 72 ) ( 4560 -1000 72 ) ( 4560 -1000 56 ) common/trigger -48 12 0.00 1 1 0 128 0 
 }
 }
-// entity 146
+// entity 147
 {
 "targetname" "archives"
 "origin" "4575.82 -992.07 51.00"
@@ -11872,7 +11880,7 @@
 "spawnflags" "1"
 "classname" "script_model"
 }
-// entity 147
+// entity 148
 {
 "angle" "180"
 "alwaysaway" "1"
@@ -11896,7 +11904,7 @@
 ( 3792 -382 160 ) ( 3792 -446 160 ) ( 3792 -446 -2 ) general_structure/door_offwhite2 0 0 -180.00 0.750000 -0.625000 0 16384 0 
 }
 }
-// entity 148
+// entity 149
 {
 "angle" "0"
 "alwaysaway" "1"
@@ -11920,7 +11928,530 @@
 ( 3796 -578 160 ) ( 3796 -514.000061 160 ) ( 3796 -514.000061 -2 ) general_structure/door_offwhite2 1 0 0.00 0.750000 0.625000 0 16384 0 
 }
 }
-// entity 149
+// entity 150
+{
+"classname" "ai_german_afrikacorps_officer"
+"scale" "1.0"
+"model" "human//german_afrika_officer.tik"
+"testanim" "idle"
+"origin" "4879.00 -2681.00  0.00"
+"angle" "0"
+"type_idle" "idle"
+"type_attack" "turret"
+"type_disguise" "salute"
+"type_grenade" "grenade"
+"gun" "MP40"
+"sound_awareness" "100"
+"noticescale" "100"
+"fixedleash" "0"
+"enemysharerange" "0"
+"waittrigger" "0"
+"accuracy" "20"
+"ammo_grenade" "0"
+"disguise_range" "256"
+"disguise_period" "15"
+"disguise_level" "1"
+"gren_awareness" "10"
+}
+// entity 151
+{
+"ammo_grenade" "4"
+"health" "35"
+"maxdist" "448"
+"leash" "1216"
+"gun" "Mauser KAR 98K"
+"type_grenade" "grenade"
+"type_disguise" "salute"
+"type_attack" "cover"
+"type_idle" "patrol"
+"angle" "135"
+"origin" "5007.00 -2681.00  0.00"
+"testanim" "idle"
+"model" "human//german_afrika_private.tik"
+"scale" "1.0"
+"classname" "ai_german_afrikacorps_soldier"
+"mindist" "64"
+"hearing" "896"
+"sight" "896"
+"sound_awareness" "100"
+"noticescale" "100"
+"fixedleash" "0"
+"enemysharerange" "0"
+"waittrigger" "0"
+"accuracy" "20"
+"disguise_range" "256"
+"disguise_period" "15"
+"disguise_level" "1"
+"gren_awareness" "10"
+"$targetname" "lock_enemy"
+}
+// entity 152
+{
+"classname" "ai_german_afrikacorps_soldier"
+"scale" "1.0"
+"model" "human//german_afrika_private.tik"
+"testanim" "idle"
+"origin" "7459.00 -489.00  0.00"
+"angle" "0"
+"type_idle" "idle"
+"type_attack" "turret"
+"type_disguise" "salute"
+"type_grenade" "grenade"
+"gun" "MP40"
+"sound_awareness" "100"
+"noticescale" "100"
+"fixedleash" "0"
+"enemysharerange" "0"
+"waittrigger" "0"
+"accuracy" "20"
+"ammo_grenade" "0"
+"disguise_range" "256"
+"disguise_period" "15"
+"disguise_level" "1"
+"gren_awareness" "10"
+}
+// entity 153
+{
+"classname" "ai_german_afrikacorps_soldier"
+"scale" "1.0"
+"model" "human//german_afrika_private.tik"
+"testanim" "idle"
+"origin" "7075.00 -1381.00  0.00"
+"angle" "0"
+"type_idle" "idle"
+"type_attack" "turret"
+"type_disguise" "salute"
+"type_grenade" "grenade"
+"gun" "MP40"
+"sound_awareness" "100"
+"noticescale" "100"
+"fixedleash" "0"
+"enemysharerange" "0"
+"waittrigger" "0"
+"accuracy" "20"
+"ammo_grenade" "0"
+"disguise_range" "256"
+"disguise_period" "15"
+"disguise_level" "1"
+"gren_awareness" "10"
+}
+// entity 154
+{
+"ammo_grenade" "4"
+"health" "35"
+"maxdist" "448"
+"leash" "1216"
+"gun" "Mauser KAR 98K"
+"type_grenade" "grenade"
+"type_disguise" "salute"
+"type_attack" "cover"
+"type_idle" "patrol"
+"angle" "45"
+"origin" "7047.00 -1541.00  0.00"
+"testanim" "idle"
+"model" "human//german_afrika_private.tik"
+"scale" "1.0"
+"classname" "ai_german_afrikacorps_soldier"
+"mindist" "64"
+"hearing" "896"
+"sight" "896"
+"sound_awareness" "100"
+"noticescale" "100"
+"fixedleash" "0"
+"enemysharerange" "0"
+"waittrigger" "0"
+"accuracy" "20"
+"disguise_range" "256"
+"disguise_period" "15"
+"disguise_level" "1"
+"gren_awareness" "10"
+"$targetname" "lock_enemy"
+}
+// entity 155
+{
+"ammo_grenade" "4"
+"health" "35"
+"maxdist" "448"
+"leash" "1216"
+"gun" "MP40"
+"type_grenade" "grenade"
+"type_disguise" "salute"
+"type_attack" "cover"
+"type_idle" "patrol"
+"angle" "0"
+"origin" "6479.00 -973.00  0.00"
+"testanim" "idle"
+"model" "human//german_afrika_private.tik"
+"scale" "1.0"
+"classname" "ai_german_afrikacorps_soldier"
+"mindist" "64"
+"hearing" "896"
+"sight" "896"
+"sound_awareness" "100"
+"noticescale" "100"
+"fixedleash" "0"
+"enemysharerange" "0"
+"waittrigger" "0"
+"accuracy" "20"
+"disguise_range" "256"
+"disguise_period" "15"
+"disguise_level" "1"
+"gren_awareness" "10"
+"$targetname" "lock_enemy"
+}
+// entity 156
+{
+"ammo_grenade" "4"
+"health" "35"
+"maxdist" "448"
+"leash" "1216"
+"gun" "Mauser KAR 98K"
+"type_grenade" "grenade"
+"type_disguise" "salute"
+"type_attack" "cover"
+"type_idle" "patrol"
+"angle" "180"
+"origin" "6171.00 -293.00  0.00"
+"testanim" "idle"
+"model" "human//german_afrika_private.tik"
+"scale" "1.0"
+"classname" "ai_german_afrikacorps_soldier"
+"mindist" "64"
+"hearing" "896"
+"sight" "896"
+"sound_awareness" "100"
+"noticescale" "100"
+"fixedleash" "0"
+"enemysharerange" "0"
+"waittrigger" "0"
+"accuracy" "20"
+"disguise_range" "256"
+"disguise_period" "15"
+"disguise_level" "1"
+"gren_awareness" "10"
+"$targetname" "lock_enemy"
+}
+// entity 157
+{
+"ammo_grenade" "4"
+"health" "35"
+"maxdist" "448"
+"leash" "1216"
+"gun" "Mauser KAR 98K"
+"type_grenade" "grenade"
+"type_disguise" "salute"
+"type_attack" "cover"
+"type_idle" "patrol"
+"angle" "225"
+"origin" "6147.00 -341.00  0.00"
+"testanim" "idle"
+"model" "human//german_afrika_private.tik"
+"scale" "1.0"
+"classname" "ai_german_afrikacorps_soldier"
+"mindist" "64"
+"hearing" "896"
+"sight" "896"
+"sound_awareness" "100"
+"noticescale" "100"
+"fixedleash" "0"
+"enemysharerange" "0"
+"waittrigger" "0"
+"accuracy" "20"
+"disguise_range" "256"
+"disguise_period" "15"
+"disguise_level" "1"
+"gren_awareness" "10"
+"$targetname" "lock_enemy"
+}
+// entity 158
+{
+"ammo_grenade" "4"
+"health" "35"
+"maxdist" "448"
+"leash" "1216"
+"gun" "MP40"
+"type_grenade" "grenade"
+"type_disguise" "salute"
+"type_attack" "cover"
+"type_idle" "patrol"
+"angle" "0"
+"origin" "5847.00 -461.00  0.00"
+"testanim" "idle"
+"model" "human//german_afrika_private.tik"
+"scale" "1.0"
+"classname" "ai_german_afrikacorps_soldier"
+"mindist" "64"
+"hearing" "896"
+"sight" "896"
+"sound_awareness" "100"
+"noticescale" "100"
+"fixedleash" "0"
+"enemysharerange" "0"
+"waittrigger" "0"
+"accuracy" "20"
+"disguise_range" "256"
+"disguise_period" "15"
+"disguise_level" "1"
+"gren_awareness" "10"
+"$targetname" "lock_enemy"
+}
+// entity 159
+{
+"ammo_grenade" "4"
+"health" "35"
+"maxdist" "448"
+"leash" "1216"
+"gun" "Mauser KAR 98K"
+"type_grenade" "grenade"
+"type_disguise" "salute"
+"type_attack" "cover"
+"type_idle" "patrol"
+"angle" "0"
+"origin" "6227.00 -777.00  0.00"
+"testanim" "idle"
+"model" "human//german_afrika_private.tik"
+"scale" "1.0"
+"classname" "ai_german_afrikacorps_soldier"
+"mindist" "64"
+"hearing" "896"
+"sight" "896"
+"sound_awareness" "100"
+"noticescale" "100"
+"fixedleash" "0"
+"enemysharerange" "0"
+"waittrigger" "0"
+"accuracy" "20"
+"disguise_range" "256"
+"disguise_period" "15"
+"disguise_level" "1"
+"gren_awareness" "10"
+"$targetname" "lock_enemy"
+}
+// entity 160
+{
+"ammo_grenade" "4"
+"health" "35"
+"maxdist" "448"
+"leash" "1216"
+"gun" "MP40"
+"type_grenade" "grenade"
+"type_disguise" "salute"
+"type_attack" "cover"
+"type_idle" "patrol"
+"angle" "270"
+"origin" "6015.00 -681.00  0.00"
+"testanim" "idle"
+"model" "human//german_afrika_private.tik"
+"scale" "1.0"
+"classname" "ai_german_afrikacorps_soldier"
+"mindist" "64"
+"hearing" "896"
+"sight" "896"
+"sound_awareness" "100"
+"noticescale" "100"
+"fixedleash" "0"
+"enemysharerange" "0"
+"waittrigger" "0"
+"accuracy" "20"
+"disguise_range" "256"
+"disguise_period" "15"
+"disguise_level" "1"
+"gren_awareness" "10"
+"$targetname" "lock_enemy"
+}
+// entity 161
+{
+"ammo_grenade" "4"
+"health" "35"
+"maxdist" "448"
+"leash" "1216"
+"gun" "MP40"
+"type_grenade" "grenade"
+"type_disguise" "salute"
+"type_attack" "cover"
+"type_idle" "patrol"
+"angle" "270"
+"origin" "5503.00 -749.00  0.00"
+"testanim" "idle"
+"model" "human//german_afrika_private.tik"
+"scale" "1.0"
+"classname" "ai_german_afrikacorps_soldier"
+"mindist" "64"
+"hearing" "896"
+"sight" "896"
+"sound_awareness" "100"
+"noticescale" "100"
+"fixedleash" "0"
+"enemysharerange" "0"
+"waittrigger" "0"
+"accuracy" "20"
+"disguise_range" "256"
+"disguise_period" "15"
+"disguise_level" "1"
+"gren_awareness" "10"
+"$targetname" "lock_enemy"
+}
+// entity 162
+{
+"ammo_grenade" "4"
+"health" "35"
+"maxdist" "448"
+"leash" "1216"
+"gun" "MP40"
+"type_grenade" "grenade"
+"type_disguise" "salute"
+"type_attack" "cover"
+"type_idle" "patrol"
+"angle" "0"
+"origin" "5312.00 -1088.00  0.00"
+"testanim" "idle"
+"model" "human//german_afrika_private.tik"
+"scale" "1.0"
+"classname" "ai_german_afrikacorps_soldier"
+"mindist" "64"
+"hearing" "896"
+"sight" "896"
+"sound_awareness" "100"
+"noticescale" "100"
+"fixedleash" "0"
+"enemysharerange" "0"
+"waittrigger" "0"
+"accuracy" "20"
+"disguise_range" "256"
+"disguise_period" "15"
+"disguise_level" "1"
+"gren_awareness" "10"
+"$targetname" "lock_enemy"
+}
+// entity 163
+{
+"ammo_grenade" "4"
+"health" "35"
+"maxdist" "448"
+"leash" "1216"
+"gun" "Mauser KAR 98K"
+"type_grenade" "grenade"
+"type_disguise" "salute"
+"type_attack" "cover"
+"type_idle" "patrol"
+"angle" "315"
+"origin" "5152.00 -1040.00  0.00"
+"testanim" "idle"
+"model" "human//german_afrika_private.tik"
+"scale" "1.0"
+"classname" "ai_german_afrikacorps_soldier"
+"mindist" "64"
+"hearing" "896"
+"sight" "896"
+"sound_awareness" "100"
+"noticescale" "100"
+"fixedleash" "0"
+"enemysharerange" "0"
+"waittrigger" "0"
+"accuracy" "20"
+"disguise_range" "256"
+"disguise_period" "15"
+"disguise_level" "1"
+"gren_awareness" "10"
+"$targetname" "lock_enemy"
+}
+// entity 164
+{
+"ammo_grenade" "4"
+"health" "35"
+"maxdist" "448"
+"leash" "1216"
+"gun" "Mauser KAR 98K"
+"type_grenade" "grenade"
+"type_disguise" "salute"
+"type_attack" "cover"
+"type_idle" "patrol"
+"angle" "270"
+"origin" "4768.00 -1312.00  0.00"
+"testanim" "idle"
+"model" "human//german_afrika_private.tik"
+"scale" "1.0"
+"classname" "ai_german_afrikacorps_soldier"
+"mindist" "64"
+"hearing" "896"
+"sight" "896"
+"sound_awareness" "100"
+"noticescale" "100"
+"fixedleash" "0"
+"enemysharerange" "0"
+"waittrigger" "0"
+"accuracy" "20"
+"disguise_range" "256"
+"disguise_period" "15"
+"disguise_level" "1"
+"gren_awareness" "10"
+"$targetname" "lock_enemy"
+}
+// entity 165
+{
+"ammo_grenade" "4"
+"health" "35"
+"maxdist" "448"
+"leash" "1216"
+"gun" "Mauser KAR 98K"
+"type_grenade" "grenade"
+"type_disguise" "salute"
+"type_attack" "cover"
+"type_idle" "patrol"
+"angle" "180"
+"origin" "4928.00 -1456.00 96.00"
+"testanim" "idle"
+"model" "human//german_afrika_private.tik"
+"scale" "1.0"
+"classname" "ai_german_afrikacorps_soldier"
+"mindist" "64"
+"hearing" "896"
+"sight" "896"
+"sound_awareness" "100"
+"noticescale" "100"
+"fixedleash" "0"
+"enemysharerange" "0"
+"waittrigger" "0"
+"accuracy" "20"
+"disguise_range" "256"
+"disguise_period" "15"
+"disguise_level" "1"
+"gren_awareness" "10"
+"$targetname" "lock_enemy"
+}
+// entity 166
+{
+"ammo_grenade" "4"
+"health" "35"
+"maxdist" "448"
+"leash" "1216"
+"gun" "Mauser KAR 98K"
+"type_grenade" "grenade"
+"type_disguise" "salute"
+"type_attack" "cover"
+"type_idle" "patrol"
+"angle" "0"
+"origin" "3840.00 -1472.00 96.00"
+"testanim" "idle"
+"model" "human//german_afrika_private.tik"
+"scale" "1.0"
+"classname" "ai_german_afrikacorps_soldier"
+"mindist" "64"
+"hearing" "896"
+"sight" "896"
+"sound_awareness" "100"
+"noticescale" "100"
+"fixedleash" "0"
+"enemysharerange" "0"
+"waittrigger" "0"
+"accuracy" "20"
+"disguise_range" "256"
+"disguise_period" "15"
+"disguise_level" "1"
+"gren_awareness" "10"
+"$targetname" "lock_enemy"
+}
+// entity 167
 {
 "angle" "90"
 "origin" "713.41 -1373.20 120.05"
@@ -11929,7 +12460,7 @@
 "scale" "1.0"
 "classname" "static_furniture_table"
 }
-// entity 150
+// entity 168
 {
 "angle" "270"
 "origin" "7542.00 -961.00  0.00"
@@ -11938,7 +12469,7 @@
 "scale" "1.0"
 "classname" "static_vehicle_german_opeltruck"
 }
-// entity 151
+// entity 169
 {
 "angle" "180"
 "origin" "6975.00 -1398.00  0.00"
@@ -11947,7 +12478,7 @@
 "scale" "1.0"
 "classname" "static_vehicle_german_opeltruck"
 }
-// entity 152
+// entity 170
 {
 "angle" "180"
 "origin" "6591.00 -822.00  0.00"
@@ -11956,7 +12487,7 @@
 "scale" "1.0"
 "classname" "static_vehicle_german_opeltruck"
 }
-// entity 153
+// entity 171
 {
 "angle" "90"
 "origin" "6282.00 -319.00  0.00"
@@ -11965,7 +12496,7 @@
 "scale" "1.0"
 "classname" "static_vehicle_german_opeltruck"
 }
-// entity 154
+// entity 172
 {
 "classname" "static_lamp_lightbulb-caged"
 "scale" "1.50"
@@ -11974,7 +12505,7 @@
 "origin" "4761.00 -1041.00 137.00"
 "testanim" "idle"
 }
-// entity 155
+// entity 173
 {
 "origin" "4768.00 -1040.00 132.00"
 "testanim" "idle"
@@ -11982,7 +12513,7 @@
 "scale" "1.0"
 "classname" "static_corona_orange"
 }
-// entity 156
+// entity 174
 {
 "origin" "-2772.77 -1514.52 274.00"
 "testanim" "idle"
@@ -11990,7 +12521,7 @@
 "scale" "1.0"
 "classname" "static_lamp_fattablelamp"
 }
-// entity 157
+// entity 175
 {
 "origin" "-2788.80 -1390.40 224.00"
 "angle" "270"
@@ -11999,7 +12530,7 @@
 "scale" "1.10"
 "classname" "static_furniture_simplemetaldesk"
 }
-// entity 158
+// entity 176
 {
 "origin" "-2810.40 -1414.40 224.00"
 "angle" "90"
@@ -12008,7 +12539,7 @@
 "scale" "1.10"
 "classname" "static_furniture_bunkerchair"
 }
-// entity 159
+// entity 177
 {
 "classname" "static_furniture_coatrack"
 "scale" "1.0"
@@ -12017,7 +12548,7 @@
 "origin" "-2924.00 -1306.00 224.00"
 "angle" "90"
 }
-// entity 160
+// entity 178
 {
 "classname" "static_lamp_ceilinglamp1"
 "scale" "1.30"
@@ -12025,7 +12556,7 @@
 "testanim" "idle"
 "origin" "-2821.48 -1237.70 394.05"
 }
-// entity 161
+// entity 179
 {
 "origin" "-3015.48 -1237.70 394.05"
 "testanim" "idle"
@@ -12033,7 +12564,7 @@
 "scale" "1.30"
 "classname" "static_lamp_ceilinglamp1"
 }
-// entity 162
+// entity 180
 {
 "classname" "static_lamp_ceilinglamp1"
 "scale" "1.30"
@@ -12041,7 +12572,7 @@
 "testanim" "idle"
 "origin" "-2821.48 -1409.70 394.05"
 }
-// entity 163
+// entity 181
 {
 "origin" "-3135.48 -1453.70 394.05"
 "testanim" "idle"
@@ -12049,7 +12580,7 @@
 "scale" "1.30"
 "classname" "static_lamp_ceilinglamp1"
 }
-// entity 164
+// entity 182
 {
 "classname" "static_furniture_dresser"
 "scale" "1.0"
@@ -12058,7 +12589,7 @@
 "angle" "270"
 "origin" "-2804.00 -1516.00 224.00"
 }
-// entity 165
+// entity 183
 {
 "origin" "-2964.80 -1390.40 224.00"
 "angle" "270"
@@ -12067,7 +12598,7 @@
 "scale" "1.10"
 "classname" "static_furniture_simplemetaldesk"
 }
-// entity 166
+// entity 184
 {
 "origin" "-2986.40 -1414.40 224.00"
 "angle" "45"
@@ -12076,7 +12607,7 @@
 "scale" "1.10"
 "classname" "static_furniture_bunkerchair"
 }
-// entity 167
+// entity 185
 {
 "origin" "-3136.80 -1466.40 224.00"
 "angle" "270"
@@ -12085,7 +12616,7 @@
 "scale" "1.10"
 "classname" "static_furniture_simplemetaldesk"
 }
-// entity 168
+// entity 186
 {
 "origin" "-3150.40 -1482.40 224.00"
 "angle" "90"
@@ -12094,7 +12625,7 @@
 "scale" "1.10"
 "classname" "static_furniture_bunkerchair"
 }
-// entity 169
+// entity 187
 {
 "classname" "detail"
 // brush 0
@@ -12125,7 +12656,7 @@
 ( -3096 -1190 436 ) ( -3096 -1190 428 ) ( -3096 -1342 428 ) common/nodraw 8 -16 0.00 0.500000 0.500000 536870912 2224 0 
 }
 }
-// entity 170
+// entity 188
 {
 "classname" "detail"
 // brush 0
@@ -12156,7 +12687,7 @@
 ( -3096 -1090 436 ) ( -3096 -1090 428 ) ( -3096 -1242 428 ) common/nodraw 0 -16 0.00 0.500000 0.500000 536870912 2224 0 
 }
 }
-// entity 171
+// entity 189
 {
 "classname" "static_furniture_coatrack"
 "scale" "1.0"
@@ -12165,7 +12696,7 @@
 "origin" "-3056.00 -1398.00 224.00"
 "angle" "90"
 }
-// entity 172
+// entity 190
 {
 "classname" "static_furniture_dresser"
 "scale" "1.0"
@@ -12174,7 +12705,7 @@
 "angle" "180"
 "origin" "-3248.00 -1460.00 224.00"
 }
-// entity 173
+// entity 191
 {
 "classname" "detail"
 // brush 0
@@ -12205,7 +12736,7 @@
 ( -2584 -706 212 ) ( -2584 -706 204 ) ( -2584 -858 204 ) common/nodraw 0 -16 0.00 0.500000 0.500000 536870912 2224 0 
 }
 }
-// entity 174
+// entity 192
 {
 "classname" "detail"
 // brush 0
@@ -12236,7 +12767,7 @@
 ( -2664 -1430 212 ) ( -2664 -1430 204 ) ( -2664 -1278 204 ) common/nodraw -48 -14 -180.00 0.500000 -0.500000 536870912 2224 0 
 }
 }
-// entity 175
+// entity 193
 {
 "angle" "90"
 "origin" "612.00 -1308.00 120.00"
@@ -12245,7 +12776,7 @@
 "scale" "1.0"
 "classname" "static_furniture_bigbed"
 }
-// entity 176
+// entity 194
 {
 "classname" "static_furniture_dresser"
 "scale" "1.0"
@@ -12254,7 +12785,7 @@
 "angle" "90"
 "origin" "672.00 -936.00 120.00"
 }
-// entity 177
+// entity 195
 {
 "classname" "static_furniture_cabinet-large"
 "scale" "1.1"
@@ -12263,7 +12794,7 @@
 "origin" "466.51 -1346.71 120.00"
 "angle" "0"
 }
-// entity 178
+// entity 196
 {
 "origin" "716.23 -1376.52 167.00"
 "testanim" "idle"
@@ -12271,7 +12802,7 @@
 "scale" "1.0"
 "classname" "static_lamp_fattablelamp"
 }
-// entity 179
+// entity 197
 {
 "classname" "detail"
 // brush 0
@@ -12302,7 +12833,7 @@
 ( 258 -1112 332 ) ( 258 -1112 324 ) ( 410 -1112 324 ) common/nodraw 0 -33 -180.00 0.500000 -0.500000 536870912 2224 0 
 }
 }
-// entity 180
+// entity 198
 {
 "classname" "static_lamp_ceilinglamp1"
 "scale" "1.30"
@@ -12310,7 +12841,7 @@
 "testanim" "idle"
 "origin" "606.52 -1245.70 291.05"
 }
-// entity 181
+// entity 199
 {
 "classname" "static_lamp_ceilinglamp1"
 "scale" "1.30"
@@ -12318,7 +12849,7 @@
 "testanim" "idle"
 "origin" "606.52 -1021.70 291.05"
 }
-// entity 182
+// entity 200
 {
 "angle" "90"
 "origin" "464.00 -384.00 120.00"
@@ -12327,7 +12858,7 @@
 "scale" "1.0"
 "classname" "static_furniture_roundedchair"
 }
-// entity 183
+// entity 201
 {
 "angle" "270"
 "origin" "713.43 -226.93 120.05"
@@ -12336,7 +12867,7 @@
 "scale" "1.0"
 "classname" "static_furniture_table"
 }
-// entity 184
+// entity 202
 {
 "angle" "270"
 "origin" "612.00 -292.00 120.00"
@@ -12345,7 +12876,7 @@
 "scale" "1.0"
 "classname" "static_furniture_bigbed"
 }
-// entity 185
+// entity 203
 {
 "classname" "static_furniture_cabinet-large"
 "scale" "1.1"
@@ -12354,7 +12885,7 @@
 "origin" "466.51 -253.71 120.00"
 "angle" "0"
 }
-// entity 186
+// entity 204
 {
 "origin" "716.23 -223.52 167.00"
 "testanim" "idle"
@@ -12362,7 +12893,7 @@
 "scale" "1.0"
 "classname" "static_lamp_fattablelamp"
 }
-// entity 187
+// entity 205
 {
 "classname" "detail"
 // brush 0
@@ -12393,7 +12924,7 @@
 ( 410 -488 324 ) ( 258 -488 324 ) ( 258 -488 332 ) common/nodraw 0 -33 0.00 0.500000 0.500000 536870912 2224 0 
 }
 }
-// entity 188
+// entity 206
 {
 "classname" "static_lamp_ceilinglamp1"
 "scale" "1.30"
@@ -12401,7 +12932,7 @@
 "testanim" "idle"
 "origin" "606.52 -354.70 291.05"
 }
-// entity 189
+// entity 207
 {
 "classname" "static_lamp_ceilinglamp1"
 "scale" "1.30"
@@ -12409,7 +12940,7 @@
 "testanim" "idle"
 "origin" "606.52 -578.70 291.05"
 }
-// entity 190
+// entity 208
 {
 "origin" "-711.00 -1280.00 288.00"
 "angle" "-2"
@@ -12418,7 +12949,7 @@
 "classname" "static_lamp_lightbulb-caged"
 "testanim" "idle"
 }
-// entity 191
+// entity 209
 {
 "classname" "static_corona_orange"
 "scale" "1.0"
@@ -12426,7 +12957,7 @@
 "testanim" "idle"
 "origin" "-704.00 -1279.00 283.00"
 }
-// entity 192
+// entity 210
 {
 "origin" "-711.00 -1472.00 288.00"
 "angle" "-2"
@@ -12435,7 +12966,7 @@
 "classname" "static_lamp_lightbulb-caged"
 "testanim" "idle"
 }
-// entity 193
+// entity 211
 {
 "classname" "static_corona_orange"
 "scale" "1.0"
@@ -12443,7 +12974,7 @@
 "testanim" "idle"
 "origin" "-704.00 -1471.00 283.00"
 }
-// entity 194
+// entity 212
 {
 "origin" "-359.00 -1472.00 288.00"
 "angle" "-2"
@@ -12452,7 +12983,7 @@
 "classname" "static_lamp_lightbulb-caged"
 "testanim" "idle"
 }
-// entity 195
+// entity 213
 {
 "classname" "static_corona_orange"
 "scale" "1.0"
@@ -12460,7 +12991,7 @@
 "testanim" "idle"
 "origin" "-352.00 -1471.00 283.00"
 }
-// entity 196
+// entity 214
 {
 "origin" "-7.00 -1472.00 288.00"
 "angle" "-2"
@@ -12469,7 +13000,7 @@
 "classname" "static_lamp_lightbulb-caged"
 "testanim" "idle"
 }
-// entity 197
+// entity 215
 {
 "classname" "static_corona_orange"
 "scale" "1.0"
@@ -12477,7 +13008,7 @@
 "testanim" "idle"
 "origin" " 0.00 -1471.00 283.00"
 }
-// entity 198
+// entity 216
 {
 "origin" "-7.00 -576.00 288.00"
 "angle" "-2"
@@ -12486,7 +13017,7 @@
 "classname" "static_lamp_lightbulb-caged"
 "testanim" "idle"
 }
-// entity 199
+// entity 217
 {
 "classname" "static_corona_orange"
 "scale" "1.0"
@@ -12494,7 +13025,7 @@
 "testanim" "idle"
 "origin" " 0.00 -575.00 283.00"
 }
-// entity 200
+// entity 218
 {
 "origin" "-359.00 -576.00 288.00"
 "angle" "-2"
@@ -12503,7 +13034,7 @@
 "classname" "static_lamp_lightbulb-caged"
 "testanim" "idle"
 }
-// entity 201
+// entity 219
 {
 "classname" "static_corona_orange"
 "scale" "1.0"
@@ -12511,7 +13042,7 @@
 "testanim" "idle"
 "origin" "-352.00 -575.00 283.00"
 }
-// entity 202
+// entity 220
 {
 "origin" "-711.00 -576.00 288.00"
 "angle" "-2"
@@ -12520,7 +13051,7 @@
 "classname" "static_lamp_lightbulb-caged"
 "testanim" "idle"
 }
-// entity 203
+// entity 221
 {
 "classname" "static_corona_orange"
 "scale" "1.0"
@@ -12528,7 +13059,7 @@
 "testanim" "idle"
 "origin" "-704.00 -575.00 283.00"
 }
-// entity 204
+// entity 222
 {
 "origin" "-7.00 -864.00 288.00"
 "angle" "-2"
@@ -12537,7 +13068,7 @@
 "classname" "static_lamp_lightbulb-caged"
 "testanim" "idle"
 }
-// entity 205
+// entity 223
 {
 "classname" "static_corona_orange"
 "scale" "1.0"
@@ -12545,7 +13076,7 @@
 "testanim" "idle"
 "origin" " 0.00 -863.00 283.00"
 }
-// entity 206
+// entity 224
 {
 "origin" "-7.00 -1152.00 288.00"
 "angle" "-2"
@@ -12554,7 +13085,7 @@
 "classname" "static_lamp_lightbulb-caged"
 "testanim" "idle"
 }
-// entity 207
+// entity 225
 {
 "classname" "static_corona_orange"
 "scale" "1.0"
@@ -12562,7 +13093,7 @@
 "testanim" "idle"
 "origin" " 0.00 -1151.00 283.00"
 }
-// entity 208
+// entity 226
 {
 "classname" "detail"
 // brush 0
@@ -12622,7 +13153,7 @@
   }
  }
 }
-// entity 209
+// entity 227
 {
 "classname" "detail"
 // brush 0
@@ -12639,7 +13170,7 @@
   }
  }
 }
-// entity 210
+// entity 228
 {
 "classname" "detail"
 // brush 0
@@ -12656,7 +13187,7 @@
   }
  }
 }
-// entity 211
+// entity 229
 {
 "classname" "detail"
 // brush 0
@@ -12669,7 +13200,7 @@
 ( 3776 -584 160 ) ( 3776 -584 0 ) ( 3776 -568 0 ) common/nodraw 24 -39 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 212
+// entity 230
 {
 "classname" "detail"
 // brush 0
@@ -12682,7 +13213,7 @@
 ( 3776 -392 0 ) ( 3776 -376 0 ) ( 3776 -376 160 ) common/nodraw 24 -39 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 213
+// entity 231
 {
 "classname" "detail"
 // brush 0
@@ -12704,7 +13235,7 @@
 ( 3784 -400 160 ) ( 3784 -592 160 ) ( 3784 -592 0 ) forteress/old_wall -101 -32 0.00 1.250000 1.250000 0 0 0 
 }
 }
-// entity 214
+// entity 232
 {
 "classname" "detail"
 // brush 0
@@ -12721,7 +13252,7 @@
   }
  }
 }
-// entity 215
+// entity 233
 {
 "classname" "detail"
 // brush 0
@@ -12738,7 +13269,7 @@
   }
  }
 }
-// entity 216
+// entity 234
 {
 "classname" "detail"
 // brush 0
@@ -12769,7 +13300,7 @@
 ( 3416 -1406 212 ) ( 3416 -1406 204 ) ( 3416 -1254 204 ) common/nodraw 0 -17 -180.00 0.500000 -0.500000 536870912 2224 0 
 }
 }
-// entity 217
+// entity 235
 {
 "classname" "detail"
 // brush 0
@@ -12800,7 +13331,7 @@
 ( 2754 -392 212 ) ( 2754 -392 204 ) ( 2906 -392 204 ) common/nodraw 0 -17 -180.00 0.500000 -0.500000 536870912 2224 0 
 }
 }
-// entity 218
+// entity 236
 {
 "origin" "4580.00 -1010.00  0.00"
 "angles" "0 0 0"
@@ -12809,7 +13340,7 @@
 "scale" "1.0"
 "classname" "static_furniture_simplemetaldesk"
 }
-// entity 219
+// entity 237
 {
 "angles" "0 0 0"
 "origin" "4580.64 -1029.54 50.83"
@@ -12818,7 +13349,7 @@
 "scale" "1.0"
 "classname" "static_furniture_typewriter"
 }
-// entity 220
+// entity 238
 {
 "angles" "0.00 180.00 0.00"
 "origin" "4591.28 -1024.46  0.00"
