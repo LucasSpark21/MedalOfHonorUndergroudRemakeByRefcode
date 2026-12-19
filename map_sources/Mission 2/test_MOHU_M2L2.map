@@ -9971,7 +9971,7 @@
 "angle" "0"
 "testanim" "idle"
 "targetname" "shower_sound"
-"origin" "460 -1706 192"
+"origin" "460 -1154 192"
 "classname" "sound_speaker"
 }
 // entity 6

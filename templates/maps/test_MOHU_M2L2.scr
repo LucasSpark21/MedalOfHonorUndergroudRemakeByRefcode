@@ -10,6 +10,7 @@ level waittill spawn
 	// Son
 	soundtrack music/MOHU_M2L2.mus
 	$shower_sound exec global/loopsound.scr mohu_m2l1_shower
+	$us_radio exec global/loopsound.scr m2l1_radio1
 	
 	// Objectifs
 	waitthread global/objectives.scr::add_objectives 1 2 "[localized_mohu_m2l2_1]" $archives.origin
