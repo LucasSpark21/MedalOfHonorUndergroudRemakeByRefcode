@@ -26106,10 +26106,10 @@
 }
 // entity 165
 {
-"angle" "180"
-"origin" "-1353.00 208.00 -552.00"
+"angle" "270"
+"origin" "-1378.00 169.00 -552.00"
 "testanim" "idle"
-"model" "static/vehicle_opeltruck.tik"
+"model" "vehicles/gmctruck_opening.tik"
 "scale" "1.0"
 "classname" "static_vehicle_german_opeltruck"
 }
