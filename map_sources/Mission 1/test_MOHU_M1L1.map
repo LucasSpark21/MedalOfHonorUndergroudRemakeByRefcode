@@ -112649,9 +112649,9 @@
 {
 "origin" "4001.00 -5958.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1560
 {
@@ -112889,81 +112889,81 @@
 "angle" "315"
 "origin" "3980.00 -5496.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1577
 {
 "angle" "90"
 "origin" "5945.00 -6021.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1578
 {
 "angle" "180"
 "origin" "5713.00 -5605.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1579
 {
 "angle" "180"
 "origin" "6694.00 -5233.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1580
 {
 "angle" "270"
 "origin" "5986.00 -1161.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1581
 {
 "angle" "180"
 "origin" "6750.00 -2208.00 -6663.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1582
 {
 "angle" "0"
 "origin" "5081.00 -1812.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1583
 {
 "angle" "0"
 "origin" "3563.00 -2504.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1584
 {
 "angle" "180"
 "origin" "5123.00 545.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1585
 {
@@ -113079,9 +113079,9 @@
 "angle" "0"
 "origin" "-1486.00 -1584.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1592
 {
@@ -113107,27 +113107,27 @@
 "angle" "0"
 "origin" "-2429.00 -2026.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1593
 {
 "angle" "0"
 "origin" "-2086.00 433.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1594
 {
 "angle" "270"
 "origin" "-2759.00 1710.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1595
 {
@@ -113151,108 +113151,108 @@
 "angle" "0"
 "origin" "-5944.00 410.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1596
 {
 "angle" "0"
 "origin" "-5955.00 -2737.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1597
 {
 "angle" "90"
 "origin" "-4639.00 -24.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1598
 {
 "angle" "90"
 "origin" "-5519.00 -4039.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1599
 {
 "angle" "90"
 "origin" "-5060.00 -4623.00 -6612.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1600
 {
 "angle" "45"
 "origin" "-4826.00 -5562.00 -6612.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1601
 {
 "angle" "45"
 "origin" "-6106.00 -5317.00 -6612.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1602
 {
 "angle" "45"
 "origin" "-6060.00 -6584.00 -6612.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1603
 {
 "angle" "90"
 "origin" "-5687.00 -6651.00 -6612.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1604
 {
 "angle" "90"
 "origin" "-5397.00 -6701.00 -6612.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1605
 {
 "angle" "90"
 "origin" "-5885.00 -6788.00 -6612.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1606
 {
 "angle" "0"
 "origin" "-2750.00 -3610.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1607
 {
