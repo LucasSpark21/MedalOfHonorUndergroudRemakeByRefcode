@@ -9923,6 +9923,7 @@
 "model" "human/german_afrika_officer.tik"
 "scale" "1.0"
 "classname" "ai_german_afrikacorps_officer"
+"health" "70"
 }
 // entity 2
 {
@@ -11941,10 +11942,10 @@
 "type_disguise" "salute"
 "type_grenade" "grenade"
 "gun" "MP40"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "ammo_grenade" "0"
@@ -11955,8 +11956,8 @@
 }
 // entity 151
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "Mauser KAR 98K"
@@ -11973,10 +11974,10 @@
 "mindist" "64"
 "hearing" "896"
 "sight" "896"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "disguise_range" "256"
@@ -11998,10 +11999,10 @@
 "type_disguise" "salute"
 "type_grenade" "grenade"
 "gun" "MP40"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "ammo_grenade" "0"
@@ -12023,10 +12024,10 @@
 "type_disguise" "salute"
 "type_grenade" "grenade"
 "gun" "MP40"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "ammo_grenade" "0"
@@ -12037,8 +12038,8 @@
 }
 // entity 154
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "Mauser KAR 98K"
@@ -12055,10 +12056,10 @@
 "mindist" "64"
 "hearing" "896"
 "sight" "896"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "disguise_range" "256"
@@ -12069,8 +12070,8 @@
 }
 // entity 155
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "MP40"
@@ -12087,10 +12088,10 @@
 "mindist" "64"
 "hearing" "896"
 "sight" "896"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "disguise_range" "256"
@@ -12101,8 +12102,8 @@
 }
 // entity 156
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "65"
 "maxdist" "448"
 "leash" "1216"
 "gun" "Mauser KAR 98K"
@@ -12119,10 +12120,10 @@
 "mindist" "64"
 "hearing" "896"
 "sight" "896"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "disguise_range" "256"
@@ -12133,8 +12134,8 @@
 }
 // entity 157
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "Mauser KAR 98K"
@@ -12151,10 +12152,10 @@
 "mindist" "64"
 "hearing" "896"
 "sight" "896"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "disguise_range" "256"
@@ -12165,8 +12166,8 @@
 }
 // entity 158
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "MP40"
@@ -12183,10 +12184,10 @@
 "mindist" "64"
 "hearing" "896"
 "sight" "896"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "disguise_range" "256"
@@ -12197,8 +12198,8 @@
 }
 // entity 159
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "Mauser KAR 98K"
@@ -12215,10 +12216,10 @@
 "mindist" "64"
 "hearing" "896"
 "sight" "896"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "disguise_range" "256"
@@ -12229,8 +12230,8 @@
 }
 // entity 160
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "MP40"
@@ -12247,10 +12248,10 @@
 "mindist" "64"
 "hearing" "896"
 "sight" "896"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "disguise_range" "256"
@@ -12261,8 +12262,8 @@
 }
 // entity 161
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "MP40"
@@ -12279,10 +12280,10 @@
 "mindist" "64"
 "hearing" "896"
 "sight" "896"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "disguise_range" "256"
@@ -12293,8 +12294,8 @@
 }
 // entity 162
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "MP40"
@@ -12311,10 +12312,10 @@
 "mindist" "64"
 "hearing" "896"
 "sight" "896"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "disguise_range" "256"
@@ -12325,8 +12326,8 @@
 }
 // entity 163
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "Mauser KAR 98K"
@@ -12343,10 +12344,10 @@
 "mindist" "64"
 "hearing" "896"
 "sight" "896"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "disguise_range" "256"
@@ -12357,8 +12358,8 @@
 }
 // entity 164
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "Mauser KAR 98K"
@@ -12375,10 +12376,10 @@
 "mindist" "64"
 "hearing" "896"
 "sight" "896"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "disguise_range" "256"
@@ -12389,8 +12390,8 @@
 }
 // entity 165
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "Mauser KAR 98K"
@@ -12407,10 +12408,10 @@
 "mindist" "64"
 "hearing" "896"
 "sight" "896"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "disguise_range" "256"
@@ -12421,8 +12422,8 @@
 }
 // entity 166
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "Mauser KAR 98K"
@@ -12439,10 +12440,10 @@
 "mindist" "64"
 "hearing" "896"
 "sight" "896"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "disguise_range" "256"
@@ -12453,8 +12454,8 @@
 }
 // entity 167
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "Mauser KAR 98K"
@@ -12471,10 +12472,10 @@
 "mindist" "64"
 "hearing" "896"
 "sight" "896"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "disguise_range" "256"
@@ -12485,8 +12486,8 @@
 }
 // entity 168
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "Mauser KAR 98K"
@@ -12503,10 +12504,10 @@
 "mindist" "64"
 "hearing" "896"
 "sight" "896"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "disguise_range" "256"
@@ -12517,8 +12518,8 @@
 }
 // entity 169
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "Mauser KAR 98K"
@@ -12535,10 +12536,10 @@
 "mindist" "64"
 "hearing" "896"
 "sight" "896"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "disguise_range" "256"
@@ -12549,8 +12550,8 @@
 }
 // entity 170
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "Mauser KAR 98K"
@@ -12567,10 +12568,10 @@
 "mindist" "64"
 "hearing" "896"
 "sight" "896"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "disguise_range" "256"
@@ -12581,8 +12582,8 @@
 }
 // entity 171
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "MP40"
@@ -12599,10 +12600,10 @@
 "mindist" "64"
 "hearing" "896"
 "sight" "896"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "disguise_range" "256"
@@ -12613,8 +12614,8 @@
 }
 // entity 172
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "Mauser KAR 98K"
@@ -12631,10 +12632,10 @@
 "mindist" "64"
 "hearing" "896"
 "sight" "896"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "disguise_range" "256"
@@ -12645,8 +12646,8 @@
 }
 // entity 173
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "Mauser KAR 98K"
@@ -12663,10 +12664,10 @@
 "mindist" "64"
 "hearing" "896"
 "sight" "896"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "disguise_range" "256"
@@ -12677,8 +12678,8 @@
 }
 // entity 174
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "Mauser KAR 98K"
@@ -12695,10 +12696,10 @@
 "mindist" "64"
 "hearing" "896"
 "sight" "896"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "disguise_range" "256"
@@ -12709,8 +12710,8 @@
 }
 // entity 175
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "Mauser KAR 98K"
@@ -12727,10 +12728,10 @@
 "mindist" "64"
 "hearing" "896"
 "sight" "896"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "noticescale" "100"
 "fixedleash" "0"
-"enemysharerange" "0"
+"enemysharerange" "10"
 "waittrigger" "0"
 "accuracy" "20"
 "disguise_range" "256"
@@ -12746,11 +12747,12 @@
 "model" "human/german_afrika_officer.tik"
 "scale" "1.0"
 "classname" "ai_german_afrikacorps_officer"
+"health" "70"
 }
 // entity 177
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "Mauser KAR 98K"
@@ -12781,8 +12783,8 @@
 }
 // entity 178
 {
-"ammo_grenade" "4"
-"health" "35"
+"ammo_grenade" "0"
+"health" "70"
 "maxdist" "448"
 "leash" "1216"
 "gun" "Mauser KAR 98K"
@@ -12827,7 +12829,7 @@
 "enemysharerange" "300"
 "fixedleash" "0"
 "noticescale" "100"
-"sound_awareness" "100"
+"sound_awareness" "30"
 "type_grenade" "grenade"
 "type_disguise" "sentry"
 "type_attack" "alarm"
