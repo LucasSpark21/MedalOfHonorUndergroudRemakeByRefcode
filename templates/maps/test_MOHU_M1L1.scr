@@ -308,7 +308,7 @@ use_garage_switch:
 		end
 	level.garage_opening = 1
 	local.closed_position = $garage_door.origin
-	$garage_door playsound door_metal_open_move1
+	$garage_door playsound flywheel
 	$garage_door open $player
 	local.next_warning = level.time + 10
 	local.door_position = $garage_door.origin
@@ -325,6 +325,9 @@ use_garage_switch:
 	if (!(isalive $friendly))
 		end
 
+	$clip_truck1 remove
+	$clip_truck2 remove
+	$clip_truck3 remove
 	$player stufftext "tmstop"
 	$player stufftext "tmstart sound/music/Script_M1_Paris_truck.mp3"
 	waitthread global/objectives.scr::add_objectives 5 3
@@ -449,7 +452,7 @@ rotatedown local.amount:
 end
 
 library_soldier local.origin:
-	local.soldier = spawn human/german_wehrmact_soldier "origin" local.origin "gun" "MP40" "type_idle" "idle" "type_attack" "turret" "leash" "10000" "maxdist" "2048"
+	local.soldier = spawn human/vichy_millice_soldier "origin" local.origin "gun" "MP40" "type_idle" "idle" "type_attack" "turret" "leash" "10000" "maxdist" "2048"
 	local.soldier runto $friendly.origin
 end
 

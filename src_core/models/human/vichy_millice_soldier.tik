@@ -1,0 +1,61 @@
+TIKI
+setup
+{
+    scale 0.52
+
+    // Corps du milicien
+    path models/human/german_kreigsmarine
+    skelmodel kreigsmarine.skd
+
+    surface pants shader mobfr-pants3
+    surface top shader vichy-micilice-shirt
+
+    // Tete
+    path models/human/heads
+    skelmodel head8.skd
+    surface head shader vichy-micilice-face
+
+    // Mains
+    path models/human/hands
+    skelmodel hand.skd
+    surface hand shader vichy-micilice-hands
+
+    // Beret francais
+    path models/gear
+    skelmodel bberet.skd
+    surface bberet shader vichy-micilice-beret
+
+    // A COMPLETER :
+    // Equipements et armes du NPC
+}
+
+init
+{
+	server
+	{
+      	classname Actor
+		setsize "-16 -16 0" "16 16 92"
+		german
+		health 100
+		weapon "Mauser KAR 98K"
+
+		// Make him mumble but not breathe steam
+		exec global/breathe.scr 0 1
+
+		// Set up the helmet for popping off
+		// <surface to turn off> <model to spawn> <speed to throw it at> <damage multiplier for helmet shots>
+		sethelmet "models/gear/german_helmet.tik" 150 0.1 "outside" "inside" 
+	}
+}
+
+//
+// include the base animations definition
+//
+
+
+$include models/human/new_generic_human.tik
+$include models/human/animation/dialogue/generic_dialogue_german.tik
+//$include models/human/animation/helmet_flyoff/helmet_flyoff_german_wehrmact.tik
+
+/*QUAKED ai_vichy_millice_soldier (1.0 0.5 0.0) (-16 -16 0) (16 16 92)
+*/

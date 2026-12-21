@@ -1,0 +1,97 @@
+main:
+	exec global/exploder.scr
+	exec global/ai.scr
+	exec global/ambient.scr m2l2a
+
+level waittill spawn
+	// Armes
+	thread init_weapons
+	
+	// Son
+	soundtrack music/MOHU_M2L2.mus
+	$shower_sound exec global/loopsound.scr mohu_m2l1_shower
+	$us_radio exec global/loopsound.scr m2l1_radio1
+	
+	// Objectifs
+	waitthread global/objectives.scr::add_objectives 1 2 "[localized_mohu_m2l2_1]" $archives.origin
+	waitthread global/objectives.scr::add_objectives 2 2 "[localized_mohu_m2l2_2]" $suit.origin
+	waitthread global/objectives.scr::add_objectives 3 2 "[localized_mohu_m2l2_3]" $us_radio.origin
+	waitthread global/objectives.scr::add_objectives 4 2 "[localized_mohu_m2l2_4]" $chair_moved.origin
+	waitthread global/objectives.scr::current_objectives 1	
+	
+	$chair_moved hide
+end
+
+init_weapons:
+	$player take weapons/colt45.tik
+	$player take weapons/p38.tik
+	$player take weapons/m1_garand.tik
+	$player take weapons/kar98.tik
+	$player take weapons/springfield.tik
+	$player take weapons/kar98sniper.tik
+	$player take weapons/thompsonsmg.tik
+	$player take weapons/mp40.tik
+	$player take weapons/bar.tik
+	$player take weapons/mp44.tik
+	$player take weapons/bazooka.tik
+	$player take weapons/panzerschrek.tik
+	$player take weapons/shotgun.tik
+
+	$player item weapons/silencedpistol.tik
+	$player item weapons/mp40.tik
+	
+	$player ammo pistol 24
+	$player ammo smg 300
+
+	waitframe
+	$player useweaponclass pistol
+end
+
+start_music:
+	$trigger_start_music remove
+ 	$player stufftext "tmstartloop sound/music/mus_16a_mystery.mp3"
+end
+
+takearchives:
+	$archives remove
+	$player playsound pickup_papers
+	waitthread global/objectives.scr::add_objectives 1 3 "[localized_mohu_m2l2_1]" $archives.origin
+	waitthread global/objectives.scr::current_objectives 2
+end
+
+move_chair:
+	$chair_moved playsound m3l2_blocked_door1
+	$chair_notmoved remove
+	$chair_moved show
+	waitthread global/objectives.scr::add_objectives 4 3 "[localized_mohu_m2l2_4]" $chair_moved.origin
+end
+
+diguise:
+	// Get unifom
+	waitthread global/items.scr::add_item "uniform"
+	$suit playsound pickup_uniform
+	$suit remove
+	$player.has_disguise = 1
+	
+	// Get papers
+	$papers playsound pickup_papers
+	$papers remove
+	waitthread global/items.scr::add_item "papers_level1"
+	
+	waitthread global/objectives.scr::add_objectives 2 3 "[localized_mohu_m2l2_2]" $suit.origin
+	waitthread global/objectives.scr::current_objectives 3
+end
+
+message_send:
+	$us_radio playsound m4l3_radiosend
+	$us_radio model animate/military_radio.tik
+
+	waitthread global/objectives.scr::add_objectives 3 3 "[localized_mohu_m2l2_3]" $us_radio.origin
+	waitthread global/objectives.scr::add_objectives 5 2 "[localized_mohu_m2l2_5]" $endlevel.origin
+	waitthread global/objectives.scr::current_objectives 5
+end
+
+endlevel:
+	waitthread global/objectives.scr::add_objectives 5 3 "[localized_mohu_m2l2_5]" $endlevel.origin
+	exec global/missioncomplete.scr transfer//test_MOHU_M2L3 1
+end

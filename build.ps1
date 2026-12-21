@@ -80,7 +80,7 @@ foreach ($Lang in $Languages) {
 
     # 5. Créer le fichier .pk3
     $VersionSuffix = if (-not [string]::IsNullOrEmpty($Version)) { "_$Version" } else { "" }
-    $Pk3Name = "${ModName}_${Lang}${VersionSuffix}.pk3"
+    $Pk3Name = "${ModName}.pk3"
     $Pk3Path = Join-Path $DistDir $Pk3Name
     
     # Les PK3 sont des ZIP Deflate avec des chemins internes séparés par des /.

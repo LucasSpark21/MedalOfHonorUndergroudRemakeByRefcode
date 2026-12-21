@@ -112649,9 +112649,9 @@
 {
 "origin" "4001.00 -5958.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1560
 {
@@ -112889,81 +112889,81 @@
 "angle" "315"
 "origin" "3980.00 -5496.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1577
 {
 "angle" "90"
 "origin" "5945.00 -6021.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1578
 {
 "angle" "180"
 "origin" "5713.00 -5605.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1579
 {
 "angle" "180"
 "origin" "6694.00 -5233.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1580
 {
 "angle" "270"
 "origin" "5986.00 -1161.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1581
 {
 "angle" "180"
 "origin" "6750.00 -2208.00 -6663.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1582
 {
 "angle" "0"
 "origin" "5081.00 -1812.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1583
 {
 "angle" "0"
 "origin" "3563.00 -2504.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1584
 {
 "angle" "180"
 "origin" "5123.00 545.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1585
 {
@@ -113079,9 +113079,9 @@
 "angle" "0"
 "origin" "-1486.00 -1584.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1592
 {
@@ -113107,27 +113107,27 @@
 "angle" "0"
 "origin" "-2429.00 -2026.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1593
 {
 "angle" "0"
 "origin" "-2086.00 433.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1594
 {
 "angle" "270"
 "origin" "-2759.00 1710.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1595
 {
@@ -113151,108 +113151,108 @@
 "angle" "0"
 "origin" "-5944.00 410.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1596
 {
 "angle" "0"
 "origin" "-5955.00 -2737.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1597
 {
 "angle" "90"
 "origin" "-4639.00 -24.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1598
 {
 "angle" "90"
 "origin" "-5519.00 -4039.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1599
 {
 "angle" "90"
 "origin" "-5060.00 -4623.00 -6612.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1600
 {
 "angle" "45"
 "origin" "-4826.00 -5562.00 -6612.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1601
 {
 "angle" "45"
 "origin" "-6106.00 -5317.00 -6612.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1602
 {
 "angle" "45"
 "origin" "-6060.00 -6584.00 -6612.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1603
 {
 "angle" "90"
 "origin" "-5687.00 -6651.00 -6612.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1604
 {
 "angle" "90"
 "origin" "-5397.00 -6701.00 -6612.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1605
 {
 "angle" "90"
 "origin" "-5885.00 -6788.00 -6612.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1606
 {
 "angle" "0"
 "origin" "-2750.00 -3610.00 -6669.00"
 "testanim" "idle"
-"model" "human/german_wehrmact_soldier.tik"
+"model" "human/vichy_millice_soldier.tik"
 "scale" "1.0"
-"classname" "ai_german_wehrmact_soldier"
+"classname" "ai_vichy_millice_soldier"
 }
 // entity 1607
 {
@@ -114160,6 +114160,48 @@
 }
 // entity 1734
 {
+"$targetname" "clip_truck2"
+"classname" "clip_truck"
+// brush 0
+{
+( -5708 -5408 -6596 ) ( -5708 -5734 -6596 ) ( -5590 -5734 -6596 ) common/clipall 0 0 0.00 1 1 983040 2193 0 
+( -5600 -5824 -6564 ) ( -5718 -5824 -6564 ) ( -5718 -5498 -6564 ) common/clipall 0 0 0.00 1 1 983040 2193 0 
+( -5608 -5746 -6568 ) ( -5608 -5420 -6568 ) ( -5608 -5420 -6688 ) common/clipall 0 0 0.00 1 1 983040 2193 0 
+( -5600 -5630 -6568 ) ( -5718 -5630 -6568 ) ( -5718 -5630 -6688 ) common/clipall 0 0 0.00 1 1 983040 2193 0 
+( -5714 -5446 -6684 ) ( -5714 -5772 -6684 ) ( -5714 -5772 -6804 ) common/clipall 0 0 0.00 1 1 983040 2193 0 
+( -5734 -5688 -6558 ) ( -5616 -5688 -6558 ) ( -5616 -5688 -6678 ) common/clipall 0 0 0.00 1 1 983040 2193 0 
+}
+}
+// entity 1735
+{
+"$targetname" "clip_truck1"
+"classname" "clip_truck"
+// brush 0
+{
+( -5696 -5408 -6688 ) ( -5696 -5734 -6688 ) ( -5578 -5734 -6688 ) common/clipall 0 0 0.00 1 1 983040 2193 0 
+( -5602 -5824 -6542 ) ( -5720 -5824 -6542 ) ( -5720 -5498 -6542 ) common/clipall 0 0 0.00 1 1 983040 2193 0 
+( -5602 -5742 -6568 ) ( -5602 -5416 -6568 ) ( -5602 -5416 -6688 ) common/clipall 0 0 0.00 1 1 983040 2193 0 
+( -5610 -5434 -6568 ) ( -5728 -5434 -6568 ) ( -5728 -5434 -6688 ) common/clipall 0 0 0.00 1 1 983040 2193 0 
+( -5722 -5478 -6630 ) ( -5722 -5804 -6630 ) ( -5722 -5804 -6750 ) common/clipall 0 0 0.00 1 1 983040 2193 0 
+( -5720 -5634 -6558 ) ( -5602 -5634 -6558 ) ( -5602 -5634 -6678 ) common/clipall 0 0 0.00 1 1 983040 2193 0 
+}
+}
+// entity 1736
+{
+"$targetname" "clip_truck3"
+"classname" "clip_truck"
+// brush 0
+{
+( -5712 -5408 -6688 ) ( -5712 -5734 -6688 ) ( -5594 -5734 -6688 ) common/clipall 0 0 0.00 1 1 983040 2193 0 
+( -5608 -5824 -6596 ) ( -5726 -5824 -6596 ) ( -5726 -5498 -6596 ) common/clipall 0 0 0.00 1 1 983040 2193 0 
+( -5608 -5746 -6568 ) ( -5608 -5420 -6568 ) ( -5608 -5420 -6688 ) common/clipall 0 0 0.00 1 1 983040 2193 0 
+( -5600 -5630 -6568 ) ( -5718 -5630 -6568 ) ( -5718 -5630 -6688 ) common/clipall 0 0 0.00 1 1 983040 2193 0 
+( -5714 -5446 -6684 ) ( -5714 -5772 -6684 ) ( -5714 -5772 -6804 ) common/clipall 0 0 0.00 1 1 983040 2193 0 
+( -5734 -5760 -6558 ) ( -5616 -5760 -6558 ) ( -5616 -5760 -6678 ) common/clipall 0 0 0.00 1 1 983040 2193 0 
+}
+}
+// entity 1737
+{
 "angle" "90"
 "origin" "-5776.00 -5828.00 -6604.00"
 "testanim" "idle"
@@ -114167,7 +114209,7 @@
 "scale" "1.0"
 "classname" "static_item_switch1"
 }
-// entity 1735
+// entity 1738
 {
 "angle" "270"
 "origin" "6427.69 -5799.72 -6667.48"
@@ -114176,7 +114218,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_barbwire-long-two-post"
 }
-// entity 1736
+// entity 1739
 {
 "angle" "270"
 "origin" "6192.00 -5903.00 -6689.00"
@@ -114185,7 +114227,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_hedgehog-cluster-three"
 }
-// entity 1737
+// entity 1740
 {
 "origin" "6794.89 -5393.31 -6667.48"
 "testanim" "idle"
@@ -114193,7 +114235,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_barbwire-long-two-post"
 }
-// entity 1738
+// entity 1741
 {
 "testanim" "idle"
 "origin" "4152.00 -1174.00 -6632.00"
@@ -114201,7 +114243,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 1739
+// entity 1742
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -114209,7 +114251,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "4790.20 -6333.80 -6680.00"
 }
-// entity 1740
+// entity 1743
 {
 "classname" "detail"
 // brush 0
@@ -114249,7 +114291,7 @@
 ( 3336 -5591 -5676 ) ( 3488 -5591 -5670 ) ( 3488 -5591 -5682 ) common/nodraw -32 -29 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1741
+// entity 1744
 {
 "classname" "detail"
 // brush 0
@@ -114289,7 +114331,7 @@
 ( 3336 -5807 -5676 ) ( 3488 -5807 -5670 ) ( 3488 -5807 -5682 ) common/nodraw -32 -29 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1742
+// entity 1745
 {
 "classname" "detail"
 // brush 0
@@ -114329,7 +114371,7 @@
 ( 3336 -6023 -5676 ) ( 3488 -6023 -5670 ) ( 3488 -6023 -5682 ) common/nodraw -32 -29 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1743
+// entity 1746
 {
 "classname" "detail"
 // brush 0
@@ -114369,7 +114411,7 @@
 ( 3750.735352 -5016.265137 -5676 ) ( 3858.214844 -5123.745117 -5670 ) ( 3858.214844 -5123.745117 -5682 ) common/nodraw -44 -31 0.00 0.707031 1 536870912 2224 0 
 }
 }
-// entity 1744
+// entity 1747
 {
 "classname" "detail"
 // brush 0
@@ -114409,7 +114451,7 @@
 ( 3598 -5169 -5676 ) ( 3705.480469 -5276.480469 -5670 ) ( 3705.480469 -5276.480469 -5682 ) common/nodraw 45 -28 -180.00 0.707031 -1 536870912 2224 0 
 }
 }
-// entity 1745
+// entity 1748
 {
 "classname" "detail"
 // brush 0
@@ -114449,7 +114491,7 @@
 ( 3445.264648 -5321.734863 -5676 ) ( 3552.745117 -5429.215332 -5670 ) ( 3552.745117 -5429.215332 -5682 ) common/nodraw 24 -28 -180.00 0.707520 -1 536870912 2224 0 
 }
 }
-// entity 1746
+// entity 1749
 {
 "classname" "detail"
 // brush 0
@@ -114489,7 +114531,7 @@
 ( 5005 -6866 -5420 ) ( 4853 -6866 -5414 ) ( 4853 -6866 -5426 ) common/nodraw 12 -32 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1747
+// entity 1750
 {
 "classname" "detail"
 // brush 0
@@ -114529,7 +114571,7 @@
 ( 5005 -6650 -5420 ) ( 4853 -6650 -5414 ) ( 4853 -6650 -5426 ) common/nodraw 12 -32 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1748
+// entity 1751
 {
 "classname" "detail"
 // brush 0
@@ -114569,7 +114611,7 @@
 ( 5005 -6434 -5420 ) ( 4853 -6434 -5414 ) ( 4853 -6434 -5426 ) common/nodraw 12 -32 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1749
+// entity 1752
 {
 "classname" "detail"
 // brush 0
@@ -114609,7 +114651,7 @@
 ( 4440 -4887 -5676 ) ( 4440 -5039 -5670 ) ( 4440 -5039 -5682 ) common/nodraw -16 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1750
+// entity 1753
 {
 "classname" "detail"
 // brush 0
@@ -114649,7 +114691,7 @@
 ( 4224 -4887 -5676 ) ( 4224 -5039 -5670 ) ( 4224 -5039 -5682 ) common/nodraw -16 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1751
+// entity 1754
 {
 "classname" "detail"
 // brush 0
@@ -114689,7 +114731,7 @@
 ( 4008 -4887 -5676 ) ( 4008 -5039 -5670 ) ( 4008 -5039 -5682 ) common/nodraw -16 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1752
+// entity 1755
 {
 "classname" "detail"
 // brush 0
@@ -114729,7 +114771,7 @@
 ( 5017 -6222 -5676 ) ( 4865 -6222 -5670 ) ( 4865 -6222 -5682 ) common/nodraw -1 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1753
+// entity 1756
 {
 "classname" "detail"
 // brush 0
@@ -114769,7 +114811,7 @@
 ( 5017 -6006 -5676 ) ( 4865 -6006 -5670 ) ( 4865 -6006 -5682 ) common/nodraw -1 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1754
+// entity 1757
 {
 "classname" "detail"
 // brush 0
@@ -114809,7 +114851,7 @@
 ( 5017 -5790 -5676 ) ( 4865 -5790 -5670 ) ( 4865 -5790 -5682 ) common/nodraw -1 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1755
+// entity 1758
 {
 "classname" "detail"
 // brush 0
@@ -114849,7 +114891,7 @@
 ( 5603 -1179 -5692 ) ( 5755 -1179 -5686 ) ( 5755 -1179 -5698 ) common/nodraw -5 -47 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1756
+// entity 1759
 {
 "classname" "detail"
 // brush 0
@@ -114889,7 +114931,7 @@
 ( 5603 -1395 -5692 ) ( 5755 -1395 -5686 ) ( 5755 -1395 -5698 ) common/nodraw -5 -47 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1757
+// entity 1760
 {
 "classname" "detail"
 // brush 0
@@ -114929,7 +114971,7 @@
 ( 5603 -1587 -5692 ) ( 5755 -1587 -5686 ) ( 5755 -1587 -5698 ) common/nodraw -5 -47 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1758
+// entity 1761
 {
 "classname" "detail"
 // brush 0
@@ -114969,7 +115011,7 @@
 ( 5656 -2567 -5412 ) ( 5808 -2567 -5406 ) ( 5808 -2567 -5418 ) common/nodraw -16 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1759
+// entity 1762
 {
 "classname" "detail"
 // brush 0
@@ -115009,7 +115051,7 @@
 ( 5656 -2783 -5412 ) ( 5808 -2783 -5406 ) ( 5808 -2783 -5418 ) common/nodraw -16 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1760
+// entity 1763
 {
 "classname" "detail"
 // brush 0
@@ -115049,7 +115091,7 @@
 ( 5656 -2999 -5412 ) ( 5808 -2999 -5406 ) ( 5808 -2999 -5418 ) common/nodraw -16 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1761
+// entity 1764
 {
 "classname" "detail"
 // brush 0
@@ -115089,7 +115131,7 @@
 ( 5656 -3215 -5412 ) ( 5808 -3215 -5406 ) ( 5808 -3215 -5418 ) common/nodraw -16 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1762
+// entity 1765
 {
 "classname" "detail"
 // brush 0
@@ -115129,7 +115171,7 @@
 ( 5656 -2351 -5412 ) ( 5808 -2351 -5406 ) ( 5808 -2351 -5418 ) common/nodraw -16 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1763
+// entity 1766
 {
 "testanim" "idle"
 "origin" "3877.00 -781.00 -6608.00"
@@ -115137,7 +115179,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 1764
+// entity 1767
 {
 "testanim" "idle"
 "origin" "4161.00 -3436.00 -6760.00"
@@ -115145,7 +115187,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 1765
+// entity 1768
 {
 "testanim" "idle"
 "origin" "3619.00 -3503.00 -6565.00"
@@ -115153,7 +115195,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 1766
+// entity 1769
 {
 "classname" "detail"
 // brush 0
@@ -115193,7 +115235,7 @@
 ( 5656 -3639 -5412 ) ( 5808 -3639 -5406 ) ( 5808 -3639 -5418 ) common/nodraw -16 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1767
+// entity 1770
 {
 "classname" "detail"
 // brush 0
@@ -115233,7 +115275,7 @@
 ( 5656 -3855 -5412 ) ( 5808 -3855 -5406 ) ( 5808 -3855 -5418 ) common/nodraw -16 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1768
+// entity 1771
 {
 "classname" "detail"
 // brush 0
@@ -115273,7 +115315,7 @@
 ( 5656 -4071 -5412 ) ( 5808 -4071 -5406 ) ( 5808 -4071 -5418 ) common/nodraw -16 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1769
+// entity 1772
 {
 "classname" "detail"
 // brush 0
@@ -115313,7 +115355,7 @@
 ( 5656 -4287 -5412 ) ( 5808 -4287 -5406 ) ( 5808 -4287 -5418 ) common/nodraw -16 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1770
+// entity 1773
 {
 "classname" "detail"
 // brush 0
@@ -115353,7 +115395,7 @@
 ( 5656 -3423 -5412 ) ( 5808 -3423 -5406 ) ( 5808 -3423 -5418 ) common/nodraw -16 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1771
+// entity 1774
 {
 "classname" "detail"
 // brush 0
@@ -115393,7 +115435,7 @@
 ( 5656 -4487 -5676 ) ( 5808 -4487 -5670 ) ( 5808 -4487 -5682 ) common/nodraw -16 -30 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1772
+// entity 1775
 {
 "classname" "detail"
 // brush 0
@@ -115433,7 +115475,7 @@
 ( 5656 -4703 -5676 ) ( 5808 -4703 -5670 ) ( 5808 -4703 -5682 ) common/nodraw -16 -30 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1773
+// entity 1776
 {
 "classname" "detail"
 // brush 0
@@ -115473,7 +115515,7 @@
 ( 5656 -4919 -5676 ) ( 5808 -4919 -5670 ) ( 5808 -4919 -5682 ) common/nodraw -16 -30 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1774
+// entity 1777
 {
 "classname" "detail"
 // brush 0
@@ -115513,7 +115555,7 @@
 ( 5688 -4887 -5676 ) ( 5688 -5039 -5670 ) ( 5688 -5039 -5682 ) common/nodraw -16 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1775
+// entity 1778
 {
 "classname" "detail"
 // brush 0
@@ -115553,7 +115595,7 @@
 ( 5472 -4887 -5676 ) ( 5472 -5039 -5670 ) ( 5472 -5039 -5682 ) common/nodraw -16 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1776
+// entity 1779
 {
 "classname" "detail"
 // brush 0
@@ -115593,7 +115635,7 @@
 ( 5256 -4887 -5676 ) ( 5256 -5039 -5670 ) ( 5256 -5039 -5682 ) common/nodraw -16 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1777
+// entity 1780
 {
 "classname" "detail"
 // brush 0
@@ -115633,7 +115675,7 @@
 ( 5048 -4887 -5676 ) ( 5048 -5039 -5670 ) ( 5048 -5039 -5682 ) common/nodraw -17 -29 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1778
+// entity 1781
 {
 "classname" "detail"
 // brush 0
@@ -115673,7 +115715,7 @@
 ( 4832 -4887 -5676 ) ( 4832 -5039 -5670 ) ( 4832 -5039 -5682 ) common/nodraw -17 -29 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1779
+// entity 1782
 {
 "classname" "detail"
 // brush 0
@@ -115713,7 +115755,7 @@
 ( 4616 -4887 -5676 ) ( 4616 -5039 -5670 ) ( 4616 -5039 -5682 ) common/nodraw -17 -29 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1780
+// entity 1783
 {
 "classname" "detail"
 // brush 0
@@ -115753,7 +115795,7 @@
 ( 3968 -6231 -5396 ) ( 4120 -6231 -5390 ) ( 4120 -6231 -5402 ) common/nodraw -40 -6 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1781
+// entity 1784
 {
 "classname" "detail"
 // brush 0
@@ -115793,7 +115835,7 @@
 ( 3968 -6447 -5396 ) ( 4120 -6447 -5390 ) ( 4120 -6447 -5402 ) common/nodraw -40 -6 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1782
+// entity 1785
 {
 "classname" "detail"
 // brush 0
@@ -115833,7 +115875,7 @@
 ( 3968 -6663 -5396 ) ( 4120 -6663 -5390 ) ( 4120 -6663 -5402 ) common/nodraw -40 -6 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1783
+// entity 1786
 {
 "classname" "detail"
 // brush 0
@@ -115873,7 +115915,7 @@
 ( 5753 -6222 -5682 ) ( 5753 -6222 -5670 ) ( 5601 -6222 -5676 ) common/nodraw 43 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1784
+// entity 1787
 {
 "classname" "detail"
 // brush 0
@@ -115913,7 +115955,7 @@
 ( 5753 -6006 -5682 ) ( 5753 -6006 -5670 ) ( 5601 -6006 -5676 ) common/nodraw 43 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1785
+// entity 1788
 {
 "classname" "detail"
 // brush 0
@@ -115953,7 +115995,7 @@
 ( 5753 -5790 -5682 ) ( 5753 -5790 -5670 ) ( 5601 -5790 -5676 ) common/nodraw 43 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1786
+// entity 1789
 {
 "classname" "detail"
 // brush 0
@@ -115984,7 +116026,7 @@
 ( 5040 -2383 -5412 ) ( 5040 -2231 -5406 ) ( 5040 -2231 -5418 ) common/nodraw 7 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1787
+// entity 1790
 {
 "classname" "detail"
 // brush 0
@@ -116024,7 +116066,7 @@
 ( 5256 -2383 -5412 ) ( 5256 -2231 -5406 ) ( 5256 -2231 -5418 ) common/nodraw 7 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1788
+// entity 1791
 {
 "classname" "detail"
 // brush 0
@@ -116064,7 +116106,7 @@
 ( 5472 -2383 -5412 ) ( 5472 -2231 -5406 ) ( 5472 -2231 -5418 ) common/nodraw 7 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1789
+// entity 1792
 {
 "classname" "detail"
 // brush 0
@@ -116104,7 +116146,7 @@
 ( 5688 -2383 -5412 ) ( 5688 -2231 -5406 ) ( 5688 -2231 -5418 ) common/nodraw 7 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1790
+// entity 1793
 {
 "classname" "detail"
 // brush 0
@@ -116144,7 +116186,7 @@
 ( 4824 -2383 -5412 ) ( 4824 -2231 -5406 ) ( 4824 -2231 -5418 ) common/nodraw 7 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1791
+// entity 1794
 {
 "classname" "detail"
 // brush 0
@@ -116184,7 +116226,7 @@
 ( 5645 -5670 -5682 ) ( 5645 -5670 -5670 ) ( 5645 -5822 -5676 ) common/nodraw -54 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1792
+// entity 1795
 {
 "classname" "detail"
 // brush 0
@@ -116224,7 +116266,7 @@
 ( 5429 -5670 -5682 ) ( 5429 -5670 -5670 ) ( 5429 -5822 -5676 ) common/nodraw -54 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1793
+// entity 1796
 {
 "classname" "detail"
 // brush 0
@@ -116264,7 +116306,7 @@
 ( 5213 -5670 -5682 ) ( 5213 -5670 -5670 ) ( 5213 -5822 -5676 ) common/nodraw -54 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1794
+// entity 1797
 {
 "classname" "detail"
 // brush 0
@@ -116304,7 +116346,7 @@
 ( 4989 -5670 -5682 ) ( 4989 -5670 -5670 ) ( 4989 -5822 -5676 ) common/nodraw -54 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1795
+// entity 1798
 {
 "classname" "detail"
 // brush 0
@@ -116344,7 +116386,7 @@
 ( 5593 -6426 -5420 ) ( 5745 -6426 -5414 ) ( 5745 -6426 -5426 ) common/nodraw -14 -32 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1796
+// entity 1799
 {
 "classname" "detail"
 // brush 0
@@ -116384,7 +116426,7 @@
 ( 5593 -6642 -5420 ) ( 5745 -6642 -5414 ) ( 5745 -6642 -5426 ) common/nodraw -14 -32 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1797
+// entity 1800
 {
 "classname" "detail"
 // brush 0
@@ -116424,7 +116466,7 @@
 ( 5593 -6858 -5420 ) ( 5745 -6858 -5414 ) ( 5745 -6858 -5426 ) common/nodraw -14 -32 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1798
+// entity 1801
 {
 "origin" "5823.00 -1335.00 -6688.00"
 "testanim" "idle"
@@ -116432,7 +116474,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_hedgehog"
 }
-// entity 1799
+// entity 1802
 {
 "origin" "5951.76 -1336.72 -6686.90"
 "angle" "270"
@@ -116441,7 +116483,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_barbwire-long"
 }
-// entity 1800
+// entity 1803
 {
 "origin" "6434.76 -1336.72 -6686.90"
 "angle" "270"
@@ -116450,7 +116492,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_barbwire-long"
 }
-// entity 1801
+// entity 1804
 {
 "origin" "6295.00 -1338.00 -6688.00"
 "testanim" "idle"
@@ -116458,7 +116500,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_hedgehog"
 }
-// entity 1802
+// entity 1805
 {
 "origin" "6587.00 -1334.00 -6688.00"
 "testanim" "idle"
@@ -116466,7 +116508,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_hedgehog"
 }
-// entity 1803
+// entity 1806
 {
 "angle" "270"
 "origin" "6795.00 -5605.00 -6688.00"
@@ -116475,7 +116517,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_hedgehog-cluster-two"
 }
-// entity 1804
+// entity 1807
 {
 "angle" "270"
 "origin" "6797.00 -5371.00 -6688.00"
@@ -116484,7 +116526,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_hedgehog-cluster-two"
 }
-// entity 1805
+// entity 1808
 {
 "angle" "270"
 "origin" "6783.00 -5145.00 -6688.00"
@@ -116493,7 +116535,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_hedgehog-cluster-two"
 }
-// entity 1806
+// entity 1809
 {
 "angle" "270"
 "origin" "5959.69 -5802.72 -6667.48"
@@ -116502,7 +116544,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_barbwire-long-two-post"
 }
-// entity 1807
+// entity 1810
 {
 "origin" "6853.89 -1995.31 -6667.48"
 "testanim" "idle"
@@ -116510,7 +116552,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_barbwire-long-two-post"
 }
-// entity 1808
+// entity 1811
 {
 "angle" "270"
 "origin" "6856.00 -2215.00 -6688.00"
@@ -116519,7 +116561,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_hedgehog-cluster-two"
 }
-// entity 1809
+// entity 1812
 {
 "angle" "270"
 "origin" "6858.00 -1734.00 -6688.00"
@@ -116528,7 +116570,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_hedgehog-cluster-two"
 }
-// entity 1810
+// entity 1813
 {
 "angle" "270"
 "origin" "6851.00 -2060.00 -6688.00"
@@ -116537,7 +116579,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_hedgehog-cluster-two"
 }
-// entity 1811
+// entity 1814
 {
 "angle" "270"
 "origin" "6853.00 -1898.00 -6688.00"
@@ -116546,7 +116588,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_hedgehog-cluster-two"
 }
-// entity 1812
+// entity 1815
 {
 "classname" "detail"
 // brush 0
@@ -116586,7 +116628,7 @@
 ( 6810 -4099 -5412 ) ( 6658 -4099 -5406 ) ( 6658 -4099 -5418 ) common/nodraw -2 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1813
+// entity 1816
 {
 "classname" "detail"
 // brush 0
@@ -116626,7 +116668,7 @@
 ( 6810 -3883 -5412 ) ( 6658 -3883 -5406 ) ( 6658 -3883 -5418 ) common/nodraw -2 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1814
+// entity 1817
 {
 "classname" "detail"
 // brush 0
@@ -116666,7 +116708,7 @@
 ( 6810 -3667 -5412 ) ( 6658 -3667 -5406 ) ( 6658 -3667 -5418 ) common/nodraw -2 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1815
+// entity 1818
 {
 "classname" "detail"
 // brush 0
@@ -116706,7 +116748,7 @@
 ( 6810 -3451 -5412 ) ( 6658 -3451 -5406 ) ( 6658 -3451 -5418 ) common/nodraw -2 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1816
+// entity 1819
 {
 "classname" "detail"
 // brush 0
@@ -116746,7 +116788,7 @@
 ( 6810 -4315 -5412 ) ( 6658 -4315 -5406 ) ( 6658 -4315 -5418 ) common/nodraw -2 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1817
+// entity 1820
 {
 "classname" "detail"
 // brush 0
@@ -116786,7 +116828,7 @@
 ( 6810 -1363 -5412 ) ( 6658 -1363 -5406 ) ( 6658 -1363 -5418 ) common/nodraw -2 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1818
+// entity 1821
 {
 "classname" "detail"
 // brush 0
@@ -116826,7 +116868,7 @@
 ( 6810 -1147 -5412 ) ( 6658 -1147 -5406 ) ( 6658 -1147 -5418 ) common/nodraw -2 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1819
+// entity 1822
 {
 "classname" "detail"
 // brush 0
@@ -116866,7 +116908,7 @@
 ( 6810 -931 -5412 ) ( 6658 -931 -5406 ) ( 6658 -931 -5418 ) common/nodraw -2 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1820
+// entity 1823
 {
 "classname" "detail"
 // brush 0
@@ -116906,7 +116948,7 @@
 ( 6810 -715 -5412 ) ( 6658 -715 -5406 ) ( 6658 -715 -5418 ) common/nodraw -2 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1821
+// entity 1824
 {
 "classname" "detail"
 // brush 0
@@ -116946,7 +116988,7 @@
 ( 6810 -1579 -5412 ) ( 6658 -1579 -5406 ) ( 6658 -1579 -5418 ) common/nodraw -2 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1822
+// entity 1825
 {
 "classname" "detail"
 // brush 0
@@ -116986,7 +117028,7 @@
 ( 6810 -3027 -5412 ) ( 6658 -3027 -5406 ) ( 6658 -3027 -5418 ) common/nodraw -2 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1823
+// entity 1826
 {
 "classname" "detail"
 // brush 0
@@ -117026,7 +117068,7 @@
 ( 6810 -2811 -5412 ) ( 6658 -2811 -5406 ) ( 6658 -2811 -5418 ) common/nodraw -2 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1824
+// entity 1827
 {
 "classname" "detail"
 // brush 0
@@ -117066,7 +117108,7 @@
 ( 6810 -2595 -5412 ) ( 6658 -2595 -5406 ) ( 6658 -2595 -5418 ) common/nodraw -2 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1825
+// entity 1828
 {
 "classname" "detail"
 // brush 0
@@ -117106,7 +117148,7 @@
 ( 6810 -2379 -5412 ) ( 6658 -2379 -5406 ) ( 6658 -2379 -5418 ) common/nodraw -2 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1826
+// entity 1829
 {
 "classname" "detail"
 // brush 0
@@ -117146,7 +117188,7 @@
 ( 6810 -3243 -5412 ) ( 6658 -3243 -5406 ) ( 6658 -3243 -5418 ) common/nodraw -2 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1827
+// entity 1830
 {
 "classname" "detail"
 // brush 0
@@ -117186,7 +117228,7 @@
 ( 6810 -6875 -5412 ) ( 6658 -6875 -5406 ) ( 6658 -6875 -5418 ) common/nodraw -2 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1828
+// entity 1831
 {
 "classname" "detail"
 // brush 0
@@ -117226,7 +117268,7 @@
 ( 6810 -6451 -5412 ) ( 6658 -6451 -5406 ) ( 6658 -6451 -5418 ) common/nodraw -2 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1829
+// entity 1832
 {
 "classname" "detail"
 // brush 0
@@ -117266,7 +117308,7 @@
 ( 6810 -6235 -5412 ) ( 6658 -6235 -5406 ) ( 6658 -6235 -5418 ) common/nodraw -2 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1830
+// entity 1833
 {
 "classname" "detail"
 // brush 0
@@ -117306,7 +117348,7 @@
 ( 6810 -6019 -5412 ) ( 6658 -6019 -5406 ) ( 6658 -6019 -5418 ) common/nodraw -2 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1831
+// entity 1834
 {
 "classname" "detail"
 // brush 0
@@ -117346,7 +117388,7 @@
 ( 6810 -5803 -5412 ) ( 6658 -5803 -5406 ) ( 6658 -5803 -5418 ) common/nodraw -2 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1832
+// entity 1835
 {
 "classname" "detail"
 // brush 0
@@ -117386,7 +117428,7 @@
 ( 6810 -6667 -5412 ) ( 6658 -6667 -5406 ) ( 6658 -6667 -5418 ) common/nodraw -2 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1833
+// entity 1836
 {
 "classname" "detail"
 // brush 0
@@ -117426,7 +117468,7 @@
 ( 8026 -5075 -5418 ) ( 8026 -5075 -5406 ) ( 8026 -4923 -5412 ) common/nodraw -44 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1834
+// entity 1837
 {
 "classname" "detail"
 // brush 0
@@ -117466,7 +117508,7 @@
 ( 6658 -4523 -5418 ) ( 6658 -4523 -5406 ) ( 6810 -4523 -5412 ) common/nodraw 5 -22 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1835
+// entity 1838
 {
 "classname" "detail"
 // brush 0
@@ -117506,7 +117548,7 @@
 ( 6658 -4739 -5418 ) ( 6658 -4739 -5406 ) ( 6810 -4739 -5412 ) common/nodraw 5 -22 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1836
+// entity 1839
 {
 "classname" "detail"
 // brush 0
@@ -117546,7 +117588,7 @@
 ( 6658 -4955 -5418 ) ( 6658 -4955 -5406 ) ( 6810 -4955 -5412 ) common/nodraw 5 -22 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 1837
+// entity 1840
 {
 "classname" "detail"
 // brush 0
@@ -117586,7 +117628,7 @@
 ( 6778 -5075 -5418 ) ( 6778 -5075 -5406 ) ( 6778 -4923 -5412 ) common/nodraw -44 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1838
+// entity 1841
 {
 "classname" "detail"
 // brush 0
@@ -117626,7 +117668,7 @@
 ( 6994 -5075 -5418 ) ( 6994 -5075 -5406 ) ( 6994 -4923 -5412 ) common/nodraw -44 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1839
+// entity 1842
 {
 "classname" "detail"
 // brush 0
@@ -117666,7 +117708,7 @@
 ( 7210 -5075 -5418 ) ( 7210 -5075 -5406 ) ( 7210 -4923 -5412 ) common/nodraw -44 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1840
+// entity 1843
 {
 "classname" "detail"
 // brush 0
@@ -117706,7 +117748,7 @@
 ( 7418 -5075 -5418 ) ( 7418 -5075 -5406 ) ( 7418 -4923 -5412 ) common/nodraw -45 -21 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1841
+// entity 1844
 {
 "classname" "detail"
 // brush 0
@@ -117746,7 +117788,7 @@
 ( 7634 -5075 -5418 ) ( 7634 -5075 -5406 ) ( 7634 -4923 -5412 ) common/nodraw -45 -21 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1842
+// entity 1845
 {
 "classname" "detail"
 // brush 0
@@ -117786,7 +117828,7 @@
 ( 7850 -5075 -5418 ) ( 7850 -5075 -5406 ) ( 7850 -4923 -5412 ) common/nodraw -45 -21 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1843
+// entity 1846
 {
 "classname" "detail"
 // brush 0
@@ -117826,7 +117868,7 @@
 ( 8026 -5835 -5412 ) ( 8026 -5683 -5406 ) ( 8026 -5683 -5418 ) common/nodraw -46 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1844
+// entity 1847
 {
 "classname" "detail"
 // brush 0
@@ -117866,7 +117908,7 @@
 ( 6778 -5835 -5412 ) ( 6778 -5683 -5406 ) ( 6778 -5683 -5418 ) common/nodraw -46 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1845
+// entity 1848
 {
 "classname" "detail"
 // brush 0
@@ -117906,7 +117948,7 @@
 ( 6994 -5835 -5412 ) ( 6994 -5683 -5406 ) ( 6994 -5683 -5418 ) common/nodraw -46 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1846
+// entity 1849
 {
 "classname" "detail"
 // brush 0
@@ -117937,7 +117979,7 @@
 ( 7210 -5835 -5412 ) ( 7210 -5683 -5406 ) ( 7210 -5683 -5418 ) common/nodraw -46 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1847
+// entity 1850
 {
 "classname" "detail"
 // brush 0
@@ -117977,7 +118019,7 @@
 ( 7418 -5835 -5412 ) ( 7418 -5683 -5406 ) ( 7418 -5683 -5418 ) common/nodraw -47 -21 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1848
+// entity 1851
 {
 "classname" "detail"
 // brush 0
@@ -118017,7 +118059,7 @@
 ( 7634 -5835 -5412 ) ( 7634 -5683 -5406 ) ( 7634 -5683 -5418 ) common/nodraw -47 -21 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1849
+// entity 1852
 {
 "classname" "detail"
 // brush 0
@@ -118057,7 +118099,7 @@
 ( 7850 -5835 -5412 ) ( 7850 -5683 -5406 ) ( 7850 -5683 -5418 ) common/nodraw -47 -21 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1850
+// entity 1853
 {
 "classname" "detail"
 // brush 0
@@ -118097,7 +118139,7 @@
 ( 7426 -1547 -5412 ) ( 7426 -1699 -5406 ) ( 7426 -1699 -5418 ) common/nodraw -29 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1851
+// entity 1854
 {
 "classname" "detail"
 // brush 0
@@ -118137,7 +118179,7 @@
 ( 7210 -1547 -5412 ) ( 7210 -1699 -5406 ) ( 7210 -1699 -5418 ) common/nodraw -29 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1852
+// entity 1855
 {
 "classname" "detail"
 // brush 0
@@ -118177,7 +118219,7 @@
 ( 6994 -1547 -5412 ) ( 6994 -1699 -5406 ) ( 6994 -1699 -5418 ) common/nodraw -29 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1853
+// entity 1856
 {
 "classname" "detail"
 // brush 0
@@ -118217,7 +118259,7 @@
 ( 6778 -1547 -5412 ) ( 6778 -1699 -5406 ) ( 6778 -1699 -5418 ) common/nodraw -29 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1854
+// entity 1857
 {
 "classname" "detail"
 // brush 0
@@ -118257,7 +118299,7 @@
 ( 7642 -1547 -5412 ) ( 7642 -1699 -5406 ) ( 7642 -1699 -5418 ) common/nodraw -29 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1855
+// entity 1858
 {
 "classname" "detail"
 // brush 0
@@ -118297,7 +118339,7 @@
 ( 7426 -2259 -5418 ) ( 7426 -2259 -5406 ) ( 7426 -2411 -5412 ) common/nodraw 1 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1856
+// entity 1859
 {
 "classname" "detail"
 // brush 0
@@ -118337,7 +118379,7 @@
 ( 7210 -2259 -5418 ) ( 7210 -2259 -5406 ) ( 7210 -2411 -5412 ) common/nodraw 1 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1857
+// entity 1860
 {
 "classname" "detail"
 // brush 0
@@ -118377,7 +118419,7 @@
 ( 6994 -2259 -5418 ) ( 6994 -2259 -5406 ) ( 6994 -2411 -5412 ) common/nodraw 1 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1858
+// entity 1861
 {
 "classname" "detail"
 // brush 0
@@ -118417,7 +118459,7 @@
 ( 6778 -2259 -5418 ) ( 6778 -2259 -5406 ) ( 6778 -2411 -5412 ) common/nodraw 1 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1859
+// entity 1862
 {
 "classname" "detail"
 // brush 0
@@ -118457,7 +118499,7 @@
 ( 7642 -2259 -5418 ) ( 7642 -2259 -5406 ) ( 7642 -2411 -5412 ) common/nodraw 1 -23 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1860
+// entity 1863
 {
 "classname" "detail"
 // brush 0
@@ -118488,7 +118530,7 @@
 ( 4856 -2999 -5412 ) ( 4704 -2999 -5406 ) ( 4704 -2999 -5418 ) common/nodraw 30 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1861
+// entity 1864
 {
 "classname" "detail"
 // brush 0
@@ -118528,7 +118570,7 @@
 ( 4856 -2783 -5412 ) ( 4704 -2783 -5406 ) ( 4704 -2783 -5418 ) common/nodraw 30 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1862
+// entity 1865
 {
 "classname" "detail"
 // brush 0
@@ -118568,7 +118610,7 @@
 ( 4856 -2567 -5412 ) ( 4704 -2567 -5406 ) ( 4704 -2567 -5418 ) common/nodraw 30 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1863
+// entity 1866
 {
 "classname" "detail"
 // brush 0
@@ -118608,7 +118650,7 @@
 ( 4856 -2351 -5412 ) ( 4704 -2351 -5406 ) ( 4704 -2351 -5418 ) common/nodraw 30 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1864
+// entity 1867
 {
 "classname" "detail"
 // brush 0
@@ -118648,7 +118690,7 @@
 ( 4856 -3215 -5412 ) ( 4704 -3215 -5406 ) ( 4704 -3215 -5418 ) common/nodraw 30 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1865
+// entity 1868
 {
 "classname" "detail"
 // brush 0
@@ -118688,7 +118730,7 @@
 ( 5639 -1539 -5692 ) ( 5639 -1691 -5686 ) ( 5639 -1691 -5698 ) common/nodraw -37 -48 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1866
+// entity 1869
 {
 "classname" "detail"
 // brush 0
@@ -118728,7 +118770,7 @@
 ( 5423 -1539 -5692 ) ( 5423 -1691 -5686 ) ( 5423 -1691 -5698 ) common/nodraw -37 -48 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1867
+// entity 1870
 {
 "classname" "detail"
 // brush 0
@@ -118768,7 +118810,7 @@
 ( 4567 -1691 -5698 ) ( 4567 -1691 -5686 ) ( 4567 -1539 -5692 ) common/nodraw -37 16 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1868
+// entity 1871
 {
 "classname" "detail"
 // brush 0
@@ -118808,7 +118850,7 @@
 ( 4783 -1691 -5698 ) ( 4783 -1691 -5686 ) ( 4783 -1539 -5692 ) common/nodraw -37 16 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 1869
+// entity 1872
 {
 "testanim" "idle"
 "origin" "3477.00 -713.00 -6824.00"
@@ -118816,7 +118858,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 1870
+// entity 1873
 {
 "testanim" "idle"
 "origin" "3665.00 -273.00 -6776.00"
@@ -118824,7 +118866,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 1871
+// entity 1874
 {
 "testanim" "idle"
 "origin" "4229.00 -365.00 -6776.00"
@@ -118832,7 +118874,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 1872
+// entity 1875
 {
 "testanim" "idle"
 "origin" "3294.00 -3889.00 -6635.00"
@@ -118840,7 +118882,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 1873
+// entity 1876
 {
 "testanim" "idle"
 "origin" "2894.00 -4354.00 -6635.00"
@@ -118848,7 +118890,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 1874
+// entity 1877
 {
 "testanim" "idle"
 "origin" "4309.00 -3135.00 -6664.00"
@@ -118856,7 +118898,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 1875
+// entity 1878
 {
 "testanim" "idle"
 "origin" "4420.00 -2991.00 -6566.00"
@@ -118864,7 +118906,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 1876
+// entity 1879
 {
 "origin" "3870.20 -3280.80 -6604.40"
 "testanim" "idle"
@@ -118873,7 +118915,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 1877
+// entity 1880
 {
 "origin" "4337.20 -2843.80 -6604.40"
 "testanim" "idle"
@@ -118882,7 +118924,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 1878
+// entity 1881
 {
 "origin" "4520.20 -2909.80 -6604.40"
 "testanim" "idle"
@@ -118891,7 +118933,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 1879
+// entity 1882
 {
 "classname" "static_natural_bush_full"
 "scale" "1.00"
@@ -118899,7 +118941,7 @@
 "testanim" "idle"
 "origin" "3544.00 -1320.00 -6702.00"
 }
-// entity 1880
+// entity 1883
 {
 "origin" "3631.20 -1302.80 -6702.00"
 "testanim" "idle"
@@ -118907,33 +118949,9 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 1881
-{
-"origin" "3353.60 -1313.40 -6702.00"
-"testanim" "idle"
-"model" "static//bush_full.tik"
-"scale" "0.90"
-"classname" "static_natural_bush_full"
-}
-// entity 1882
-{
-"classname" "static_natural_bush_full"
-"scale" "1.00"
-"model" "static//bush_full.tik"
-"testanim" "idle"
-"origin" "3459.00 -1114.00 -6702.00"
-}
-// entity 1883
-{
-"origin" "3380.20 -1151.80 -6702.00"
-"testanim" "idle"
-"model" "static//bush_full.tik"
-"scale" "0.80"
-"classname" "static_natural_bush_full"
-}
 // entity 1884
 {
-"origin" "3645.60 -1070.40 -6702.00"
+"origin" "3353.60 -1313.40 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.90"
@@ -118945,11 +118963,11 @@
 "scale" "1.00"
 "model" "static//bush_full.tik"
 "testanim" "idle"
-"origin" "3848.00 -1332.00 -6702.00"
+"origin" "3459.00 -1114.00 -6702.00"
 }
 // entity 1886
 {
-"origin" "3768.20 -1301.80 -6702.00"
+"origin" "3380.20 -1151.80 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.80"
@@ -118957,7 +118975,7 @@
 }
 // entity 1887
 {
-"origin" "4012.60 -1431.40 -6702.00"
+"origin" "3645.60 -1070.40 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.90"
@@ -118969,11 +118987,11 @@
 "scale" "1.00"
 "model" "static//bush_full.tik"
 "testanim" "idle"
-"origin" "3855.00 -2609.00 -6702.00"
+"origin" "3848.00 -1332.00 -6702.00"
 }
 // entity 1889
 {
-"origin" "3776.20 -2646.80 -6702.00"
+"origin" "3768.20 -1301.80 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.80"
@@ -118981,7 +118999,7 @@
 }
 // entity 1890
 {
-"origin" "4041.60 -2565.40 -6702.00"
+"origin" "4012.60 -1431.40 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.90"
@@ -118993,11 +119011,11 @@
 "scale" "1.00"
 "model" "static//bush_full.tik"
 "testanim" "idle"
-"origin" "3429.00 -2742.00 -6702.00"
+"origin" "3855.00 -2609.00 -6702.00"
 }
 // entity 1892
 {
-"origin" "3350.20 -2779.80 -6702.00"
+"origin" "3776.20 -2646.80 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.80"
@@ -119005,7 +119023,7 @@
 }
 // entity 1893
 {
-"origin" "3615.60 -2698.40 -6702.00"
+"origin" "4041.60 -2565.40 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.90"
@@ -119017,11 +119035,11 @@
 "scale" "1.00"
 "model" "static//bush_full.tik"
 "testanim" "idle"
-"origin" "3580.00 -2904.00 -6702.00"
+"origin" "3429.00 -2742.00 -6702.00"
 }
 // entity 1895
 {
-"origin" "3659.20 -2865.80 -6702.00"
+"origin" "3350.20 -2779.80 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.80"
@@ -119029,7 +119047,7 @@
 }
 // entity 1896
 {
-"origin" "3393.60 -2947.40 -6702.00"
+"origin" "3615.60 -2698.40 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.90"
@@ -119041,11 +119059,11 @@
 "scale" "1.00"
 "model" "static//bush_full.tik"
 "testanim" "idle"
-"origin" "4237.00 -2440.00 -6702.00"
+"origin" "3580.00 -2904.00 -6702.00"
 }
 // entity 1898
 {
-"origin" "4316.20 -2401.80 -6702.00"
+"origin" "3659.20 -2865.80 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.80"
@@ -119053,7 +119071,7 @@
 }
 // entity 1899
 {
-"origin" "4050.60 -2483.40 -6702.00"
+"origin" "3393.60 -2947.40 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.90"
@@ -119065,11 +119083,11 @@
 "scale" "1.00"
 "model" "static//bush_full.tik"
 "testanim" "idle"
-"origin" "4107.00 -1548.00 -6702.00"
+"origin" "4237.00 -2440.00 -6702.00"
 }
 // entity 1901
 {
-"origin" "4021.20 -1538.80 -6702.00"
+"origin" "4316.20 -2401.80 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.80"
@@ -119077,13 +119095,37 @@
 }
 // entity 1902
 {
-"origin" "4290.60 -1602.40 -6702.00"
+"origin" "4050.60 -2483.40 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.90"
 "classname" "static_natural_bush_full"
 }
 // entity 1903
+{
+"classname" "static_natural_bush_full"
+"scale" "1.00"
+"model" "static//bush_full.tik"
+"testanim" "idle"
+"origin" "4107.00 -1548.00 -6702.00"
+}
+// entity 1904
+{
+"origin" "4021.20 -1538.80 -6702.00"
+"testanim" "idle"
+"model" "static//bush_full.tik"
+"scale" "0.80"
+"classname" "static_natural_bush_full"
+}
+// entity 1905
+{
+"origin" "4290.60 -1602.40 -6702.00"
+"testanim" "idle"
+"model" "static//bush_full.tik"
+"scale" "0.90"
+"classname" "static_natural_bush_full"
+}
+// entity 1906
 {
 "origin" "3414.20 -1023.80 -6672.40"
 "testanim" "idle"
@@ -119092,7 +119134,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 1904
+// entity 1907
 {
 "origin" "3517.20 -1231.80 -6672.40"
 "testanim" "idle"
@@ -119101,7 +119143,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 1905
+// entity 1908
 {
 "origin" "3775.20 -1198.80 -6672.40"
 "testanim" "idle"
@@ -119110,7 +119152,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 1906
+// entity 1909
 {
 "origin" "3929.20 -1404.80 -6672.40"
 "testanim" "idle"
@@ -119119,7 +119161,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 1907
+// entity 1910
 {
 "origin" "4184.20 -1527.80 -6672.40"
 "testanim" "idle"
@@ -119128,7 +119170,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 1908
+// entity 1911
 {
 "origin" "4157.20 -2461.80 -6672.40"
 "testanim" "idle"
@@ -119137,7 +119179,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 1909
+// entity 1912
 {
 "origin" "3931.20 -2677.80 -6672.40"
 "testanim" "idle"
@@ -119146,7 +119188,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 1910
+// entity 1913
 {
 "origin" "3745.20 -2840.80 -6672.40"
 "testanim" "idle"
@@ -119155,7 +119197,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 1911
+// entity 1914
 {
 "origin" "3500.20 -3003.80 -6672.40"
 "testanim" "idle"
@@ -119164,7 +119206,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 1912
+// entity 1915
 {
 "origin" "3510.20 -2727.80 -6672.40"
 "testanim" "idle"
@@ -119173,7 +119215,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 1913
+// entity 1916
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119182,7 +119224,7 @@
 "origin" "3819.00 -1474.00 -6664.00"
 "angle" "270"
 }
-// entity 1914
+// entity 1917
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -119190,37 +119232,11 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "3658.00 -1363.00 -6692.00"
 }
-// entity 1915
-{
-"testanim" "idle"
-"angle" "270"
-"origin" "3717.00 -1411.00 -6664.00"
-"model" "static//bush_regularbush.tik"
-"scale" "1.0"
-"classname" "static_natural_bush_regularbush"
-}
-// entity 1916
-{
-"testanim" "idle"
-"classname" "static_natural_bush_regularbush"
-"scale" "1.0"
-"model" "static//bush_regularbush.tik"
-"origin" "3503.00 -1344.00 -6664.00"
-"angle" "270"
-}
-// entity 1917
-{
-"testanim" "idle"
-"classname" "static_natural_bush_buckthorn"
-"scale" "0.50"
-"model" "static//bush_buckthorn.tik"
-"origin" "3342.00 -1233.00 -6692.00"
-}
 // entity 1918
 {
 "testanim" "idle"
 "angle" "270"
-"origin" "3401.00 -1281.00 -6664.00"
+"origin" "3717.00 -1411.00 -6664.00"
 "model" "static//bush_regularbush.tik"
 "scale" "1.0"
 "classname" "static_natural_bush_regularbush"
@@ -119231,7 +119247,7 @@
 "classname" "static_natural_bush_regularbush"
 "scale" "1.0"
 "model" "static//bush_regularbush.tik"
-"origin" "4383.00 -1673.00 -6664.00"
+"origin" "3503.00 -1344.00 -6664.00"
 "angle" "270"
 }
 // entity 1920
@@ -119240,13 +119256,13 @@
 "classname" "static_natural_bush_buckthorn"
 "scale" "0.50"
 "model" "static//bush_buckthorn.tik"
-"origin" "4222.00 -1562.00 -6692.00"
+"origin" "3342.00 -1233.00 -6692.00"
 }
 // entity 1921
 {
 "testanim" "idle"
 "angle" "270"
-"origin" "4281.00 -1610.00 -6664.00"
+"origin" "3401.00 -1281.00 -6664.00"
 "model" "static//bush_regularbush.tik"
 "scale" "1.0"
 "classname" "static_natural_bush_regularbush"
@@ -119257,7 +119273,7 @@
 "classname" "static_natural_bush_regularbush"
 "scale" "1.0"
 "model" "static//bush_regularbush.tik"
-"origin" "4138.00 -1443.00 -6664.00"
+"origin" "4383.00 -1673.00 -6664.00"
 "angle" "270"
 }
 // entity 1923
@@ -119266,13 +119282,13 @@
 "classname" "static_natural_bush_buckthorn"
 "scale" "0.50"
 "model" "static//bush_buckthorn.tik"
-"origin" "3977.00 -1332.00 -6692.00"
+"origin" "4222.00 -1562.00 -6692.00"
 }
 // entity 1924
 {
 "testanim" "idle"
 "angle" "270"
-"origin" "4036.00 -1380.00 -6664.00"
+"origin" "4281.00 -1610.00 -6664.00"
 "model" "static//bush_regularbush.tik"
 "scale" "1.0"
 "classname" "static_natural_bush_regularbush"
@@ -119283,7 +119299,7 @@
 "classname" "static_natural_bush_regularbush"
 "scale" "1.0"
 "model" "static//bush_regularbush.tik"
-"origin" "4166.00 -2387.00 -6664.00"
+"origin" "4138.00 -1443.00 -6664.00"
 "angle" "270"
 }
 // entity 1926
@@ -119292,13 +119308,13 @@
 "classname" "static_natural_bush_buckthorn"
 "scale" "0.50"
 "model" "static//bush_buckthorn.tik"
-"origin" "4380.00 -2348.00 -6692.00"
+"origin" "3977.00 -1332.00 -6692.00"
 }
 // entity 1927
 {
 "testanim" "idle"
-"angle" "90"
-"origin" "4237.00 -2421.00 -6664.00"
+"angle" "270"
+"origin" "4036.00 -1380.00 -6664.00"
 "model" "static//bush_regularbush.tik"
 "scale" "1.0"
 "classname" "static_natural_bush_regularbush"
@@ -119309,23 +119325,22 @@
 "classname" "static_natural_bush_regularbush"
 "scale" "1.0"
 "model" "static//bush_regularbush.tik"
-"origin" "4245.00 -2437.00 -6664.00"
-"angle" "90"
+"origin" "4166.00 -2387.00 -6664.00"
+"angle" "270"
 }
 // entity 1929
 {
-"angle" "90"
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
 "scale" "0.50"
 "model" "static//bush_buckthorn.tik"
-"origin" "4420.00 -2324.00 -6692.00"
+"origin" "4380.00 -2348.00 -6692.00"
 }
 // entity 1930
 {
 "testanim" "idle"
 "angle" "90"
-"origin" "4350.00 -2380.00 -6664.00"
+"origin" "4237.00 -2421.00 -6664.00"
 "model" "static//bush_regularbush.tik"
 "scale" "1.0"
 "classname" "static_natural_bush_regularbush"
@@ -119336,7 +119351,7 @@
 "classname" "static_natural_bush_regularbush"
 "scale" "1.0"
 "model" "static//bush_regularbush.tik"
-"origin" "3830.00 -2610.00 -6664.00"
+"origin" "4245.00 -2437.00 -6664.00"
 "angle" "90"
 }
 // entity 1932
@@ -119346,13 +119361,13 @@
 "classname" "static_natural_bush_buckthorn"
 "scale" "0.50"
 "model" "static//bush_buckthorn.tik"
-"origin" "4005.00 -2497.00 -6692.00"
+"origin" "4420.00 -2324.00 -6692.00"
 }
 // entity 1933
 {
 "testanim" "idle"
 "angle" "90"
-"origin" "3935.00 -2553.00 -6664.00"
+"origin" "4350.00 -2380.00 -6664.00"
 "model" "static//bush_regularbush.tik"
 "scale" "1.0"
 "classname" "static_natural_bush_regularbush"
@@ -119363,7 +119378,7 @@
 "classname" "static_natural_bush_regularbush"
 "scale" "1.0"
 "model" "static//bush_regularbush.tik"
-"origin" "3691.00 -2807.00 -6664.00"
+"origin" "3830.00 -2610.00 -6664.00"
 "angle" "90"
 }
 // entity 1935
@@ -119373,13 +119388,13 @@
 "classname" "static_natural_bush_buckthorn"
 "scale" "0.50"
 "model" "static//bush_buckthorn.tik"
-"origin" "3866.00 -2694.00 -6692.00"
+"origin" "4005.00 -2497.00 -6692.00"
 }
 // entity 1936
 {
 "testanim" "idle"
 "angle" "90"
-"origin" "3796.00 -2750.00 -6664.00"
+"origin" "3935.00 -2553.00 -6664.00"
 "model" "static//bush_regularbush.tik"
 "scale" "1.0"
 "classname" "static_natural_bush_regularbush"
@@ -119390,7 +119405,7 @@
 "classname" "static_natural_bush_regularbush"
 "scale" "1.0"
 "model" "static//bush_regularbush.tik"
-"origin" "3346.00 -2894.00 -6664.00"
+"origin" "3691.00 -2807.00 -6664.00"
 "angle" "90"
 }
 // entity 1938
@@ -119400,13 +119415,13 @@
 "classname" "static_natural_bush_buckthorn"
 "scale" "0.50"
 "model" "static//bush_buckthorn.tik"
-"origin" "3551.00 -2871.00 -6692.00"
+"origin" "3866.00 -2694.00 -6692.00"
 }
 // entity 1939
 {
 "testanim" "idle"
 "angle" "90"
-"origin" "3466.00 -2897.00 -6664.00"
+"origin" "3796.00 -2750.00 -6664.00"
 "model" "static//bush_regularbush.tik"
 "scale" "1.0"
 "classname" "static_natural_bush_regularbush"
@@ -119417,7 +119432,7 @@
 "classname" "static_natural_bush_regularbush"
 "scale" "1.0"
 "model" "static//bush_regularbush.tik"
-"origin" "3333.00 -2670.00 -6664.00"
+"origin" "3346.00 -2894.00 -6664.00"
 "angle" "90"
 }
 // entity 1941
@@ -119427,13 +119442,13 @@
 "classname" "static_natural_bush_buckthorn"
 "scale" "0.50"
 "model" "static//bush_buckthorn.tik"
-"origin" "3538.00 -2647.00 -6692.00"
+"origin" "3551.00 -2871.00 -6692.00"
 }
 // entity 1942
 {
 "testanim" "idle"
 "angle" "90"
-"origin" "3453.00 -2673.00 -6664.00"
+"origin" "3466.00 -2897.00 -6664.00"
 "model" "static//bush_regularbush.tik"
 "scale" "1.0"
 "classname" "static_natural_bush_regularbush"
@@ -119444,7 +119459,7 @@
 "classname" "static_natural_bush_regularbush"
 "scale" "1.0"
 "model" "static//bush_regularbush.tik"
-"origin" "3344.00 -3112.00 -6664.00"
+"origin" "3333.00 -2670.00 -6664.00"
 "angle" "90"
 }
 // entity 1944
@@ -119454,13 +119469,13 @@
 "classname" "static_natural_bush_buckthorn"
 "scale" "0.50"
 "model" "static//bush_buckthorn.tik"
-"origin" "3549.00 -3089.00 -6692.00"
+"origin" "3538.00 -2647.00 -6692.00"
 }
 // entity 1945
 {
 "testanim" "idle"
 "angle" "90"
-"origin" "3464.00 -3115.00 -6664.00"
+"origin" "3453.00 -2673.00 -6664.00"
 "model" "static//bush_regularbush.tik"
 "scale" "1.0"
 "classname" "static_natural_bush_regularbush"
@@ -119471,10 +119486,37 @@
 "classname" "static_natural_bush_regularbush"
 "scale" "1.0"
 "model" "static//bush_regularbush.tik"
+"origin" "3344.00 -3112.00 -6664.00"
+"angle" "90"
+}
+// entity 1947
+{
+"angle" "90"
+"testanim" "idle"
+"classname" "static_natural_bush_buckthorn"
+"scale" "0.50"
+"model" "static//bush_buckthorn.tik"
+"origin" "3549.00 -3089.00 -6692.00"
+}
+// entity 1948
+{
+"testanim" "idle"
+"angle" "90"
+"origin" "3464.00 -3115.00 -6664.00"
+"model" "static//bush_regularbush.tik"
+"scale" "1.0"
+"classname" "static_natural_bush_regularbush"
+}
+// entity 1949
+{
+"testanim" "idle"
+"classname" "static_natural_bush_regularbush"
+"scale" "1.0"
+"model" "static//bush_regularbush.tik"
 "origin" "4202.00 -2011.00 -6678.00"
 "angle" "0"
 }
-// entity 1947
+// entity 1950
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119483,7 +119525,7 @@
 "origin" "4170.60 -2082.09 -6678.00"
 "angle" "315"
 }
-// entity 1948
+// entity 1951
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119492,7 +119534,7 @@
 "origin" "4171.25 -1944.40 -6678.00"
 "angle" "45"
 }
-// entity 1949
+// entity 1952
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119501,7 +119543,7 @@
 "origin" "4099.06 -2112.25 -6678.00"
 "angle" "290"
 }
-// entity 1950
+// entity 1953
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119510,7 +119552,7 @@
 "origin" "4029.06 -2138.25 -6678.00"
 "angle" "290"
 }
-// entity 1951
+// entity 1954
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119519,7 +119561,7 @@
 "origin" "3959.06 -2164.25 -6678.00"
 "angle" "290"
 }
-// entity 1952
+// entity 1955
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119528,7 +119570,7 @@
 "origin" "3889.06 -2190.25 -6678.00"
 "angle" "290"
 }
-// entity 1953
+// entity 1956
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119537,7 +119579,7 @@
 "origin" "3819.06 -2216.25 -6678.00"
 "angle" "290"
 }
-// entity 1954
+// entity 1957
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119546,7 +119588,7 @@
 "origin" "3749.06 -2242.25 -6678.00"
 "angle" "290"
 }
-// entity 1955
+// entity 1958
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119555,7 +119597,7 @@
 "origin" "3678.06 -2268.25 -6678.00"
 "angle" "290"
 }
-// entity 1956
+// entity 1959
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119564,7 +119606,7 @@
 "origin" "3608.06 -2294.25 -6678.00"
 "angle" "290"
 }
-// entity 1957
+// entity 1960
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119573,7 +119615,7 @@
 "origin" "3538.06 -2320.25 -6678.00"
 "angle" "290"
 }
-// entity 1958
+// entity 1961
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119582,7 +119624,7 @@
 "origin" "4100.58 -1914.28 -6678.00"
 "angle" "70"
 }
-// entity 1959
+// entity 1962
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119591,7 +119633,7 @@
 "origin" "4029.58 -1888.28 -6678.00"
 "angle" "70"
 }
-// entity 1960
+// entity 1963
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119600,7 +119642,7 @@
 "origin" "3958.58 -1862.28 -6678.00"
 "angle" "70"
 }
-// entity 1961
+// entity 1964
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119609,7 +119651,7 @@
 "origin" "3887.58 -1836.28 -6664.00"
 "angle" "70"
 }
-// entity 1962
+// entity 1965
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119618,7 +119660,7 @@
 "origin" "3816.58 -1808.28 -6678.00"
 "angle" "70"
 }
-// entity 1963
+// entity 1966
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119627,7 +119669,7 @@
 "origin" "3745.58 -1782.28 -6678.00"
 "angle" "70"
 }
-// entity 1964
+// entity 1967
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119636,7 +119678,7 @@
 "origin" "3674.58 -1756.28 -6678.00"
 "angle" "70"
 }
-// entity 1965
+// entity 1968
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119645,7 +119687,7 @@
 "origin" "3603.58 -1730.28 -6678.00"
 "angle" "70"
 }
-// entity 1966
+// entity 1969
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119654,7 +119696,7 @@
 "origin" "3533.58 -1702.28 -6678.00"
 "angle" "70"
 }
-// entity 1967
+// entity 1970
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119663,7 +119705,7 @@
 "origin" "3460.00 -1688.00 -6678.00"
 "angle" "90"
 }
-// entity 1968
+// entity 1971
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119672,7 +119714,7 @@
 "origin" "3381.00 -1688.00 -6678.00"
 "angle" "90"
 }
-// entity 1969
+// entity 1972
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119681,7 +119723,7 @@
 "origin" "3308.00 -1688.00 -6678.00"
 "angle" "90"
 }
-// entity 1970
+// entity 1973
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119690,7 +119732,7 @@
 "origin" "3292.00 -1877.00 -6678.00"
 "angle" "180"
 }
-// entity 1971
+// entity 1974
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119699,7 +119741,7 @@
 "origin" "3292.00 -1798.00 -6678.00"
 "angle" "180"
 }
-// entity 1972
+// entity 1975
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119708,7 +119750,7 @@
 "origin" "3292.00 -1725.00 -6678.00"
 "angle" "180"
 }
-// entity 1973
+// entity 1976
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119717,7 +119759,7 @@
 "origin" "3293.00 -2107.00 -6678.00"
 "angle" "180"
 }
-// entity 1974
+// entity 1977
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119726,7 +119768,7 @@
 "origin" "3293.00 -2028.00 -6678.00"
 "angle" "180"
 }
-// entity 1975
+// entity 1978
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119735,7 +119777,7 @@
 "origin" "3293.00 -1955.00 -6678.00"
 "angle" "180"
 }
-// entity 1976
+// entity 1979
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119744,7 +119786,7 @@
 "origin" "3294.00 -2333.00 -6678.00"
 "angle" "180"
 }
-// entity 1977
+// entity 1980
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119753,7 +119795,7 @@
 "origin" "3294.00 -2254.00 -6678.00"
 "angle" "180"
 }
-// entity 1978
+// entity 1981
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119762,7 +119804,7 @@
 "origin" "3294.00 -2181.00 -6678.00"
 "angle" "180"
 }
-// entity 1979
+// entity 1982
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119771,7 +119813,7 @@
 "origin" "3481.00 -2340.00 -6678.00"
 "angle" "270"
 }
-// entity 1980
+// entity 1983
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119780,7 +119822,7 @@
 "origin" "3402.00 -2340.00 -6678.00"
 "angle" "270"
 }
-// entity 1981
+// entity 1984
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -119789,7 +119831,7 @@
 "origin" "3329.00 -2340.00 -6678.00"
 "angle" "270"
 }
-// entity 1982
+// entity 1985
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -119797,7 +119839,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "4213.00 -2054.00 -6713.00"
 }
-// entity 1983
+// entity 1986
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -119805,7 +119847,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "4211.00 -1972.00 -6713.00"
 }
-// entity 1984
+// entity 1987
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -119813,7 +119855,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "4140.00 -1939.00 -6713.00"
 }
-// entity 1985
+// entity 1988
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -119821,7 +119863,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "4154.00 -2085.00 -6713.00"
 }
-// entity 1986
+// entity 1989
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -119829,7 +119871,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "4062.00 -1893.00 -6713.00"
 }
-// entity 1987
+// entity 1990
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -119837,7 +119879,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "4062.00 -1945.00 -6713.00"
 }
-// entity 1988
+// entity 1991
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -119845,7 +119887,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "4066.00 -2087.00 -6713.00"
 }
-// entity 1989
+// entity 1992
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -119853,7 +119895,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "4066.00 -2139.00 -6713.00"
 }
-// entity 1990
+// entity 1993
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -119861,7 +119903,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "3317.00 -2303.00 -6713.00"
 }
-// entity 1991
+// entity 1994
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -119869,7 +119911,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "3317.00 -2355.00 -6713.00"
 }
-// entity 1992
+// entity 1995
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -119877,7 +119919,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "3278.00 -2155.00 -6713.00"
 }
-// entity 1993
+// entity 1996
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -119885,7 +119927,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "3278.00 -2207.00 -6713.00"
 }
-// entity 1994
+// entity 1997
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -119893,7 +119935,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "3309.00 -2015.00 -6713.00"
 }
-// entity 1995
+// entity 1998
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -119901,7 +119943,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "3309.00 -2067.00 -6713.00"
 }
-// entity 1996
+// entity 1999
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -119909,7 +119951,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "3279.00 -1854.00 -6713.00"
 }
-// entity 1997
+// entity 2000
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -119917,7 +119959,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "3279.00 -1906.00 -6713.00"
 }
-// entity 1998
+// entity 2001
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -119925,7 +119967,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "3280.00 -1700.00 -6713.00"
 }
-// entity 1999
+// entity 2002
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -119933,7 +119975,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "3280.00 -1752.00 -6713.00"
 }
-// entity 2000
+// entity 2003
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -119941,7 +119983,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "3407.00 -1681.00 -6713.00"
 }
-// entity 2001
+// entity 2004
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -119949,7 +119991,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "3355.00 -1681.00 -6713.00"
 }
-// entity 2002
+// entity 2005
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -119957,7 +119999,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "3564.00 -1703.00 -6713.00"
 }
-// entity 2003
+// entity 2006
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -119965,7 +120007,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "3512.00 -1703.00 -6713.00"
 }
-// entity 2004
+// entity 2007
 {
 "origin" "4144.20 -2007.80 -6702.00"
 "testanim" "idle"
@@ -119973,7 +120015,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2005
+// entity 2008
 {
 "origin" "4038.20 -1944.80 -6702.00"
 "testanim" "idle"
@@ -119981,7 +120023,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2006
+// entity 2009
 {
 "origin" "3941.20 -1906.80 -6702.00"
 "testanim" "idle"
@@ -119989,7 +120031,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2007
+// entity 2010
 {
 "origin" "3829.20 -1877.80 -6702.00"
 "testanim" "idle"
@@ -119997,7 +120039,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2008
+// entity 2011
 {
 "origin" "3732.20 -1839.80 -6702.00"
 "testanim" "idle"
@@ -120005,7 +120047,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2009
+// entity 2012
 {
 "origin" "3617.20 -1796.80 -6702.00"
 "testanim" "idle"
@@ -120013,7 +120055,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2010
+// entity 2013
 {
 "origin" "3520.20 -1758.80 -6702.00"
 "testanim" "idle"
@@ -120021,7 +120063,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2011
+// entity 2014
 {
 "origin" "3545.20 -2271.80 -6702.00"
 "testanim" "idle"
@@ -120029,7 +120071,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2012
+// entity 2015
 {
 "origin" "3641.20 -2230.80 -6702.00"
 "testanim" "idle"
@@ -120037,7 +120079,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2013
+// entity 2016
 {
 "origin" "3740.20 -2171.80 -6702.00"
 "testanim" "idle"
@@ -120045,7 +120087,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2014
+// entity 2017
 {
 "origin" "3836.20 -2129.80 -6702.00"
 "testanim" "idle"
@@ -120053,7 +120095,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2015
+// entity 2018
 {
 "origin" "3948.20 -2078.80 -6702.00"
 "testanim" "idle"
@@ -120061,7 +120103,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2016
+// entity 2019
 {
 "origin" "4043.20 -2036.80 -6702.00"
 "testanim" "idle"
@@ -120069,7 +120111,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2017
+// entity 2020
 {
 "origin" "3428.20 -2275.80 -6702.00"
 "testanim" "idle"
@@ -120077,7 +120119,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2018
+// entity 2021
 {
 "origin" "3369.20 -2220.80 -6702.00"
 "testanim" "idle"
@@ -120085,7 +120127,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2019
+// entity 2022
 {
 "origin" "3366.20 -2114.80 -6702.00"
 "testanim" "idle"
@@ -120093,7 +120135,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2020
+// entity 2023
 {
 "origin" "3363.20 -2006.80 -6702.00"
 "testanim" "idle"
@@ -120101,7 +120143,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2021
+// entity 2024
 {
 "origin" "3359.20 -1905.80 -6702.00"
 "testanim" "idle"
@@ -120109,7 +120151,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2022
+// entity 2025
 {
 "origin" "3350.20 -1814.80 -6702.00"
 "testanim" "idle"
@@ -120117,7 +120159,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2023
+// entity 2026
 {
 "origin" "3353.20 -1738.80 -6702.00"
 "testanim" "idle"
@@ -120125,7 +120167,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2024
+// entity 2027
 {
 "origin" "3439.20 -1751.80 -6702.00"
 "testanim" "idle"
@@ -120133,7 +120175,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2025
+// entity 2028
 {
 "origin" "4083.20 -1974.80 -6672.40"
 "testanim" "idle"
@@ -120142,7 +120184,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2026
+// entity 2029
 {
 "origin" "3802.20 -2134.80 -6672.40"
 "testanim" "idle"
@@ -120151,7 +120193,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2027
+// entity 2030
 {
 "origin" "3738.20 -1833.80 -6672.40"
 "testanim" "idle"
@@ -120160,7 +120202,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2028
+// entity 2031
 {
 "origin" "3634.20 -2206.80 -6672.40"
 "testanim" "idle"
@@ -120169,7 +120211,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2029
+// entity 2032
 {
 "origin" "3420.20 -2271.80 -6672.40"
 "testanim" "idle"
@@ -120178,7 +120220,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2030
+// entity 2033
 {
 "origin" "3381.20 -2066.80 -6672.40"
 "testanim" "idle"
@@ -120187,7 +120229,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2031
+// entity 2034
 {
 "origin" "3349.20 -1714.80 -6672.40"
 "testanim" "idle"
@@ -120196,7 +120238,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2032
+// entity 2035
 {
 "origin" "3900.20 -1948.80 -6672.40"
 "testanim" "idle"
@@ -120205,7 +120247,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2033
+// entity 2036
 {
 "origin" "3941.20 -2060.80 -6672.40"
 "testanim" "idle"
@@ -120214,7 +120256,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2034
+// entity 2037
 {
 "origin" "3361.20 -1888.80 -6672.40"
 "testanim" "idle"
@@ -120223,7 +120265,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2035
+// entity 2038
 {
 "origin" "3551.20 -1765.80 -6672.40"
 "testanim" "idle"
@@ -120232,7 +120274,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2036
+// entity 2039
 {
 "origin" "3552.20 -1943.80 -6672.40"
 "testanim" "idle"
@@ -120241,7 +120283,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2037
+// entity 2040
 {
 "origin" "3679.20 -2014.80 -6672.40"
 "testanim" "idle"
@@ -120250,7 +120292,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2038
+// entity 2041
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -120258,7 +120300,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "4284.20 -5114.80 -6680.00"
 }
-// entity 2039
+// entity 2042
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -120266,7 +120308,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "4237.20 -6067.80 -6680.00"
 }
-// entity 2040
+// entity 2043
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -120274,7 +120316,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "4792.20 -5624.80 -6680.00"
 }
-// entity 2041
+// entity 2044
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -120282,7 +120324,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "5808.20 -5613.80 -6680.00"
 }
-// entity 2042
+// entity 2045
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -120290,7 +120332,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "5080.20 -5098.80 -6680.00"
 }
-// entity 2043
+// entity 2046
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -120298,7 +120340,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "4217.20 -1997.80 -6680.00"
 }
-// entity 2044
+// entity 2047
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -120306,7 +120348,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "3305.20 -2653.80 -6680.00"
 }
-// entity 2045
+// entity 2048
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -120314,7 +120356,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "3305.20 -2333.80 -6680.00"
 }
-// entity 2046
+// entity 2049
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -120322,7 +120364,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "3305.20 -1685.80 -6680.00"
 }
-// entity 2047
+// entity 2050
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -120330,7 +120372,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "3305.20 -1357.80 -6680.00"
 }
-// entity 2048
+// entity 2051
 {
 "angle" "270"
 "origin" "4611.69 -6975.72 -6667.48"
@@ -120339,7 +120381,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_barbwire-long-two-post"
 }
-// entity 2049
+// entity 2052
 {
 "angle" "270"
 "origin" "4143.69 -6978.72 -6667.48"
@@ -120348,7 +120390,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_barbwire-long-two-post"
 }
-// entity 2050
+// entity 2053
 {
 "classname" "detail"
 // brush 0
@@ -120388,7 +120430,7 @@
 ( 3905 -6871 -5396 ) ( 4057 -6871 -5390 ) ( 4057 -6871 -5402 ) common/nodraw -39 -5 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2051
+// entity 2054
 {
 "classname" "detail"
 // brush 0
@@ -120428,7 +120470,7 @@
 ( 3905 -7087 -5396 ) ( 4057 -7087 -5390 ) ( 4057 -7087 -5402 ) common/nodraw -39 -5 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2052
+// entity 2055
 {
 "classname" "detail"
 // brush 0
@@ -120468,7 +120510,7 @@
 ( 3905 -7303 -5396 ) ( 4057 -7303 -5390 ) ( 4057 -7303 -5402 ) common/nodraw -39 -5 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2053
+// entity 2056
 {
 "classname" "detail"
 // brush 0
@@ -120508,7 +120550,7 @@
 ( 5044 -7290 -5396 ) ( 4892 -7290 -5390 ) ( 4892 -7290 -5402 ) common/nodraw 36 -5 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2054
+// entity 2057
 {
 "classname" "detail"
 // brush 0
@@ -120548,7 +120590,7 @@
 ( 5044 -7074 -5396 ) ( 4892 -7074 -5390 ) ( 4892 -7074 -5402 ) common/nodraw 36 -5 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2055
+// entity 2058
 {
 "classname" "static_lamp_lightpost-triple"
 "scale" "1.40"
@@ -120556,7 +120598,7 @@
 "testanim" "idle"
 "origin" "5841.80 -1184.20 -6724.00"
 }
-// entity 2056
+// entity 2059
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -120564,7 +120606,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "6607.20 -5097.80 -6680.00"
 }
-// entity 2057
+// entity 2060
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -120572,7 +120614,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "6611.20 -3025.80 -6680.00"
 }
-// entity 2058
+// entity 2061
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -120580,7 +120622,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "5843.20 -4049.80 -6680.00"
 }
-// entity 2059
+// entity 2062
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -120588,7 +120630,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "5835.20 -5101.80 -6680.00"
 }
-// entity 2060
+// entity 2063
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -120596,7 +120638,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "6609.20 -1728.80 -6680.00"
 }
-// entity 2061
+// entity 2064
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -120604,7 +120646,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "5825.20 -6213.80 -6680.00"
 }
-// entity 2062
+// entity 2065
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -120612,7 +120654,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "6613.20 -5653.80 -6680.00"
 }
-// entity 2063
+// entity 2066
 {
 "classname" "vis_leafgroup"
 // brush 0
@@ -120625,7 +120667,7 @@
 ( -1121 659 -4082 ) ( -1121 -7117 -4082 ) ( -1121 -7117 -4091 ) common/vis -2 40 0.00 1 1 268435456 2448 0 
 }
 }
-// entity 2064
+// entity 2067
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -120633,7 +120675,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "7429.20 -5601.80 -6680.00"
 }
-// entity 2065
+// entity 2068
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -120641,7 +120683,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "7441.20 -5113.80 -6680.00"
 }
-// entity 2066
+// entity 2069
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -120649,40 +120691,13 @@
 "model" "static//lightpost_triple.tik"
 "origin" "5811.20 -1745.80 -6680.00"
 }
-// entity 2067
+// entity 2070
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
 "scale" "1.10"
 "model" "static//lightpost_triple.tik"
 "origin" "4958.20 -1754.80 -6680.00"
-}
-// entity 2068
-{
-"angle" "270"
-"testanim" "idle"
-"classname" "static_natural_bush_buckthorn"
-"scale" "0.50"
-"model" "static//bush_buckthorn.tik"
-"origin" "4975.00 -1687.00 -6158.00"
-}
-// entity 2069
-{
-"angle" "270"
-"testanim" "idle"
-"classname" "static_natural_bush_buckthorn"
-"scale" "0.50"
-"model" "static//bush_buckthorn.tik"
-"origin" "5068.00 -1686.00 -6158.00"
-}
-// entity 2070
-{
-"angle" "270"
-"testanim" "idle"
-"classname" "static_natural_bush_buckthorn"
-"scale" "0.50"
-"model" "static//bush_buckthorn.tik"
-"origin" "5156.00 -1686.00 -6158.00"
 }
 // entity 2071
 {
@@ -120691,9 +120706,36 @@
 "classname" "static_natural_bush_buckthorn"
 "scale" "0.50"
 "model" "static//bush_buckthorn.tik"
-"origin" "5224.00 -1686.00 -6158.00"
+"origin" "4975.00 -1687.00 -6158.00"
 }
 // entity 2072
+{
+"angle" "270"
+"testanim" "idle"
+"classname" "static_natural_bush_buckthorn"
+"scale" "0.50"
+"model" "static//bush_buckthorn.tik"
+"origin" "5068.00 -1686.00 -6158.00"
+}
+// entity 2073
+{
+"angle" "270"
+"testanim" "idle"
+"classname" "static_natural_bush_buckthorn"
+"scale" "0.50"
+"model" "static//bush_buckthorn.tik"
+"origin" "5156.00 -1686.00 -6158.00"
+}
+// entity 2074
+{
+"angle" "270"
+"testanim" "idle"
+"classname" "static_natural_bush_buckthorn"
+"scale" "0.50"
+"model" "static//bush_buckthorn.tik"
+"origin" "5224.00 -1686.00 -6158.00"
+}
+// entity 2075
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -120702,7 +120744,7 @@
 "origin" "5020.00 -1676.00 -6130.00"
 "angle" "270"
 }
-// entity 2073
+// entity 2076
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -120711,7 +120753,7 @@
 "origin" "5108.00 -1676.00 -6130.00"
 "angle" "270"
 }
-// entity 2074
+// entity 2077
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -120720,7 +120762,7 @@
 "origin" "5188.00 -1672.00 -6130.00"
 "angle" "270"
 }
-// entity 2075
+// entity 2078
 {
 "classname" "detail"
 // brush 0
@@ -120751,7 +120793,7 @@
 ( 4284.436523 -3946.161621 -5412 ) ( 4176.956055 -3838.681396 -5406 ) ( 4176.956055 -3838.681396 -5418 ) common/nodraw -3 41 0.00 0.707275 1 536870912 2224 0 
 }
 }
-// entity 2076
+// entity 2079
 {
 "classname" "detail"
 // brush 0
@@ -120791,7 +120833,7 @@
 ( 4437.171875 -3793.426270 -5412 ) ( 4329.690918 -3685.946289 -5406 ) ( 4329.690918 -3685.946289 -5418 ) common/nodraw 19 41 0.00 0.707031 1 536870912 2224 0 
 }
 }
-// entity 2077
+// entity 2080
 {
 "classname" "detail"
 // brush 0
@@ -120831,7 +120873,7 @@
 ( 4589.906250 -3640.691406 -5412 ) ( 4482.426270 -3533.211182 -5406 ) ( 4482.426270 -3533.211182 -5418 ) common/nodraw -10 40 -180.00 0.707031 -1 536870912 2224 0 
 }
 }
-// entity 2078
+// entity 2081
 {
 "classname" "detail"
 // brush 0
@@ -120871,7 +120913,7 @@
 ( 4742.641602 -3487.956299 -5412 ) ( 4635.161621 -3380.476318 -5406 ) ( 4635.161621 -3380.476318 -5418 ) common/nodraw 15 40 -180.00 0.707031 -1 536870912 2224 0 
 }
 }
-// entity 2079
+// entity 2082
 {
 "classname" "detail"
 // brush 0
@@ -120911,7 +120953,7 @@
 ( 4131.701660 -4098.896484 -5412 ) ( 4024.221191 -3991.416016 -5406 ) ( 4024.221191 -3991.416016 -5418 ) common/nodraw 30 39 -180.00 0.706055 -1 536870912 2224 0 
 }
 }
-// entity 2080
+// entity 2083
 {
 "classname" "detail"
 // brush 0
@@ -120951,7 +120993,7 @@
 ( 3678 -4552 -5676 ) ( 3571 -4444 -5670 ) ( 3571 -4444 -5682 ) common/nodraw 55 -30 -180.00 0.707031 -1 536870912 2224 0 
 }
 }
-// entity 2081
+// entity 2084
 {
 "classname" "detail"
 // brush 0
@@ -120991,7 +121033,7 @@
 ( 3831 -4399 -5676 ) ( 3724 -4292 -5670 ) ( 3724 -4292 -5682 ) common/nodraw -54 -28 0.00 0.707031 1 536870912 2224 0 
 }
 }
-// entity 2082
+// entity 2085
 {
 "classname" "detail"
 // brush 0
@@ -121031,7 +121073,7 @@
 ( 3984 -4246 -5676 ) ( 3876 -4139 -5670 ) ( 3876 -4139 -5682 ) common/nodraw -7 -28 -180.00 0.707520 -1 536870912 2224 0 
 }
 }
-// entity 2083
+// entity 2086
 {
 "classname" "detail"
 // brush 0
@@ -121071,7 +121113,7 @@
 ( 2967 -5083 -5676 ) ( 2815 -5083 -5670 ) ( 2815 -5083 -5682 ) common/nodraw 1 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2084
+// entity 2087
 {
 "classname" "detail"
 // brush 0
@@ -121111,7 +121153,7 @@
 ( 2967 -4867 -5676 ) ( 2815 -4867 -5670 ) ( 2815 -4867 -5682 ) common/nodraw 1 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2085
+// entity 2088
 {
 "classname" "detail"
 // brush 0
@@ -121133,7 +121175,7 @@
 ( 2967 -4595 -5676 ) ( 2951 -4595 -5676 ) ( 2951 -4595 -5764 ) mohtest/drkgry1beam 48 -35 90.00 2.500000 -1 0 16384 0 +surfaceparm detail 
 }
 }
-// entity 2086
+// entity 2089
 {
 "classname" "detail"
 // brush 0
@@ -121173,7 +121215,7 @@
 ( 3379 -4531 -5682 ) ( 3379 -4531 -5670 ) ( 3379 -4683 -5676 ) common/nodraw -41 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2087
+// entity 2090
 {
 "classname" "detail"
 // brush 0
@@ -121213,7 +121255,7 @@
 ( 3163 -4531 -5682 ) ( 3163 -4531 -5670 ) ( 3163 -4683 -5676 ) common/nodraw -41 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2088
+// entity 2091
 {
 "classname" "detail"
 // brush 0
@@ -121253,7 +121295,7 @@
 ( 2939 -4531 -5682 ) ( 2939 -4531 -5670 ) ( 2939 -4683 -5676 ) common/nodraw -41 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2089
+// entity 2092
 {
 "classname" "detail"
 // brush 0
@@ -121275,7 +121317,7 @@
 ( 2967 -4651 -5676 ) ( 2815 -4651 -5670 ) ( 2815 -4651 -5682 ) common/nodraw 1 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2090
+// entity 2093
 {
 "classname" "detail"
 // brush 0
@@ -121315,7 +121357,7 @@
 ( 2967 -5515 -5676 ) ( 2815 -5515 -5670 ) ( 2815 -5515 -5682 ) common/nodraw 1 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2091
+// entity 2094
 {
 "classname" "detail"
 // brush 0
@@ -121355,7 +121397,7 @@
 ( 2967 -5299 -5676 ) ( 2815 -5299 -5670 ) ( 2815 -5299 -5682 ) common/nodraw 1 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2092
+// entity 2095
 {
 "classname" "detail"
 // brush 0
@@ -121395,7 +121437,7 @@
 ( 2967 -5947 -5676 ) ( 2815 -5947 -5670 ) ( 2815 -5947 -5682 ) common/nodraw 1 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2093
+// entity 2096
 {
 "classname" "detail"
 // brush 0
@@ -121435,7 +121477,7 @@
 ( 2967 -5731 -5676 ) ( 2815 -5731 -5670 ) ( 2815 -5731 -5682 ) common/nodraw 1 -31 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2094
+// entity 2097
 {
 "classname" "detail"
 // brush 0
@@ -121475,7 +121517,7 @@
 ( 3464 -6231 -5402 ) ( 3464 -6231 -5390 ) ( 3616 -6231 -5396 ) common/nodraw -16 -5 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2095
+// entity 2098
 {
 "classname" "detail"
 // brush 0
@@ -121515,7 +121557,7 @@
 ( 3464 -6447 -5402 ) ( 3464 -6447 -5390 ) ( 3616 -6447 -5396 ) common/nodraw -16 -5 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2096
+// entity 2099
 {
 "classname" "detail"
 // brush 0
@@ -121555,7 +121597,7 @@
 ( 3464 -6663 -5402 ) ( 3464 -6663 -5390 ) ( 3616 -6663 -5396 ) common/nodraw -16 -5 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2097
+// entity 2100
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -121563,7 +121605,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "3675.20 454.20 -6680.00"
 }
-// entity 2098
+// entity 2101
 {
 "classname" "vis_leafgroup"
 // brush 0
@@ -121576,7 +121618,7 @@
 ( 3231 659 -4082 ) ( 3231 -7117 -4082 ) ( 3231 -7117 -4091 ) common/vis -2 40 0.00 1 1 268435456 2448 0 
 }
 }
-// entity 2099
+// entity 2102
 {
 "classname" "vis_leafgroup"
 // brush 0
@@ -121589,7 +121631,7 @@
 ( -481 531 -4082 ) ( -481 -7245 -4082 ) ( -481 -7245 -4091 ) common/vis -2 40 0.00 1 1 268435456 2448 0 
 }
 }
-// entity 2100
+// entity 2103
 {
 "classname" "vis_leafgroup"
 // brush 0
@@ -121602,7 +121644,7 @@
 ( -4641 723 -4082 ) ( -4641 -7053 -4082 ) ( -4641 -7053 -4091 ) common/vis -2 40 0.00 1 1 268435456 2448 0 
 }
 }
-// entity 2101
+// entity 2104
 {
 "classname" "vis_leafgroup"
 // brush 0
@@ -121615,7 +121657,7 @@
 ( -8161 -5165 -4082 ) ( -8161 -12941 -4082 ) ( -8161 -12941 -4091 ) common/vis -2 40 0.00 1 1 268435456 2448 0 
 }
 }
-// entity 2102
+// entity 2105
 {
 "classname" "vis_leafgroup"
 // brush 0
@@ -121628,7 +121670,7 @@
 ( 3342 -5617 -4082 ) ( 3342 -13393 -4082 ) ( 3342 -13393 -4091 ) common/vis -2 40 0.00 1 1 268435456 2448 0 
 }
 }
-// entity 2103
+// entity 2106
 {
 "classname" "vis_leafgroup"
 // brush 0
@@ -121641,7 +121683,7 @@
 ( -7314 -4517 -4082 ) ( -7314 -12293 -4082 ) ( -7314 -12293 -4091 ) common/vis -10 40 0.00 1 1 268435456 2448 0 
 }
 }
-// entity 2104
+// entity 2107
 {
 "classname" "vis_leafgroup"
 // brush 0
@@ -121654,7 +121696,7 @@
 ( -1376 -6134 -4082 ) ( -1376 -13910 -4082 ) ( -1376 -13910 -4091 ) common/vis -2 40 0.00 1 1 268435456 2448 0 
 }
 }
-// entity 2105
+// entity 2108
 {
 "classname" "vis_leafgroup"
 // brush 0
@@ -121667,7 +121709,7 @@
 ( -5835 -6005 -4082 ) ( -5835 -13781 -4082 ) ( -5835 -13781 -4091 ) common/vis -2 40 0.00 1 1 268435456 2448 0 
 }
 }
-// entity 2106
+// entity 2109
 {
 "classname" "vis_leafgroup"
 // brush 0
@@ -121680,7 +121722,7 @@
 ( -8065 -5133 -4082 ) ( -8065 -12909 -4082 ) ( -8065 -12909 -4091 ) common/vis -2 40 0.00 1 1 268435456 2448 0 
 }
 }
-// entity 2107
+// entity 2110
 {
 "classname" "detail"
 // brush 0
@@ -121711,7 +121753,7 @@
 ( 6994 109 -5412 ) ( 6994 261 -5406 ) ( 6994 261 -5418 ) common/nodraw 3 39 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2108
+// entity 2111
 {
 "classname" "detail"
 // brush 0
@@ -121751,7 +121793,7 @@
 ( 7210 109 -5412 ) ( 7210 261 -5406 ) ( 7210 261 -5418 ) common/nodraw 3 39 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2109
+// entity 2112
 {
 "classname" "detail"
 // brush 0
@@ -121791,7 +121833,7 @@
 ( 7426 109 -5412 ) ( 7426 261 -5406 ) ( 7426 261 -5418 ) common/nodraw 3 39 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2110
+// entity 2113
 {
 "classname" "detail"
 // brush 0
@@ -121831,7 +121873,7 @@
 ( 7642 109 -5412 ) ( 7642 261 -5406 ) ( 7642 261 -5418 ) common/nodraw 3 39 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2111
+// entity 2114
 {
 "classname" "detail"
 // brush 0
@@ -121871,7 +121913,7 @@
 ( 6778 109 -5412 ) ( 6778 261 -5406 ) ( 6778 261 -5418 ) common/nodraw 3 39 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2112
+// entity 2115
 {
 "classname" "detail"
 // brush 0
@@ -121911,7 +121953,7 @@
 ( 6810 -291 -5412 ) ( 6658 -291 -5406 ) ( 6658 -291 -5418 ) common/nodraw -4 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2113
+// entity 2116
 {
 "classname" "detail"
 // brush 0
@@ -121951,7 +121993,7 @@
 ( 6810 -75 -5412 ) ( 6658 -75 -5406 ) ( 6658 -75 -5418 ) common/nodraw -4 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2114
+// entity 2117
 {
 "classname" "detail"
 // brush 0
@@ -121991,7 +122033,7 @@
 ( 6810 141 -5412 ) ( 6658 141 -5406 ) ( 6658 141 -5418 ) common/nodraw -4 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2115
+// entity 2118
 {
 "classname" "detail"
 // brush 0
@@ -122031,7 +122073,7 @@
 ( 6810 -507 -5412 ) ( 6658 -507 -5406 ) ( 6658 -507 -5418 ) common/nodraw -4 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2116
+// entity 2119
 {
 "classname" "detail"
 // brush 0
@@ -122062,7 +122104,7 @@
 ( 5431 261 -5418 ) ( 5431 261 -5406 ) ( 5431 109 -5412 ) common/nodraw 3 39 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2117
+// entity 2120
 {
 "classname" "detail"
 // brush 0
@@ -122102,7 +122144,7 @@
 ( 5215 261 -5418 ) ( 5215 261 -5406 ) ( 5215 109 -5412 ) common/nodraw 3 39 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2118
+// entity 2121
 {
 "classname" "detail"
 // brush 0
@@ -122142,7 +122184,7 @@
 ( 4999 261 -5418 ) ( 4999 261 -5406 ) ( 4999 109 -5412 ) common/nodraw 3 39 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2119
+// entity 2122
 {
 "classname" "detail"
 // brush 0
@@ -122182,7 +122224,7 @@
 ( 4783 261 -5418 ) ( 4783 261 -5406 ) ( 4783 109 -5412 ) common/nodraw 3 39 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2120
+// entity 2123
 {
 "classname" "detail"
 // brush 0
@@ -122222,7 +122264,7 @@
 ( 5647 261 -5418 ) ( 5647 261 -5406 ) ( 5647 109 -5412 ) common/nodraw 3 39 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2121
+// entity 2124
 {
 "classname" "detail"
 // brush 0
@@ -122262,7 +122304,7 @@
 ( 5767 -291 -5418 ) ( 5767 -291 -5406 ) ( 5615 -291 -5412 ) common/nodraw 1 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2122
+// entity 2125
 {
 "classname" "detail"
 // brush 0
@@ -122302,7 +122344,7 @@
 ( 5767 -75 -5418 ) ( 5767 -75 -5406 ) ( 5615 -75 -5412 ) common/nodraw 1 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2123
+// entity 2126
 {
 "classname" "detail"
 // brush 0
@@ -122342,7 +122384,7 @@
 ( 5767 141 -5418 ) ( 5767 141 -5406 ) ( 5615 141 -5412 ) common/nodraw 1 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2124
+// entity 2127
 {
 "classname" "detail"
 // brush 0
@@ -122382,7 +122424,7 @@
 ( 5767 -507 -5418 ) ( 5767 -507 -5406 ) ( 5615 -507 -5412 ) common/nodraw 1 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2125
+// entity 2128
 {
 "classname" "detail"
 // brush 0
@@ -122422,7 +122464,7 @@
 ( 5607 -731 -5412 ) ( 5759 -731 -5406 ) ( 5759 -731 -5418 ) common/nodraw 0 -23 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2126
+// entity 2129
 {
 "classname" "detail"
 // brush 0
@@ -122462,7 +122504,7 @@
 ( 5607 -947 -5412 ) ( 5759 -947 -5406 ) ( 5759 -947 -5418 ) common/nodraw 0 -23 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2127
+// entity 2130
 {
 "classname" "detail"
 // brush 0
@@ -122502,7 +122544,7 @@
 ( 5103 -731 -5418 ) ( 5103 -731 -5406 ) ( 5255 -731 -5412 ) common/nodraw -46 -23 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2128
+// entity 2131
 {
 "classname" "detail"
 // brush 0
@@ -122542,7 +122584,7 @@
 ( 5103 -947 -5418 ) ( 5103 -947 -5406 ) ( 5255 -947 -5412 ) common/nodraw -46 -23 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2129
+// entity 2132
 {
 "classname" "detail"
 // brush 0
@@ -122582,7 +122624,7 @@
 ( 4815 -291 -5412 ) ( 4663 -291 -5406 ) ( 4663 -291 -5418 ) common/nodraw 7 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2130
+// entity 2133
 {
 "classname" "detail"
 // brush 0
@@ -122622,7 +122664,7 @@
 ( 4815 -75 -5412 ) ( 4663 -75 -5406 ) ( 4663 -75 -5418 ) common/nodraw 7 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2131
+// entity 2134
 {
 "classname" "detail"
 // brush 0
@@ -122662,7 +122704,7 @@
 ( 4815 141 -5412 ) ( 4663 141 -5406 ) ( 4663 141 -5418 ) common/nodraw 7 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2132
+// entity 2135
 {
 "classname" "detail"
 // brush 0
@@ -122702,7 +122744,7 @@
 ( 4815 -507 -5412 ) ( 4663 -507 -5406 ) ( 4663 -507 -5418 ) common/nodraw 7 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2133
+// entity 2136
 {
 "classname" "detail"
 // brush 0
@@ -122742,7 +122784,7 @@
 ( 4823 -1051 -5698 ) ( 4823 -1051 -5686 ) ( 4823 -1203 -5692 ) common/nodraw 37 15 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2134
+// entity 2137
 {
 "classname" "detail"
 // brush 0
@@ -122782,7 +122824,7 @@
 ( 4607 -1051 -5698 ) ( 4607 -1051 -5686 ) ( 4607 -1203 -5692 ) common/nodraw 37 15 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2135
+// entity 2138
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -122790,7 +122832,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "3163.20 1798.20 -6680.00"
 }
-// entity 2136
+// entity 2139
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -122798,7 +122840,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "5467.20 454.20 -6680.00"
 }
-// entity 2137
+// entity 2140
 {
 "testanim" "idle"
 "origin" "2799.00 378.00 -6742.00"
@@ -122806,7 +122848,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2138
+// entity 2141
 {
 "testanim" "idle"
 "origin" "2836.00 1816.00 -6742.00"
@@ -122814,7 +122856,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2139
+// entity 2142
 {
 "testanim" "idle"
 "origin" "4212.00 390.00 -6742.00"
@@ -122822,7 +122864,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2140
+// entity 2143
 {
 "testanim" "idle"
 "origin" "4249.00 1828.00 -6742.00"
@@ -122830,7 +122872,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2141
+// entity 2144
 {
 "testanim" "idle"
 "origin" "-2123.00 -1119.00 -6632.00"
@@ -122838,7 +122880,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2142
+// entity 2145
 {
 "testanim" "idle"
 "origin" "-2040.00 -3135.00 -6664.00"
@@ -122846,7 +122888,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2143
+// entity 2146
 {
 "testanim" "idle"
 "origin" "-2151.00 -2991.00 -6566.00"
@@ -122854,7 +122896,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2144
+// entity 2147
 {
 "origin" "-1600.80 -3280.80 -6604.40"
 "testanim" "idle"
@@ -122863,7 +122905,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2145
+// entity 2148
 {
 "origin" "-2067.80 -2843.80 -6604.40"
 "testanim" "idle"
@@ -122872,7 +122914,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2146
+// entity 2149
 {
 "origin" "-2250.80 -2909.80 -6604.40"
 "testanim" "idle"
@@ -122881,7 +122923,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2147
+// entity 2150
 {
 "classname" "static_natural_bush_full"
 "scale" "1.00"
@@ -122889,7 +122931,7 @@
 "testanim" "idle"
 "origin" "-1275.00 -1320.00 -6702.00"
 }
-// entity 2148
+// entity 2151
 {
 "origin" "-1361.80 -1302.80 -6702.00"
 "testanim" "idle"
@@ -122897,33 +122939,9 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2149
-{
-"origin" "-1084.40 -1313.40 -6702.00"
-"testanim" "idle"
-"model" "static//bush_full.tik"
-"scale" "0.90"
-"classname" "static_natural_bush_full"
-}
-// entity 2150
-{
-"classname" "static_natural_bush_full"
-"scale" "1.00"
-"model" "static//bush_full.tik"
-"testanim" "idle"
-"origin" "-1190.00 -1114.00 -6702.00"
-}
-// entity 2151
-{
-"origin" "-1110.80 -1151.80 -6702.00"
-"testanim" "idle"
-"model" "static//bush_full.tik"
-"scale" "0.80"
-"classname" "static_natural_bush_full"
-}
 // entity 2152
 {
-"origin" "-1376.40 -1070.40 -6702.00"
+"origin" "-1084.40 -1313.40 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.90"
@@ -122935,11 +122953,11 @@
 "scale" "1.00"
 "model" "static//bush_full.tik"
 "testanim" "idle"
-"origin" "-1579.00 -1332.00 -6702.00"
+"origin" "-1190.00 -1114.00 -6702.00"
 }
 // entity 2154
 {
-"origin" "-1498.80 -1301.80 -6702.00"
+"origin" "-1110.80 -1151.80 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.80"
@@ -122947,7 +122965,7 @@
 }
 // entity 2155
 {
-"origin" "-1743.40 -1431.40 -6702.00"
+"origin" "-1376.40 -1070.40 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.90"
@@ -122959,11 +122977,11 @@
 "scale" "1.00"
 "model" "static//bush_full.tik"
 "testanim" "idle"
-"origin" "-1586.00 -2609.00 -6702.00"
+"origin" "-1579.00 -1332.00 -6702.00"
 }
 // entity 2157
 {
-"origin" "-1506.80 -2646.80 -6702.00"
+"origin" "-1498.80 -1301.80 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.80"
@@ -122971,7 +122989,7 @@
 }
 // entity 2158
 {
-"origin" "-1772.40 -2565.40 -6702.00"
+"origin" "-1743.40 -1431.40 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.90"
@@ -122983,11 +123001,11 @@
 "scale" "1.00"
 "model" "static//bush_full.tik"
 "testanim" "idle"
-"origin" "-1160.00 -2742.00 -6702.00"
+"origin" "-1586.00 -2609.00 -6702.00"
 }
 // entity 2160
 {
-"origin" "-1080.80 -2779.80 -6702.00"
+"origin" "-1506.80 -2646.80 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.80"
@@ -122995,7 +123013,7 @@
 }
 // entity 2161
 {
-"origin" "-1346.40 -2698.40 -6702.00"
+"origin" "-1772.40 -2565.40 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.90"
@@ -123007,11 +123025,11 @@
 "scale" "1.00"
 "model" "static//bush_full.tik"
 "testanim" "idle"
-"origin" "-1311.00 -2904.00 -6702.00"
+"origin" "-1160.00 -2742.00 -6702.00"
 }
 // entity 2163
 {
-"origin" "-1389.80 -2865.80 -6702.00"
+"origin" "-1080.80 -2779.80 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.80"
@@ -123019,7 +123037,7 @@
 }
 // entity 2164
 {
-"origin" "-1124.40 -2947.40 -6702.00"
+"origin" "-1346.40 -2698.40 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.90"
@@ -123031,11 +123049,11 @@
 "scale" "1.00"
 "model" "static//bush_full.tik"
 "testanim" "idle"
-"origin" "-1968.00 -2440.00 -6702.00"
+"origin" "-1311.00 -2904.00 -6702.00"
 }
 // entity 2166
 {
-"origin" "-2046.80 -2401.80 -6702.00"
+"origin" "-1389.80 -2865.80 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.80"
@@ -123043,7 +123061,7 @@
 }
 // entity 2167
 {
-"origin" "-1781.40 -2483.40 -6702.00"
+"origin" "-1124.40 -2947.40 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.90"
@@ -123055,11 +123073,11 @@
 "scale" "1.00"
 "model" "static//bush_full.tik"
 "testanim" "idle"
-"origin" "-1838.00 -1548.00 -6702.00"
+"origin" "-1968.00 -2440.00 -6702.00"
 }
 // entity 2169
 {
-"origin" "-1751.80 -1538.80 -6702.00"
+"origin" "-2046.80 -2401.80 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.80"
@@ -123067,13 +123085,37 @@
 }
 // entity 2170
 {
-"origin" "-2021.40 -1602.40 -6702.00"
+"origin" "-1781.40 -2483.40 -6702.00"
 "testanim" "idle"
 "model" "static//bush_full.tik"
 "scale" "0.90"
 "classname" "static_natural_bush_full"
 }
 // entity 2171
+{
+"classname" "static_natural_bush_full"
+"scale" "1.00"
+"model" "static//bush_full.tik"
+"testanim" "idle"
+"origin" "-1838.00 -1548.00 -6702.00"
+}
+// entity 2172
+{
+"origin" "-1751.80 -1538.80 -6702.00"
+"testanim" "idle"
+"model" "static//bush_full.tik"
+"scale" "0.80"
+"classname" "static_natural_bush_full"
+}
+// entity 2173
+{
+"origin" "-2021.40 -1602.40 -6702.00"
+"testanim" "idle"
+"model" "static//bush_full.tik"
+"scale" "0.90"
+"classname" "static_natural_bush_full"
+}
+// entity 2174
 {
 "origin" "-1144.80 -1023.80 -6672.40"
 "testanim" "idle"
@@ -123082,7 +123124,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2172
+// entity 2175
 {
 "origin" "-1247.80 -1231.80 -6672.40"
 "testanim" "idle"
@@ -123091,7 +123133,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2173
+// entity 2176
 {
 "origin" "-1505.80 -1198.80 -6672.40"
 "testanim" "idle"
@@ -123100,7 +123142,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2174
+// entity 2177
 {
 "origin" "-1659.80 -1404.80 -6672.40"
 "testanim" "idle"
@@ -123109,7 +123151,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2175
+// entity 2178
 {
 "origin" "-1914.80 -1527.80 -6672.40"
 "testanim" "idle"
@@ -123118,7 +123160,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2176
+// entity 2179
 {
 "origin" "-1887.80 -2461.80 -6672.40"
 "testanim" "idle"
@@ -123127,7 +123169,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2177
+// entity 2180
 {
 "origin" "-1661.80 -2677.80 -6672.40"
 "testanim" "idle"
@@ -123136,7 +123178,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2178
+// entity 2181
 {
 "origin" "-1475.80 -2840.80 -6672.40"
 "testanim" "idle"
@@ -123145,7 +123187,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2179
+// entity 2182
 {
 "origin" "-1230.80 -3003.80 -6672.40"
 "testanim" "idle"
@@ -123154,7 +123196,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2180
+// entity 2183
 {
 "origin" "-1240.80 -2727.80 -6672.40"
 "testanim" "idle"
@@ -123163,7 +123205,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2181
+// entity 2184
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123172,7 +123214,7 @@
 "origin" "-1558.00 -1474.00 -6664.00"
 "angle" "270"
 }
-// entity 2182
+// entity 2185
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -123180,37 +123222,11 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "-1389.00 -1363.00 -6692.00"
 }
-// entity 2183
-{
-"testanim" "idle"
-"angle" "270"
-"origin" "-1456.00 -1411.00 -6664.00"
-"model" "static//bush_regularbush.tik"
-"scale" "1.0"
-"classname" "static_natural_bush_regularbush"
-}
-// entity 2184
-{
-"testanim" "idle"
-"classname" "static_natural_bush_regularbush"
-"scale" "1.0"
-"model" "static//bush_regularbush.tik"
-"origin" "-1242.00 -1344.00 -6664.00"
-"angle" "270"
-}
-// entity 2185
-{
-"testanim" "idle"
-"classname" "static_natural_bush_buckthorn"
-"scale" "0.50"
-"model" "static//bush_buckthorn.tik"
-"origin" "-1073.00 -1233.00 -6692.00"
-}
 // entity 2186
 {
 "testanim" "idle"
 "angle" "270"
-"origin" "-1140.00 -1281.00 -6664.00"
+"origin" "-1456.00 -1411.00 -6664.00"
 "model" "static//bush_regularbush.tik"
 "scale" "1.0"
 "classname" "static_natural_bush_regularbush"
@@ -123221,7 +123237,7 @@
 "classname" "static_natural_bush_regularbush"
 "scale" "1.0"
 "model" "static//bush_regularbush.tik"
-"origin" "-2122.00 -1673.00 -6664.00"
+"origin" "-1242.00 -1344.00 -6664.00"
 "angle" "270"
 }
 // entity 2188
@@ -123230,13 +123246,13 @@
 "classname" "static_natural_bush_buckthorn"
 "scale" "0.50"
 "model" "static//bush_buckthorn.tik"
-"origin" "-1953.00 -1562.00 -6692.00"
+"origin" "-1073.00 -1233.00 -6692.00"
 }
 // entity 2189
 {
 "testanim" "idle"
 "angle" "270"
-"origin" "-2020.00 -1610.00 -6664.00"
+"origin" "-1140.00 -1281.00 -6664.00"
 "model" "static//bush_regularbush.tik"
 "scale" "1.0"
 "classname" "static_natural_bush_regularbush"
@@ -123247,7 +123263,7 @@
 "classname" "static_natural_bush_regularbush"
 "scale" "1.0"
 "model" "static//bush_regularbush.tik"
-"origin" "-1877.00 -1443.00 -6664.00"
+"origin" "-2122.00 -1673.00 -6664.00"
 "angle" "270"
 }
 // entity 2191
@@ -123256,13 +123272,13 @@
 "classname" "static_natural_bush_buckthorn"
 "scale" "0.50"
 "model" "static//bush_buckthorn.tik"
-"origin" "-1708.00 -1332.00 -6692.00"
+"origin" "-1953.00 -1562.00 -6692.00"
 }
 // entity 2192
 {
 "testanim" "idle"
 "angle" "270"
-"origin" "-1775.00 -1380.00 -6664.00"
+"origin" "-2020.00 -1610.00 -6664.00"
 "model" "static//bush_regularbush.tik"
 "scale" "1.0"
 "classname" "static_natural_bush_regularbush"
@@ -123273,7 +123289,7 @@
 "classname" "static_natural_bush_regularbush"
 "scale" "1.0"
 "model" "static//bush_regularbush.tik"
-"origin" "-1905.00 -2387.00 -6664.00"
+"origin" "-1877.00 -1443.00 -6664.00"
 "angle" "270"
 }
 // entity 2194
@@ -123282,13 +123298,13 @@
 "classname" "static_natural_bush_buckthorn"
 "scale" "0.50"
 "model" "static//bush_buckthorn.tik"
-"origin" "-2111.00 -2348.00 -6692.00"
+"origin" "-1708.00 -1332.00 -6692.00"
 }
 // entity 2195
 {
 "testanim" "idle"
-"angle" "90"
-"origin" "-1960.00 -2421.00 -6664.00"
+"angle" "270"
+"origin" "-1775.00 -1380.00 -6664.00"
 "model" "static//bush_regularbush.tik"
 "scale" "1.0"
 "classname" "static_natural_bush_regularbush"
@@ -123299,23 +123315,22 @@
 "classname" "static_natural_bush_regularbush"
 "scale" "1.0"
 "model" "static//bush_regularbush.tik"
-"origin" "-1968.00 -2437.00 -6664.00"
-"angle" "90"
+"origin" "-1905.00 -2387.00 -6664.00"
+"angle" "270"
 }
 // entity 2197
 {
-"angle" "90"
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
 "scale" "0.50"
 "model" "static//bush_buckthorn.tik"
-"origin" "-2151.00 -2324.00 -6692.00"
+"origin" "-2111.00 -2348.00 -6692.00"
 }
 // entity 2198
 {
 "testanim" "idle"
 "angle" "90"
-"origin" "-2073.00 -2380.00 -6664.00"
+"origin" "-1960.00 -2421.00 -6664.00"
 "model" "static//bush_regularbush.tik"
 "scale" "1.0"
 "classname" "static_natural_bush_regularbush"
@@ -123326,7 +123341,7 @@
 "classname" "static_natural_bush_regularbush"
 "scale" "1.0"
 "model" "static//bush_regularbush.tik"
-"origin" "-1553.00 -2610.00 -6664.00"
+"origin" "-1968.00 -2437.00 -6664.00"
 "angle" "90"
 }
 // entity 2200
@@ -123336,13 +123351,13 @@
 "classname" "static_natural_bush_buckthorn"
 "scale" "0.50"
 "model" "static//bush_buckthorn.tik"
-"origin" "-1736.00 -2497.00 -6692.00"
+"origin" "-2151.00 -2324.00 -6692.00"
 }
 // entity 2201
 {
 "testanim" "idle"
 "angle" "90"
-"origin" "-1658.00 -2553.00 -6664.00"
+"origin" "-2073.00 -2380.00 -6664.00"
 "model" "static//bush_regularbush.tik"
 "scale" "1.0"
 "classname" "static_natural_bush_regularbush"
@@ -123353,7 +123368,7 @@
 "classname" "static_natural_bush_regularbush"
 "scale" "1.0"
 "model" "static//bush_regularbush.tik"
-"origin" "-1414.00 -2807.00 -6664.00"
+"origin" "-1553.00 -2610.00 -6664.00"
 "angle" "90"
 }
 // entity 2203
@@ -123363,13 +123378,13 @@
 "classname" "static_natural_bush_buckthorn"
 "scale" "0.50"
 "model" "static//bush_buckthorn.tik"
-"origin" "-1597.00 -2694.00 -6692.00"
+"origin" "-1736.00 -2497.00 -6692.00"
 }
 // entity 2204
 {
 "testanim" "idle"
 "angle" "90"
-"origin" "-1519.00 -2750.00 -6664.00"
+"origin" "-1658.00 -2553.00 -6664.00"
 "model" "static//bush_regularbush.tik"
 "scale" "1.0"
 "classname" "static_natural_bush_regularbush"
@@ -123380,7 +123395,7 @@
 "classname" "static_natural_bush_regularbush"
 "scale" "1.0"
 "model" "static//bush_regularbush.tik"
-"origin" "-1069.00 -2894.00 -6664.00"
+"origin" "-1414.00 -2807.00 -6664.00"
 "angle" "90"
 }
 // entity 2206
@@ -123390,13 +123405,13 @@
 "classname" "static_natural_bush_buckthorn"
 "scale" "0.50"
 "model" "static//bush_buckthorn.tik"
-"origin" "-1282.00 -2871.00 -6692.00"
+"origin" "-1597.00 -2694.00 -6692.00"
 }
 // entity 2207
 {
 "testanim" "idle"
 "angle" "90"
-"origin" "-1189.00 -2897.00 -6664.00"
+"origin" "-1519.00 -2750.00 -6664.00"
 "model" "static//bush_regularbush.tik"
 "scale" "1.0"
 "classname" "static_natural_bush_regularbush"
@@ -123407,7 +123422,7 @@
 "classname" "static_natural_bush_regularbush"
 "scale" "1.0"
 "model" "static//bush_regularbush.tik"
-"origin" "-1056.00 -2670.00 -6664.00"
+"origin" "-1069.00 -2894.00 -6664.00"
 "angle" "90"
 }
 // entity 2209
@@ -123417,13 +123432,13 @@
 "classname" "static_natural_bush_buckthorn"
 "scale" "0.50"
 "model" "static//bush_buckthorn.tik"
-"origin" "-1269.00 -2647.00 -6692.00"
+"origin" "-1282.00 -2871.00 -6692.00"
 }
 // entity 2210
 {
 "testanim" "idle"
 "angle" "90"
-"origin" "-1176.00 -2673.00 -6664.00"
+"origin" "-1189.00 -2897.00 -6664.00"
 "model" "static//bush_regularbush.tik"
 "scale" "1.0"
 "classname" "static_natural_bush_regularbush"
@@ -123434,7 +123449,7 @@
 "classname" "static_natural_bush_regularbush"
 "scale" "1.0"
 "model" "static//bush_regularbush.tik"
-"origin" "-1067.00 -3112.00 -6664.00"
+"origin" "-1056.00 -2670.00 -6664.00"
 "angle" "90"
 }
 // entity 2212
@@ -123444,13 +123459,13 @@
 "classname" "static_natural_bush_buckthorn"
 "scale" "0.50"
 "model" "static//bush_buckthorn.tik"
-"origin" "-1280.00 -3089.00 -6692.00"
+"origin" "-1269.00 -2647.00 -6692.00"
 }
 // entity 2213
 {
 "testanim" "idle"
 "angle" "90"
-"origin" "-1187.00 -3115.00 -6664.00"
+"origin" "-1176.00 -2673.00 -6664.00"
 "model" "static//bush_regularbush.tik"
 "scale" "1.0"
 "classname" "static_natural_bush_regularbush"
@@ -123461,10 +123476,37 @@
 "classname" "static_natural_bush_regularbush"
 "scale" "1.0"
 "model" "static//bush_regularbush.tik"
+"origin" "-1067.00 -3112.00 -6664.00"
+"angle" "90"
+}
+// entity 2215
+{
+"angle" "90"
+"testanim" "idle"
+"classname" "static_natural_bush_buckthorn"
+"scale" "0.50"
+"model" "static//bush_buckthorn.tik"
+"origin" "-1280.00 -3089.00 -6692.00"
+}
+// entity 2216
+{
+"testanim" "idle"
+"angle" "90"
+"origin" "-1187.00 -3115.00 -6664.00"
+"model" "static//bush_regularbush.tik"
+"scale" "1.0"
+"classname" "static_natural_bush_regularbush"
+}
+// entity 2217
+{
+"testanim" "idle"
+"classname" "static_natural_bush_regularbush"
+"scale" "1.0"
+"model" "static//bush_regularbush.tik"
 "origin" "-1949.00 -2011.00 -6678.00"
 "angle" "0"
 }
-// entity 2215
+// entity 2218
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123473,7 +123515,7 @@
 "origin" "-1918.40 -2082.09 -6678.00"
 "angle" "315"
 }
-// entity 2216
+// entity 2219
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123482,7 +123524,7 @@
 "origin" "-1907.75 -1944.40 -6678.00"
 "angle" "45"
 }
-// entity 2217
+// entity 2220
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123491,7 +123533,7 @@
 "origin" "-1842.94 -2112.25 -6678.00"
 "angle" "290"
 }
-// entity 2218
+// entity 2221
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123500,7 +123542,7 @@
 "origin" "-1772.94 -2138.25 -6678.00"
 "angle" "290"
 }
-// entity 2219
+// entity 2222
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123509,7 +123551,7 @@
 "origin" "-1702.94 -2164.25 -6678.00"
 "angle" "290"
 }
-// entity 2220
+// entity 2223
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123518,7 +123560,7 @@
 "origin" "-1632.94 -2190.25 -6678.00"
 "angle" "290"
 }
-// entity 2221
+// entity 2224
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123527,7 +123569,7 @@
 "origin" "-1562.94 -2216.25 -6678.00"
 "angle" "290"
 }
-// entity 2222
+// entity 2225
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123536,7 +123578,7 @@
 "origin" "-1492.94 -2242.25 -6678.00"
 "angle" "290"
 }
-// entity 2223
+// entity 2226
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123545,7 +123587,7 @@
 "origin" "-1421.94 -2268.25 -6678.00"
 "angle" "290"
 }
-// entity 2224
+// entity 2227
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123554,7 +123596,7 @@
 "origin" "-1351.94 -2294.25 -6678.00"
 "angle" "290"
 }
-// entity 2225
+// entity 2228
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123563,7 +123605,7 @@
 "origin" "-1281.94 -2320.25 -6678.00"
 "angle" "290"
 }
-// entity 2226
+// entity 2229
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123572,7 +123614,7 @@
 "origin" "-1829.42 -1914.28 -6678.00"
 "angle" "70"
 }
-// entity 2227
+// entity 2230
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123581,7 +123623,7 @@
 "origin" "-1758.42 -1888.28 -6678.00"
 "angle" "70"
 }
-// entity 2228
+// entity 2231
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123590,7 +123632,7 @@
 "origin" "-1687.42 -1862.28 -6678.00"
 "angle" "70"
 }
-// entity 2229
+// entity 2232
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123599,7 +123641,7 @@
 "origin" "-1616.42 -1836.28 -6664.00"
 "angle" "70"
 }
-// entity 2230
+// entity 2233
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123608,7 +123650,7 @@
 "origin" "-1545.42 -1808.28 -6678.00"
 "angle" "70"
 }
-// entity 2231
+// entity 2234
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123617,7 +123659,7 @@
 "origin" "-1474.42 -1782.28 -6678.00"
 "angle" "70"
 }
-// entity 2232
+// entity 2235
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123626,7 +123668,7 @@
 "origin" "-1403.42 -1756.28 -6678.00"
 "angle" "70"
 }
-// entity 2233
+// entity 2236
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123635,7 +123677,7 @@
 "origin" "-1332.42 -1730.28 -6678.00"
 "angle" "70"
 }
-// entity 2234
+// entity 2237
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123644,7 +123686,7 @@
 "origin" "-1262.42 -1702.28 -6678.00"
 "angle" "70"
 }
-// entity 2235
+// entity 2238
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123653,7 +123695,7 @@
 "origin" "-1183.00 -1688.00 -6678.00"
 "angle" "90"
 }
-// entity 2236
+// entity 2239
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123662,7 +123704,7 @@
 "origin" "-1104.00 -1688.00 -6678.00"
 "angle" "90"
 }
-// entity 2237
+// entity 2240
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123671,7 +123713,7 @@
 "origin" "-1031.00 -1688.00 -6678.00"
 "angle" "90"
 }
-// entity 2238
+// entity 2241
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123680,7 +123722,7 @@
 "origin" "-1007.00 -1877.00 -6678.00"
 "angle" "180"
 }
-// entity 2239
+// entity 2242
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123689,7 +123731,7 @@
 "origin" "-1007.00 -1798.00 -6678.00"
 "angle" "180"
 }
-// entity 2240
+// entity 2243
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123698,7 +123740,7 @@
 "origin" "-1007.00 -1725.00 -6678.00"
 "angle" "180"
 }
-// entity 2241
+// entity 2244
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123707,7 +123749,7 @@
 "origin" "-1008.00 -2107.00 -6678.00"
 "angle" "180"
 }
-// entity 2242
+// entity 2245
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123716,7 +123758,7 @@
 "origin" "-1008.00 -2028.00 -6678.00"
 "angle" "180"
 }
-// entity 2243
+// entity 2246
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123725,7 +123767,7 @@
 "origin" "-1008.00 -1955.00 -6678.00"
 "angle" "180"
 }
-// entity 2244
+// entity 2247
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123734,7 +123776,7 @@
 "origin" "-1009.00 -2333.00 -6678.00"
 "angle" "180"
 }
-// entity 2245
+// entity 2248
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123743,7 +123785,7 @@
 "origin" "-1009.00 -2254.00 -6678.00"
 "angle" "180"
 }
-// entity 2246
+// entity 2249
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123752,7 +123794,7 @@
 "origin" "-1009.00 -2181.00 -6678.00"
 "angle" "180"
 }
-// entity 2247
+// entity 2250
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123761,7 +123803,7 @@
 "origin" "-1220.00 -2340.00 -6678.00"
 "angle" "270"
 }
-// entity 2248
+// entity 2251
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123770,7 +123812,7 @@
 "origin" "-1141.00 -2340.00 -6678.00"
 "angle" "270"
 }
-// entity 2249
+// entity 2252
 {
 "testanim" "idle"
 "classname" "static_natural_bush_regularbush"
@@ -123779,7 +123821,7 @@
 "origin" "-1068.00 -2340.00 -6678.00"
 "angle" "270"
 }
-// entity 2250
+// entity 2253
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -123787,7 +123829,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "-1944.00 -2054.00 -6713.00"
 }
-// entity 2251
+// entity 2254
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -123795,7 +123837,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "-1942.00 -1972.00 -6713.00"
 }
-// entity 2252
+// entity 2255
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -123803,7 +123845,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "-1871.00 -1939.00 -6713.00"
 }
-// entity 2253
+// entity 2256
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -123811,7 +123853,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "-1885.00 -2085.00 -6713.00"
 }
-// entity 2254
+// entity 2257
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -123819,7 +123861,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "-1793.00 -1893.00 -6713.00"
 }
-// entity 2255
+// entity 2258
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -123827,7 +123869,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "-1793.00 -1945.00 -6713.00"
 }
-// entity 2256
+// entity 2259
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -123835,7 +123877,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "-1797.00 -2087.00 -6713.00"
 }
-// entity 2257
+// entity 2260
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -123843,7 +123885,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "-1797.00 -2139.00 -6713.00"
 }
-// entity 2258
+// entity 2261
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -123851,7 +123893,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "-1048.00 -2303.00 -6713.00"
 }
-// entity 2259
+// entity 2262
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -123859,7 +123901,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "-1048.00 -2355.00 -6713.00"
 }
-// entity 2260
+// entity 2263
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -123867,7 +123909,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "-1009.00 -2155.00 -6713.00"
 }
-// entity 2261
+// entity 2264
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -123875,7 +123917,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "-1009.00 -2207.00 -6713.00"
 }
-// entity 2262
+// entity 2265
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -123883,7 +123925,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "-1040.00 -2015.00 -6713.00"
 }
-// entity 2263
+// entity 2266
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -123891,7 +123933,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "-1040.00 -2067.00 -6713.00"
 }
-// entity 2264
+// entity 2267
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -123899,7 +123941,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "-1010.00 -1854.00 -6713.00"
 }
-// entity 2265
+// entity 2268
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -123907,7 +123949,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "-1010.00 -1906.00 -6713.00"
 }
-// entity 2266
+// entity 2269
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -123915,7 +123957,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "-1011.00 -1700.00 -6713.00"
 }
-// entity 2267
+// entity 2270
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -123923,7 +123965,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "-1011.00 -1752.00 -6713.00"
 }
-// entity 2268
+// entity 2271
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -123931,7 +123973,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "-1138.00 -1681.00 -6713.00"
 }
-// entity 2269
+// entity 2272
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -123939,7 +123981,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "-1086.00 -1681.00 -6713.00"
 }
-// entity 2270
+// entity 2273
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -123947,7 +123989,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "-1295.00 -1703.00 -6713.00"
 }
-// entity 2271
+// entity 2274
 {
 "testanim" "idle"
 "classname" "static_natural_bush_buckthorn"
@@ -123955,7 +123997,7 @@
 "model" "static//bush_buckthorn.tik"
 "origin" "-1243.00 -1703.00 -6713.00"
 }
-// entity 2272
+// entity 2275
 {
 "origin" "-1874.80 -2007.80 -6702.00"
 "testanim" "idle"
@@ -123963,7 +124005,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2273
+// entity 2276
 {
 "origin" "-1768.80 -1944.80 -6702.00"
 "testanim" "idle"
@@ -123971,7 +124013,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2274
+// entity 2277
 {
 "origin" "-1671.80 -1906.80 -6702.00"
 "testanim" "idle"
@@ -123979,7 +124021,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2275
+// entity 2278
 {
 "origin" "-1559.80 -1877.80 -6702.00"
 "testanim" "idle"
@@ -123987,7 +124029,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2276
+// entity 2279
 {
 "origin" "-1462.80 -1839.80 -6702.00"
 "testanim" "idle"
@@ -123995,7 +124037,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2277
+// entity 2280
 {
 "origin" "-1347.80 -1796.80 -6702.00"
 "testanim" "idle"
@@ -124003,7 +124045,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2278
+// entity 2281
 {
 "origin" "-1250.80 -1758.80 -6702.00"
 "testanim" "idle"
@@ -124011,7 +124053,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2279
+// entity 2282
 {
 "origin" "-1275.80 -2271.80 -6702.00"
 "testanim" "idle"
@@ -124019,7 +124061,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2280
+// entity 2283
 {
 "origin" "-1371.80 -2230.80 -6702.00"
 "testanim" "idle"
@@ -124027,7 +124069,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2281
+// entity 2284
 {
 "origin" "-1470.80 -2171.80 -6702.00"
 "testanim" "idle"
@@ -124035,7 +124077,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2282
+// entity 2285
 {
 "origin" "-1566.80 -2129.80 -6702.00"
 "testanim" "idle"
@@ -124043,7 +124085,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2283
+// entity 2286
 {
 "origin" "-1678.80 -2078.80 -6702.00"
 "testanim" "idle"
@@ -124051,7 +124093,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2284
+// entity 2287
 {
 "origin" "-1773.80 -2036.80 -6702.00"
 "testanim" "idle"
@@ -124059,7 +124101,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2285
+// entity 2288
 {
 "origin" "-1158.80 -2275.80 -6702.00"
 "testanim" "idle"
@@ -124067,7 +124109,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2286
+// entity 2289
 {
 "origin" "-1099.80 -2220.80 -6702.00"
 "testanim" "idle"
@@ -124075,7 +124117,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2287
+// entity 2290
 {
 "origin" "-1096.80 -2114.80 -6702.00"
 "testanim" "idle"
@@ -124083,7 +124125,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2288
+// entity 2291
 {
 "origin" "-1093.80 -2006.80 -6702.00"
 "testanim" "idle"
@@ -124091,7 +124133,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2289
+// entity 2292
 {
 "origin" "-1089.80 -1905.80 -6702.00"
 "testanim" "idle"
@@ -124099,7 +124141,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2290
+// entity 2293
 {
 "origin" "-1080.80 -1814.80 -6702.00"
 "testanim" "idle"
@@ -124107,7 +124149,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2291
+// entity 2294
 {
 "origin" "-1083.80 -1738.80 -6702.00"
 "testanim" "idle"
@@ -124115,7 +124157,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2292
+// entity 2295
 {
 "origin" "-1169.80 -1751.80 -6702.00"
 "testanim" "idle"
@@ -124123,7 +124165,7 @@
 "scale" "0.80"
 "classname" "static_natural_bush_full"
 }
-// entity 2293
+// entity 2296
 {
 "origin" "-1813.80 -1974.80 -6672.40"
 "testanim" "idle"
@@ -124132,7 +124174,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2294
+// entity 2297
 {
 "origin" "-1532.80 -2134.80 -6672.40"
 "testanim" "idle"
@@ -124141,7 +124183,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2295
+// entity 2298
 {
 "origin" "-1468.80 -1833.80 -6672.40"
 "testanim" "idle"
@@ -124150,7 +124192,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2296
+// entity 2299
 {
 "origin" "-1364.80 -2206.80 -6672.40"
 "testanim" "idle"
@@ -124159,7 +124201,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2297
+// entity 2300
 {
 "origin" "-1150.80 -2271.80 -6672.40"
 "testanim" "idle"
@@ -124168,7 +124210,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2298
+// entity 2301
 {
 "origin" "-1111.80 -2066.80 -6672.40"
 "testanim" "idle"
@@ -124177,7 +124219,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2299
+// entity 2302
 {
 "origin" "-1079.80 -1714.80 -6672.40"
 "testanim" "idle"
@@ -124186,7 +124228,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2300
+// entity 2303
 {
 "origin" "-1630.80 -1948.80 -6672.40"
 "testanim" "idle"
@@ -124195,7 +124237,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2301
+// entity 2304
 {
 "origin" "-1671.80 -2060.80 -6672.40"
 "testanim" "idle"
@@ -124204,7 +124246,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2302
+// entity 2305
 {
 "origin" "-1091.80 -1888.80 -6672.40"
 "testanim" "idle"
@@ -124213,7 +124255,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2303
+// entity 2306
 {
 "origin" "-1281.80 -1765.80 -6672.40"
 "testanim" "idle"
@@ -124222,7 +124264,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2304
+// entity 2307
 {
 "origin" "-1282.80 -1943.80 -6672.40"
 "testanim" "idle"
@@ -124231,7 +124273,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2305
+// entity 2308
 {
 "origin" "-1409.80 -2014.80 -6672.40"
 "testanim" "idle"
@@ -124240,7 +124282,7 @@
 "classname" "static_natural_tree_commontree"
 "angle" "135"
 }
-// entity 2306
+// entity 2309
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -124248,7 +124290,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "-1947.80 -1997.80 -6680.00"
 }
-// entity 2307
+// entity 2310
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -124256,7 +124298,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "-1035.80 -2653.80 -6680.00"
 }
-// entity 2308
+// entity 2311
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -124264,7 +124306,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "-1035.80 -2333.80 -6680.00"
 }
-// entity 2309
+// entity 2312
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -124272,7 +124314,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "-1035.80 -1685.80 -6680.00"
 }
-// entity 2310
+// entity 2313
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -124280,7 +124322,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "-1035.80 -1357.80 -6680.00"
 }
-// entity 2311
+// entity 2314
 {
 "origin" "1946.76 -448.72 -6686.90"
 "angle" "270"
@@ -124289,7 +124331,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_barbwire-long"
 }
-// entity 2312
+// entity 2315
 {
 "origin" "1482.76 -448.72 -6686.90"
 "angle" "270"
@@ -124298,7 +124340,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_barbwire-long"
 }
-// entity 2313
+// entity 2316
 {
 "origin" "1034.76 -448.72 -6686.90"
 "angle" "270"
@@ -124307,7 +124349,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_barbwire-long"
 }
-// entity 2314
+// entity 2317
 {
 "origin" "586.76 -448.72 -6686.90"
 "angle" "270"
@@ -124316,7 +124358,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_barbwire-long"
 }
-// entity 2315
+// entity 2318
 {
 "origin" "138.76 -448.72 -6686.90"
 "angle" "270"
@@ -124325,7 +124367,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_barbwire-long"
 }
-// entity 2316
+// entity 2319
 {
 "origin" "1936.76 -3440.72 -6686.90"
 "angle" "270"
@@ -124334,7 +124376,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_barbwire-long"
 }
-// entity 2317
+// entity 2320
 {
 "origin" "1472.76 -3440.72 -6686.90"
 "angle" "270"
@@ -124343,7 +124385,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_barbwire-long"
 }
-// entity 2318
+// entity 2321
 {
 "origin" "1024.76 -3440.72 -6686.90"
 "angle" "270"
@@ -124352,7 +124394,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_barbwire-long"
 }
-// entity 2319
+// entity 2322
 {
 "origin" "576.76 -3440.72 -6686.90"
 "angle" "270"
@@ -124361,7 +124403,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_barbwire-long"
 }
-// entity 2320
+// entity 2323
 {
 "origin" "128.76 -3440.72 -6686.90"
 "angle" "270"
@@ -124370,7 +124412,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_barbwire-long"
 }
-// entity 2321
+// entity 2324
 {
 "testanim" "idle"
 "origin" "-2081.00 -295.00 -6700.00"
@@ -124378,7 +124420,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2322
+// entity 2325
 {
 "testanim" "idle"
 "origin" "-1232.00 -318.00 -6606.00"
@@ -124386,7 +124428,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2323
+// entity 2326
 {
 "testanim" "idle"
 "origin" "-1619.00 -194.00 -6694.00"
@@ -124394,7 +124436,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2324
+// entity 2327
 {
 "testanim" "idle"
 "origin" "-2085.00 -686.00 -6694.00"
@@ -124402,7 +124444,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2325
+// entity 2328
 {
 "testanim" "idle"
 "origin" "-1624.00 -636.00 -6737.00"
@@ -124410,7 +124452,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2326
+// entity 2329
 {
 "classname" "detail"
 // brush 0
@@ -124450,7 +124492,7 @@
 ( -3388 -145 -5412 ) ( -3236 -145 -5406 ) ( -3236 -145 -5418 ) common/nodraw 28 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2327
+// entity 2330
 {
 "classname" "detail"
 // brush 0
@@ -124490,7 +124532,7 @@
 ( -3388 -361 -5412 ) ( -3236 -361 -5406 ) ( -3236 -361 -5418 ) common/nodraw 28 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2328
+// entity 2331
 {
 "classname" "detail"
 // brush 0
@@ -124530,7 +124572,7 @@
 ( -3388 -577 -5412 ) ( -3236 -577 -5406 ) ( -3236 -577 -5418 ) common/nodraw 28 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2329
+// entity 2332
 {
 "classname" "detail"
 // brush 0
@@ -124570,7 +124612,7 @@
 ( -3388 -793 -5412 ) ( -3236 -793 -5406 ) ( -3236 -793 -5418 ) common/nodraw 28 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2330
+// entity 2333
 {
 "classname" "detail"
 // brush 0
@@ -124610,7 +124652,7 @@
 ( -3388 71 -5412 ) ( -3236 71 -5406 ) ( -3236 71 -5418 ) common/nodraw 28 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2331
+// entity 2334
 {
 "classname" "detail"
 // brush 0
@@ -124650,7 +124692,7 @@
 ( -3388 -1217 -5412 ) ( -3236 -1217 -5406 ) ( -3236 -1217 -5418 ) common/nodraw 28 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2332
+// entity 2335
 {
 "classname" "detail"
 // brush 0
@@ -124690,7 +124732,7 @@
 ( -3388 -1433 -5412 ) ( -3236 -1433 -5406 ) ( -3236 -1433 -5418 ) common/nodraw 28 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2333
+// entity 2336
 {
 "classname" "detail"
 // brush 0
@@ -124730,7 +124772,7 @@
 ( -3388 -1649 -5412 ) ( -3236 -1649 -5406 ) ( -3236 -1649 -5418 ) common/nodraw 28 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2334
+// entity 2337
 {
 "classname" "detail"
 // brush 0
@@ -124770,7 +124812,7 @@
 ( -3388 -1865 -5412 ) ( -3236 -1865 -5406 ) ( -3236 -1865 -5418 ) common/nodraw 28 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2335
+// entity 2338
 {
 "classname" "detail"
 // brush 0
@@ -124810,7 +124852,7 @@
 ( -3388 -1001 -5412 ) ( -3236 -1001 -5406 ) ( -3236 -1001 -5418 ) common/nodraw 28 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2336
+// entity 2339
 {
 "classname" "detail"
 // brush 0
@@ -124850,7 +124892,7 @@
 ( -3388 -2065 -5676 ) ( -3236 -2065 -5670 ) ( -3236 -2065 -5682 ) common/nodraw 28 -29 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2337
+// entity 2340
 {
 "classname" "detail"
 // brush 0
@@ -124872,7 +124914,7 @@
 ( -3388 -2281 -5676 ) ( -3236 -2281 -5670 ) ( -3236 -2281 -5682 ) common/nodraw 28 -29 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2338
+// entity 2341
 {
 "classname" "detail"
 // brush 0
@@ -124903,7 +124945,7 @@
 ( -4004 39 -5412 ) ( -4004 191 -5406 ) ( -4004 191 -5418 ) common/nodraw -3 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2339
+// entity 2342
 {
 "classname" "detail"
 // brush 0
@@ -124943,7 +124985,7 @@
 ( -3788 39 -5412 ) ( -3788 191 -5406 ) ( -3788 191 -5418 ) common/nodraw -3 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2340
+// entity 2343
 {
 "classname" "detail"
 // brush 0
@@ -124983,7 +125025,7 @@
 ( -3572 39 -5412 ) ( -3572 191 -5406 ) ( -3572 191 -5418 ) common/nodraw -3 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2341
+// entity 2344
 {
 "classname" "detail"
 // brush 0
@@ -125023,7 +125065,7 @@
 ( -3356 39 -5412 ) ( -3356 191 -5406 ) ( -3356 191 -5418 ) common/nodraw -3 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2342
+// entity 2345
 {
 "classname" "detail"
 // brush 0
@@ -125063,7 +125105,7 @@
 ( -4220 39 -5412 ) ( -4220 191 -5406 ) ( -4220 191 -5418 ) common/nodraw -3 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2343
+// entity 2346
 {
 "classname" "detail"
 // brush 0
@@ -125094,7 +125136,7 @@
 ( -4188 -577 -5412 ) ( -4340 -577 -5406 ) ( -4340 -577 -5418 ) common/nodraw -14 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2344
+// entity 2347
 {
 "classname" "detail"
 // brush 0
@@ -125134,7 +125176,7 @@
 ( -4188 -361 -5412 ) ( -4340 -361 -5406 ) ( -4340 -361 -5418 ) common/nodraw -14 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2345
+// entity 2348
 {
 "classname" "detail"
 // brush 0
@@ -125174,7 +125216,7 @@
 ( -4188 -145 -5412 ) ( -4340 -145 -5406 ) ( -4340 -145 -5418 ) common/nodraw -14 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2346
+// entity 2349
 {
 "classname" "detail"
 // brush 0
@@ -125214,7 +125256,7 @@
 ( -4188 71 -5412 ) ( -4340 71 -5406 ) ( -4340 71 -5418 ) common/nodraw -14 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2347
+// entity 2350
 {
 "classname" "detail"
 // brush 0
@@ -125254,7 +125296,7 @@
 ( -4188 -793 -5412 ) ( -4340 -793 -5406 ) ( -4340 -793 -5418 ) common/nodraw -14 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2348
+// entity 2351
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -125262,7 +125304,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "-3200.80 -1627.80 -6680.00"
 }
-// entity 2349
+// entity 2352
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -125270,7 +125312,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "-3208.80 224.20 -6680.00"
 }
-// entity 2350
+// entity 2353
 {
 "classname" "detail"
 // brush 0
@@ -125283,7 +125325,7 @@
 ( -6031 -6529 -6478 ) ( -6004 -6502 -6478 ) ( -6018 -6516 -6447 ) mohcommon/barbwire -22 -46 -180.00 1 -0.350006 204800 35328 0 
 }
 }
-// entity 2351
+// entity 2354
 {
 "classname" "detail"
 // brush 0
@@ -125296,7 +125338,7 @@
 ( -5752 -6508 -6435 ) ( -5752 -6500 -6435 ) ( -5752 -6500 -6467 ) common/nodraw -40 -25 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2352
+// entity 2355
 {
 "classname" "func_group"
 // brush 0
@@ -125318,7 +125360,7 @@
 ( -5748 -6498 -6476 ) ( -5748 -6498 -6488 ) ( -5748 -6506 -6488 ) das_boot/ironwall1 216 -160 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 2353
+// entity 2356
 {
 "classname" "detail"
 // brush 0
@@ -125331,7 +125373,7 @@
 ( -6010 -6498 -6444 ) ( -6002 -6498 -6444 ) ( -6002 -6498 -6476 ) common/nodraw 10 -25 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2354
+// entity 2357
 {
 "classname" "func_group"
 // brush 0
@@ -125344,7 +125386,7 @@
 ( -6008 -6176 -6476 ) ( -6000 -6176 -6476 ) ( -6000 -6172 -6476 ) common/nodraw 14 -39 0.00 1 1 536870912 2224 0 +surfaceparm detail 
 }
 }
-// entity 2355
+// entity 2358
 {
 "classname" "func_group"
 // brush 0
@@ -125366,7 +125408,7 @@
 ( -6000 -6340 -6476 ) ( -6000 -6340 -6488 ) ( -6008 -6340 -6488 ) das_boot/ironwall1 104 -160 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 2356
+// entity 2359
 {
 "classname" "func_group"
 // brush 0
@@ -125379,7 +125421,7 @@
 ( -6000 -6176 -6488 ) ( -6008 -6176 -6488 ) ( -6008 -6176 -6476 ) das_boot/ironwall1 104 -160 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 2357
+// entity 2360
 {
 "classname" "detail"
 // brush 0
@@ -125392,7 +125434,7 @@
 ( -6010 -6172 -6444 ) ( -6002 -6172 -6444 ) ( -6002 -6172 -6476 ) common/nodraw 9 -25 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2358
+// entity 2361
 {
 "classname" "func_group"
 // brush 0
@@ -125405,7 +125447,7 @@
 ( -6008 -5848 -6476 ) ( -6000 -5848 -6476 ) ( -6000 -5844 -6476 ) common/nodraw 14 -39 0.00 1 1 536870912 2224 0 +surfaceparm detail 
 }
 }
-// entity 2359
+// entity 2362
 {
 "classname" "func_group"
 // brush 0
@@ -125427,7 +125469,7 @@
 ( -6000 -6012 -6476 ) ( -6000 -6012 -6488 ) ( -6008 -6012 -6488 ) das_boot/ironwall1 104 -160 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 2360
+// entity 2363
 {
 "classname" "func_group"
 // brush 0
@@ -125440,7 +125482,7 @@
 ( -6000 -5848 -6488 ) ( -6008 -5848 -6488 ) ( -6008 -5848 -6476 ) das_boot/ironwall1 104 -160 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 2361
+// entity 2364
 {
 "classname" "func_group"
 // brush 0
@@ -125453,7 +125495,7 @@
 ( -6000 -6500 -6476 ) ( -6000 -6500 -6488 ) ( -6006 -6506 -6488 ) das_boot/ironwall1 216 -160 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 2362
+// entity 2365
 {
 "classname" "func_group"
 // brush 0
@@ -125469,7 +125511,7 @@
 ( -6000 -6506 -6476 ) ( -6032 -6519 -6461 ) ( -6000 -6532 -6446 ) common/nodraw 14 -25 0.00 1 1 536870912 2224 0 +surfaceparm detail 
 }
 }
-// entity 2363
+// entity 2366
 {
 "classname" "detail"
 // brush 0
@@ -125482,7 +125524,7 @@
 ( -6004 -6502 -6478 ) ( -6031 -6529 -6478 ) ( -6018 -6516 -6447 ) mohcommon/barbwire 45 -48 0.00 1 0.350006 204800 35328 0 
 }
 }
-// entity 2364
+// entity 2367
 {
 "classname" "detail"
 // brush 0
@@ -125504,7 +125546,7 @@
 ( -5732 -6508 -6564 ) ( -5540 -6508 -6564 ) ( -5540 -6508 -6724 ) common/nodraw 28 11 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2365
+// entity 2368
 {
 "classname" "func_group"
 // brush 0
@@ -125526,7 +125568,7 @@
 ( -5872 -6498 -6476 ) ( -5872 -6498 -6488 ) ( -5872 -6506 -6488 ) das_boot/ironwall1 216 -160 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 2366
+// entity 2369
 {
 "angle" "180"
 "angles" "32 270 0"
@@ -125536,7 +125578,7 @@
 "classname" "static_natural_bush_regularbush"
 "testanim" "idle"
 }
-// entity 2367
+// entity 2370
 {
 "angle" "180"
 "angles" "32 270 0"
@@ -125546,7 +125588,7 @@
 "classname" "static_natural_bush_regularbush"
 "testanim" "idle"
 }
-// entity 2368
+// entity 2371
 {
 "angle" "360"
 "angles" "32 270 0"
@@ -125556,7 +125598,7 @@
 "classname" "static_natural_bush_regularbush"
 "testanim" "idle"
 }
-// entity 2369
+// entity 2372
 {
 "angle" "360"
 "angles" "32 270 0"
@@ -125566,7 +125608,7 @@
 "classname" "static_natural_bush_regularbush"
 "testanim" "idle"
 }
-// entity 2370
+// entity 2373
 {
 "angle" "90"
 "angles" "32 270 0"
@@ -125576,7 +125618,7 @@
 "classname" "static_natural_bush_regularbush"
 "testanim" "idle"
 }
-// entity 2371
+// entity 2374
 {
 "angle" "180"
 "angles" "32 270 0"
@@ -125586,7 +125628,7 @@
 "classname" "static_natural_bush_regularbush"
 "testanim" "idle"
 }
-// entity 2372
+// entity 2375
 {
 "angle" "180"
 "angles" "32 270 0"
@@ -125596,7 +125638,7 @@
 "classname" "static_natural_bush_regularbush"
 "testanim" "idle"
 }
-// entity 2373
+// entity 2376
 {
 "angle" "180"
 "angles" "32 270 0"
@@ -125606,7 +125648,7 @@
 "classname" "static_natural_bush_regularbush"
 "testanim" "idle"
 }
-// entity 2374
+// entity 2377
 {
 "angle" "360"
 "angles" "32 270 0"
@@ -125616,7 +125658,7 @@
 "classname" "static_natural_bush_regularbush"
 "testanim" "idle"
 }
-// entity 2375
+// entity 2378
 {
 "angle" "360"
 "angles" "32 270 0"
@@ -125626,7 +125668,7 @@
 "classname" "static_natural_bush_regularbush"
 "testanim" "idle"
 }
-// entity 2376
+// entity 2379
 {
 "testanim" "idle"
 "origin" "1637.00 -4802.00 -6608.00"
@@ -125634,7 +125676,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2377
+// entity 2380
 {
 "angle" "135"
 "testanim" "idle"
@@ -125643,7 +125685,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2378
+// entity 2381
 {
 "angle" "0"
 "testanim" "idle"
@@ -125652,7 +125694,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2379
+// entity 2382
 {
 "angle" "225"
 "testanim" "idle"
@@ -125661,7 +125703,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2380
+// entity 2383
 {
 "angle" "315"
 "testanim" "idle"
@@ -125670,7 +125712,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2381
+// entity 2384
 {
 "angle" "45"
 "testanim" "idle"
@@ -125679,7 +125721,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2382
+// entity 2385
 {
 "angle" "225"
 "testanim" "idle"
@@ -125688,7 +125730,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2383
+// entity 2386
 {
 "angle" "90"
 "testanim" "idle"
@@ -125697,7 +125739,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2384
+// entity 2387
 {
 "classname" "detail"
 // brush 0
@@ -125719,7 +125761,7 @@
 ( -3236 -2281 -5670 ) ( -3388 -2281 -5676 ) ( -3236 -2281 -5682 ) common/nodraw 28 -29 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2385
+// entity 2388
 {
 "classname" "detail"
 // brush 0
@@ -125759,7 +125801,7 @@
 ( -3236 -2497 -5682 ) ( -3236 -2497 -5670 ) ( -3388 -2497 -5676 ) common/nodraw 28 -29 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2386
+// entity 2389
 {
 "classname" "detail"
 // brush 0
@@ -125799,7 +125841,7 @@
 ( -3388 -2713 -5676 ) ( -3236 -2713 -5670 ) ( -3236 -2713 -5682 ) common/nodraw 28 -29 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2387
+// entity 2390
 {
 "classname" "detail"
 // brush 0
@@ -125821,7 +125863,7 @@
 ( -3388 -2929 -5676 ) ( -3236 -2929 -5670 ) ( -3236 -2929 -5682 ) common/nodraw 28 -29 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2388
+// entity 2391
 {
 "classname" "detail"
 // brush 0
@@ -125843,7 +125885,7 @@
 ( -3236 -2929 -5670 ) ( -3388 -2929 -5676 ) ( -3236 -2929 -5682 ) common/nodraw 28 -29 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2389
+// entity 2392
 {
 "classname" "detail"
 // brush 0
@@ -125883,7 +125925,7 @@
 ( -3236 -3145 -5682 ) ( -3236 -3145 -5670 ) ( -3388 -3145 -5676 ) common/nodraw 28 -29 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2390
+// entity 2393
 {
 "classname" "detail"
 // brush 0
@@ -125896,7 +125938,7 @@
 ( -5286 -6516 -6447 ) ( -5300 -6502 -6478 ) ( -5273 -6529 -6478 ) mohcommon/barbwire -22 -46 -180.00 1 -0.350006 204800 35328 0 
 }
 }
-// entity 2391
+// entity 2394
 {
 "classname" "detail"
 // brush 0
@@ -125909,7 +125951,7 @@
 ( -5552 -6500 -6467 ) ( -5552 -6500 -6435 ) ( -5552 -6508 -6435 ) common/nodraw -40 -25 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2392
+// entity 2395
 {
 "classname" "func_group"
 // brush 0
@@ -125931,7 +125973,7 @@
 ( -5556 -6506 -6488 ) ( -5556 -6498 -6488 ) ( -5556 -6498 -6476 ) das_boot/ironwall1 216 -160 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 2393
+// entity 2396
 {
 "classname" "detail"
 // brush 0
@@ -125944,7 +125986,7 @@
 ( -5302 -6498 -6476 ) ( -5302 -6498 -6444 ) ( -5294 -6498 -6444 ) common/nodraw -24 -25 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2394
+// entity 2397
 {
 "classname" "func_group"
 // brush 0
@@ -125957,7 +125999,7 @@
 ( -5304 -6172 -6476 ) ( -5304 -6176 -6476 ) ( -5296 -6176 -6476 ) common/nodraw -16 -39 0.00 1 1 536870912 2224 0 +surfaceparm detail 
 }
 }
-// entity 2395
+// entity 2398
 {
 "classname" "func_group"
 // brush 0
@@ -125979,7 +126021,7 @@
 ( -5296 -6340 -6488 ) ( -5304 -6340 -6488 ) ( -5304 -6340 -6476 ) das_boot/ironwall1 -16 -160 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 2396
+// entity 2399
 {
 "classname" "func_group"
 // brush 0
@@ -125992,7 +126034,7 @@
 ( -5296 -6176 -6476 ) ( -5296 -6176 -6488 ) ( -5304 -6176 -6488 ) das_boot/ironwall1 -16 -160 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 2397
+// entity 2400
 {
 "classname" "func_group"
 // brush 0
@@ -126005,7 +126047,7 @@
 ( -5298 -6506 -6488 ) ( -5304 -6500 -6488 ) ( -5304 -6500 -6476 ) das_boot/ironwall1 216 -160 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 2398
+// entity 2401
 {
 "classname" "func_group"
 // brush 0
@@ -126021,7 +126063,7 @@
 ( -5304 -6532 -6446 ) ( -5272 -6519 -6461 ) ( -5304 -6506 -6476 ) common/nodraw -16 -25 0.00 1 1 536870912 2224 0 +surfaceparm detail 
 }
 }
-// entity 2399
+// entity 2402
 {
 "classname" "func_group"
 // brush 0
@@ -126043,7 +126085,7 @@
 ( -5432 -6506 -6488 ) ( -5432 -6498 -6488 ) ( -5432 -6498 -6476 ) das_boot/ironwall1 216 -160 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 2400
+// entity 2403
 {
 "classname" "detail"
 // brush 0
@@ -126056,7 +126098,7 @@
 ( -5286 -6516 -6447 ) ( -5273 -6529 -6478 ) ( -5300 -6502 -6478 ) mohcommon/barbwire 45 -48 0.00 1 0.350006 204800 35328 0 
 }
 }
-// entity 2401
+// entity 2404
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -126064,7 +126106,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "629.20 1919.20 -6680.00"
 }
-// entity 2402
+// entity 2405
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -126072,7 +126114,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "1693.20 1919.20 -6680.00"
 }
-// entity 2403
+// entity 2406
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -126080,7 +126122,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "873.20 -2857.80 -6680.00"
 }
-// entity 2404
+// entity 2407
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -126088,7 +126130,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "-548.80 1798.20 -6680.00"
 }
-// entity 2405
+// entity 2408
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -126096,7 +126138,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "-2084.80 1798.20 -6680.00"
 }
-// entity 2406
+// entity 2409
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -126104,7 +126146,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "-3428.80 1798.20 -6680.00"
 }
-// entity 2407
+// entity 2410
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -126112,7 +126154,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "987.20 454.20 -6680.00"
 }
-// entity 2408
+// entity 2411
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -126120,7 +126162,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "-548.80 454.20 -6680.00"
 }
-// entity 2409
+// entity 2412
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -126128,7 +126170,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "-1892.80 454.20 -6680.00"
 }
-// entity 2410
+// entity 2413
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -126136,7 +126178,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "2331.20 454.20 -6680.00"
 }
-// entity 2411
+// entity 2414
 {
 "classname" "detail"
 // brush 0
@@ -126176,7 +126218,7 @@
 ( -4340 -1217 -5418 ) ( -4340 -1217 -5406 ) ( -4188 -1217 -5412 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2412
+// entity 2415
 {
 "classname" "detail"
 // brush 0
@@ -126216,7 +126258,7 @@
 ( -4340 -1433 -5418 ) ( -4340 -1433 -5406 ) ( -4188 -1433 -5412 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2413
+// entity 2416
 {
 "classname" "detail"
 // brush 0
@@ -126256,7 +126298,7 @@
 ( -4340 -1649 -5418 ) ( -4340 -1649 -5406 ) ( -4188 -1649 -5412 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2414
+// entity 2417
 {
 "classname" "detail"
 // brush 0
@@ -126296,7 +126338,7 @@
 ( -4340 -1865 -5418 ) ( -4340 -1865 -5406 ) ( -4188 -1865 -5412 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2415
+// entity 2418
 {
 "classname" "detail"
 // brush 0
@@ -126336,7 +126378,7 @@
 ( -4340 -1001 -5418 ) ( -4340 -1001 -5406 ) ( -4188 -1001 -5412 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2416
+// entity 2419
 {
 "classname" "detail"
 // brush 0
@@ -126376,7 +126418,7 @@
 ( -4340 -2065 -5682 ) ( -4340 -2065 -5670 ) ( -4188 -2065 -5676 ) common/nodraw -4 -28 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2417
+// entity 2420
 {
 "classname" "detail"
 // brush 0
@@ -126398,7 +126440,7 @@
 ( -4340 -2281 -5682 ) ( -4340 -2281 -5670 ) ( -4188 -2281 -5676 ) common/nodraw -4 -28 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2418
+// entity 2421
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -126406,7 +126448,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "-4374.80 -1627.80 -6680.00"
 }
-// entity 2419
+// entity 2422
 {
 "classname" "detail"
 // brush 0
@@ -126428,7 +126470,7 @@
 ( -4340 -2281 -5682 ) ( -4188 -2281 -5676 ) ( -4340 -2281 -5670 ) common/nodraw -4 -28 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2420
+// entity 2423
 {
 "classname" "detail"
 // brush 0
@@ -126468,7 +126510,7 @@
 ( -4188 -2497 -5676 ) ( -4340 -2497 -5670 ) ( -4340 -2497 -5682 ) common/nodraw -4 -29 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2421
+// entity 2424
 {
 "classname" "detail"
 // brush 0
@@ -126508,7 +126550,7 @@
 ( -4340 -2713 -5682 ) ( -4340 -2713 -5670 ) ( -4188 -2713 -5676 ) common/nodraw -4 -28 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2422
+// entity 2425
 {
 "classname" "detail"
 // brush 0
@@ -126530,7 +126572,7 @@
 ( -4340 -2929 -5682 ) ( -4340 -2929 -5670 ) ( -4188 -2929 -5676 ) common/nodraw -4 -28 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2423
+// entity 2426
 {
 "classname" "detail"
 // brush 0
@@ -126552,7 +126594,7 @@
 ( -4340 -2929 -5682 ) ( -4188 -2929 -5676 ) ( -4340 -2929 -5670 ) common/nodraw -4 -28 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2424
+// entity 2427
 {
 "classname" "detail"
 // brush 0
@@ -126592,7 +126634,7 @@
 ( -4188 -3145 -5676 ) ( -4340 -3145 -5670 ) ( -4340 -3145 -5682 ) common/nodraw -4 -29 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2425
+// entity 2428
 {
 "classname" "detail"
 // brush 0
@@ -126605,7 +126647,7 @@
 ( -4204 -633 -5496 ) ( -4204 -633 -5408 ) ( -4188 -633 -5408 ) mohtest/drkgry1beam -57 -20 90.00 2.500000 -1 0 16384 0 +surfaceparm detail 
 }
 }
-// entity 2426
+// entity 2429
 {
 "classname" "detail"
 // brush 0
@@ -126645,7 +126687,7 @@
 ( -3388 -3569 -5412 ) ( -3236 -3569 -5406 ) ( -3236 -3569 -5418 ) common/nodraw 28 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2427
+// entity 2430
 {
 "classname" "detail"
 // brush 0
@@ -126685,7 +126727,7 @@
 ( -3388 -3785 -5412 ) ( -3236 -3785 -5406 ) ( -3236 -3785 -5418 ) common/nodraw 28 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2428
+// entity 2431
 {
 "classname" "detail"
 // brush 0
@@ -126725,7 +126767,7 @@
 ( -3388 -4001 -5412 ) ( -3236 -4001 -5406 ) ( -3236 -4001 -5418 ) common/nodraw 28 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2429
+// entity 2432
 {
 "classname" "detail"
 // brush 0
@@ -126765,7 +126807,7 @@
 ( -3388 -4217 -5412 ) ( -3236 -4217 -5406 ) ( -3236 -4217 -5418 ) common/nodraw 28 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2430
+// entity 2433
 {
 "classname" "detail"
 // brush 0
@@ -126805,7 +126847,7 @@
 ( -3388 -3353 -5412 ) ( -3236 -3353 -5406 ) ( -3236 -3353 -5418 ) common/nodraw 28 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2431
+// entity 2434
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -126813,7 +126855,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "-3200.80 -3979.80 -6680.00"
 }
-// entity 2432
+// entity 2435
 {
 "classname" "detail"
 // brush 0
@@ -126853,7 +126895,7 @@
 ( -4340 -3569 -5418 ) ( -4340 -3569 -5406 ) ( -4188 -3569 -5412 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2433
+// entity 2436
 {
 "classname" "detail"
 // brush 0
@@ -126893,7 +126935,7 @@
 ( -4340 -3785 -5418 ) ( -4340 -3785 -5406 ) ( -4188 -3785 -5412 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2434
+// entity 2437
 {
 "classname" "detail"
 // brush 0
@@ -126933,7 +126975,7 @@
 ( -4340 -4001 -5418 ) ( -4340 -4001 -5406 ) ( -4188 -4001 -5412 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2435
+// entity 2438
 {
 "classname" "detail"
 // brush 0
@@ -126973,7 +127015,7 @@
 ( -4340 -4217 -5418 ) ( -4340 -4217 -5406 ) ( -4188 -4217 -5412 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2436
+// entity 2439
 {
 "classname" "detail"
 // brush 0
@@ -127013,7 +127055,7 @@
 ( -4340 -3353 -5418 ) ( -4340 -3353 -5406 ) ( -4188 -3353 -5412 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2437
+// entity 2440
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -127021,7 +127063,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "-4374.80 -3979.80 -6680.00"
 }
-// entity 2438
+// entity 2441
 {
 "classname" "static_lamp_wallsconce-single"
 "scale" "1.0"
@@ -127030,7 +127072,7 @@
 "angle" "0"
 "origin" "-6194.43 -5601.62 -6469.00"
 }
-// entity 2439
+// entity 2442
 {
 "classname" "static_lamp_wallsconce-single"
 "scale" "1.0"
@@ -127039,7 +127081,7 @@
 "angle" "0"
 "origin" "-6194.43 -5249.62 -6469.00"
 }
-// entity 2440
+// entity 2443
 {
 "classname" "static_lamp_wallsconce-single"
 "scale" "1.0"
@@ -127048,7 +127090,7 @@
 "angle" "270"
 "origin" "-6001.62 -5144.45 -6469.00"
 }
-// entity 2441
+// entity 2444
 {
 "classname" "static_lamp_wallsconce-single"
 "scale" "1.0"
@@ -127057,7 +127099,7 @@
 "angle" "270"
 "origin" "-5785.62 -5144.45 -6469.00"
 }
-// entity 2442
+// entity 2445
 {
 "classname" "static_lamp_wallsconce-single"
 "scale" "1.0"
@@ -127066,7 +127108,7 @@
 "angle" "270"
 "origin" "-5553.62 -5144.45 -6469.00"
 }
-// entity 2443
+// entity 2446
 {
 "classname" "static_lamp_wallsconce-single"
 "scale" "1.0"
@@ -127075,7 +127117,7 @@
 "angle" "270"
 "origin" "-5353.62 -5144.45 -6469.00"
 }
-// entity 2444
+// entity 2447
 {
 "classname" "static_lamp_wallsconce-single"
 "scale" "1.0"
@@ -127084,7 +127126,7 @@
 "angle" "270"
 "origin" "-5193.62 -5465.45 -6469.00"
 }
-// entity 2445
+// entity 2448
 {
 "classname" "static_lamp_wallsconce-single"
 "scale" "1.0"
@@ -127093,7 +127135,7 @@
 "angle" "270"
 "origin" "-4897.62 -5465.45 -6469.00"
 }
-// entity 2446
+// entity 2449
 {
 "classname" "static_lamp_wallsconce-single"
 "scale" "1.0"
@@ -127102,7 +127144,7 @@
 "angle" "0"
 "origin" "-4766.43 -5103.62 -6469.00"
 }
-// entity 2447
+// entity 2450
 {
 "classname" "static_lamp_wallsconce-single"
 "scale" "1.0"
@@ -127111,7 +127153,7 @@
 "angle" "0"
 "origin" "-4766.43 -4863.62 -6469.00"
 }
-// entity 2448
+// entity 2451
 {
 "classname" "static_lamp_wallsconce-single"
 "scale" "1.0"
@@ -127120,7 +127162,7 @@
 "angle" "0"
 "origin" "-4766.43 -5359.62 -6469.00"
 }
-// entity 2449
+// entity 2452
 {
 "classname" "static_lamp_wallsconce-single"
 "scale" "1.0"
@@ -127129,7 +127171,7 @@
 "angle" "180"
 "origin" "-5289.45 -5318.52 -6469.00"
 }
-// entity 2450
+// entity 2453
 {
 "classname" "static_lamp_wallsconce-single"
 "scale" "1.0"
@@ -127138,7 +127180,7 @@
 "angle" "90"
 "origin" "-4911.52 -4734.43 -6469.00"
 }
-// entity 2451
+// entity 2454
 {
 "classname" "static_lamp_wallsconce-single"
 "scale" "1.0"
@@ -127147,7 +127189,7 @@
 "angle" "90"
 "origin" "-5143.52 -4734.43 -6469.00"
 }
-// entity 2452
+// entity 2455
 {
 "classname" "static_lamp_wallsconce-single"
 "scale" "1.0"
@@ -127156,7 +127198,7 @@
 "angle" "90"
 "origin" "-5343.52 -4734.43 -6469.00"
 }
-// entity 2453
+// entity 2456
 {
 "angle" "-2"
 "origin" "-5381.80 -5946.80 -6542.00"
@@ -127165,7 +127207,7 @@
 "scale" "1.40"
 "classname" "static_lamp_lightbulb-caged"
 }
-// entity 2454
+// entity 2457
 {
 "classname" "static_corona_orange"
 "scale" "1.20"
@@ -127173,7 +127215,7 @@
 "testanim" "idle"
 "origin" "-5375.40 -5946.40 -6546.40"
 }
-// entity 2455
+// entity 2458
 {
 "origin" "-5837.40 -5868.80 -6569.00"
 "angle" "180"
@@ -127182,7 +127224,7 @@
 "scale" "1.20"
 "classname" "static_lamp_lightpost-sidemounted"
 }
-// entity 2456
+// entity 2459
 {
 "classname" "detail"
 // brush 0
@@ -127222,7 +127264,7 @@
 ( -5828 -139 -5412 ) ( -5676 -139 -5406 ) ( -5676 -139 -5418 ) common/nodraw 20 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2457
+// entity 2460
 {
 "classname" "detail"
 // brush 0
@@ -127262,7 +127304,7 @@
 ( -5828 -355 -5412 ) ( -5676 -355 -5406 ) ( -5676 -355 -5418 ) common/nodraw 20 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2458
+// entity 2461
 {
 "classname" "detail"
 // brush 0
@@ -127302,7 +127344,7 @@
 ( -5828 -571 -5412 ) ( -5676 -571 -5406 ) ( -5676 -571 -5418 ) common/nodraw 20 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2459
+// entity 2462
 {
 "classname" "detail"
 // brush 0
@@ -127342,7 +127384,7 @@
 ( -5828 -787 -5412 ) ( -5676 -787 -5406 ) ( -5676 -787 -5418 ) common/nodraw 20 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2460
+// entity 2463
 {
 "classname" "detail"
 // brush 0
@@ -127382,7 +127424,7 @@
 ( -5828 77 -5412 ) ( -5676 77 -5406 ) ( -5676 77 -5418 ) common/nodraw 20 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2461
+// entity 2464
 {
 "classname" "detail"
 // brush 0
@@ -127422,7 +127464,7 @@
 ( -5828 -1211 -5412 ) ( -5676 -1211 -5406 ) ( -5676 -1211 -5418 ) common/nodraw 20 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2462
+// entity 2465
 {
 "classname" "detail"
 // brush 0
@@ -127462,7 +127504,7 @@
 ( -5828 -1427 -5412 ) ( -5676 -1427 -5406 ) ( -5676 -1427 -5418 ) common/nodraw 20 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2463
+// entity 2466
 {
 "classname" "detail"
 // brush 0
@@ -127502,7 +127544,7 @@
 ( -5828 -1643 -5412 ) ( -5676 -1643 -5406 ) ( -5676 -1643 -5418 ) common/nodraw 20 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2464
+// entity 2467
 {
 "classname" "detail"
 // brush 0
@@ -127542,7 +127584,7 @@
 ( -5828 -1859 -5412 ) ( -5676 -1859 -5406 ) ( -5676 -1859 -5418 ) common/nodraw 20 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2465
+// entity 2468
 {
 "classname" "detail"
 // brush 0
@@ -127582,7 +127624,7 @@
 ( -5828 -995 -5412 ) ( -5676 -995 -5406 ) ( -5676 -995 -5418 ) common/nodraw 20 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2466
+// entity 2469
 {
 "classname" "detail"
 // brush 0
@@ -127613,7 +127655,7 @@
 ( -6444 45 -5412 ) ( -6444 197 -5406 ) ( -6444 197 -5418 ) common/nodraw 3 39 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2467
+// entity 2470
 {
 "classname" "detail"
 // brush 0
@@ -127653,7 +127695,7 @@
 ( -6228 45 -5412 ) ( -6228 197 -5406 ) ( -6228 197 -5418 ) common/nodraw 3 39 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2468
+// entity 2471
 {
 "classname" "detail"
 // brush 0
@@ -127693,7 +127735,7 @@
 ( -6012 45 -5412 ) ( -6012 197 -5406 ) ( -6012 197 -5418 ) common/nodraw 3 39 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2469
+// entity 2472
 {
 "classname" "detail"
 // brush 0
@@ -127733,7 +127775,7 @@
 ( -5796 45 -5412 ) ( -5796 197 -5406 ) ( -5796 197 -5418 ) common/nodraw 3 39 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2470
+// entity 2473
 {
 "classname" "detail"
 // brush 0
@@ -127773,7 +127815,7 @@
 ( -6660 45 -5412 ) ( -6660 197 -5406 ) ( -6660 197 -5418 ) common/nodraw 3 39 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2471
+// entity 2474
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -127781,7 +127823,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "-5648.80 230.20 -6680.00"
 }
-// entity 2472
+// entity 2475
 {
 "classname" "detail"
 // brush 0
@@ -127821,7 +127863,7 @@
 ( -5828 -2059 -5676 ) ( -5676 -2059 -5670 ) ( -5676 -2059 -5682 ) common/nodraw 20 -28 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2473
+// entity 2476
 {
 "classname" "detail"
 // brush 0
@@ -127843,7 +127885,7 @@
 ( -5828 -2275 -5676 ) ( -5676 -2275 -5670 ) ( -5676 -2275 -5682 ) common/nodraw 20 -28 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2474
+// entity 2477
 {
 "classname" "detail"
 // brush 0
@@ -127865,7 +127907,7 @@
 ( -5676 -2275 -5670 ) ( -5828 -2275 -5676 ) ( -5676 -2275 -5682 ) common/nodraw 20 -28 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2475
+// entity 2478
 {
 "classname" "detail"
 // brush 0
@@ -127905,7 +127947,7 @@
 ( -5676 -2491 -5682 ) ( -5676 -2491 -5670 ) ( -5828 -2491 -5676 ) common/nodraw 36 -29 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2476
+// entity 2479
 {
 "classname" "detail"
 // brush 0
@@ -127945,7 +127987,7 @@
 ( -5796 -2459 -5676 ) ( -5796 -2611 -5670 ) ( -5796 -2611 -5682 ) common/nodraw -13 -28 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2477
+// entity 2480
 {
 "classname" "detail"
 // brush 0
@@ -127967,7 +128009,7 @@
 ( -6012 -2459 -5676 ) ( -6012 -2611 -5670 ) ( -6012 -2611 -5682 ) common/nodraw -13 -28 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2478
+// entity 2481
 {
 "classname" "detail"
 // brush 0
@@ -127989,7 +128031,7 @@
 ( -6012 -2611 -5670 ) ( -6012 -2459 -5676 ) ( -6012 -2611 -5682 ) common/nodraw -13 -28 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2479
+// entity 2482
 {
 "classname" "detail"
 // brush 0
@@ -128029,7 +128071,7 @@
 ( -6228 -2611 -5682 ) ( -6228 -2611 -5670 ) ( -6228 -2459 -5676 ) common/nodraw 5 -28 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2480
+// entity 2483
 {
 "classname" "detail"
 // brush 0
@@ -128069,7 +128111,7 @@
 ( -7080 -4421 -5412 ) ( -7080 -4269 -5406 ) ( -7080 -4269 -5418 ) common/nodraw -45 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2481
+// entity 2484
 {
 "classname" "detail"
 // brush 0
@@ -128109,7 +128151,7 @@
 ( -6864 -4421 -5412 ) ( -6864 -4269 -5406 ) ( -6864 -4269 -5418 ) common/nodraw -45 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2482
+// entity 2485
 {
 "classname" "detail"
 // brush 0
@@ -128149,7 +128191,7 @@
 ( -6648 -4421 -5412 ) ( -6648 -4269 -5406 ) ( -6648 -4269 -5418 ) common/nodraw -45 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2483
+// entity 2486
 {
 "classname" "detail"
 // brush 0
@@ -128189,7 +128231,7 @@
 ( -6432 -4421 -5412 ) ( -6432 -4269 -5406 ) ( -6432 -4269 -5418 ) common/nodraw -45 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2484
+// entity 2487
 {
 "classname" "detail"
 // brush 0
@@ -128229,7 +128271,7 @@
 ( -7296 -4421 -5412 ) ( -7296 -4269 -5406 ) ( -7296 -4269 -5418 ) common/nodraw -45 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2485
+// entity 2488
 {
 "classname" "detail"
 // brush 0
@@ -128260,7 +128302,7 @@
 ( -6464 -4605 -5412 ) ( -6312 -4605 -5406 ) ( -6312 -4605 -5418 ) common/nodraw -42 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2486
+// entity 2489
 {
 "classname" "detail"
 // brush 0
@@ -128300,7 +128342,7 @@
 ( -6464 -4821 -5412 ) ( -6312 -4821 -5406 ) ( -6312 -4821 -5418 ) common/nodraw -42 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2487
+// entity 2490
 {
 "classname" "detail"
 // brush 0
@@ -128340,7 +128382,7 @@
 ( -6464 -5037 -5412 ) ( -6312 -5037 -5406 ) ( -6312 -5037 -5418 ) common/nodraw -42 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2488
+// entity 2491
 {
 "classname" "detail"
 // brush 0
@@ -128380,7 +128422,7 @@
 ( -6464 -5253 -5412 ) ( -6312 -5253 -5406 ) ( -6312 -5253 -5418 ) common/nodraw -42 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2489
+// entity 2492
 {
 "classname" "detail"
 // brush 0
@@ -128420,7 +128462,7 @@
 ( -6464 -4389 -5412 ) ( -6312 -4389 -5406 ) ( -6312 -4389 -5418 ) common/nodraw -42 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2490
+// entity 2493
 {
 "classname" "detail"
 // brush 0
@@ -128460,7 +128502,7 @@
 ( -6648 -6293 -5412 ) ( -6648 -6445 -5406 ) ( -6648 -6445 -5418 ) common/nodraw -19 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2491
+// entity 2494
 {
 "classname" "detail"
 // brush 0
@@ -128500,7 +128542,7 @@
 ( -6864 -6293 -5412 ) ( -6864 -6445 -5406 ) ( -6864 -6445 -5418 ) common/nodraw -19 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2492
+// entity 2495
 {
 "classname" "detail"
 // brush 0
@@ -128540,7 +128582,7 @@
 ( -7080 -6293 -5412 ) ( -7080 -6445 -5406 ) ( -7080 -6445 -5418 ) common/nodraw -19 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2493
+// entity 2496
 {
 "classname" "detail"
 // brush 0
@@ -128580,7 +128622,7 @@
 ( -7296 -6293 -5412 ) ( -7296 -6445 -5406 ) ( -7296 -6445 -5418 ) common/nodraw -19 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2494
+// entity 2497
 {
 "classname" "detail"
 // brush 0
@@ -128620,7 +128662,7 @@
 ( -6432 -6293 -5412 ) ( -6432 -6445 -5406 ) ( -6432 -6445 -5418 ) common/nodraw -19 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2495
+// entity 2498
 {
 "classname" "detail"
 // brush 0
@@ -128651,7 +128693,7 @@
 ( -6464 -5677 -5412 ) ( -6312 -5677 -5406 ) ( -6312 -5677 -5418 ) common/nodraw 22 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2496
+// entity 2499
 {
 "classname" "detail"
 // brush 0
@@ -128691,7 +128733,7 @@
 ( -6464 -5893 -5412 ) ( -6312 -5893 -5406 ) ( -6312 -5893 -5418 ) common/nodraw 22 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2497
+// entity 2500
 {
 "classname" "detail"
 // brush 0
@@ -128731,7 +128773,7 @@
 ( -6464 -6109 -5412 ) ( -6312 -6109 -5406 ) ( -6312 -6109 -5418 ) common/nodraw 22 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2498
+// entity 2501
 {
 "classname" "detail"
 // brush 0
@@ -128771,7 +128813,7 @@
 ( -6464 -6325 -5412 ) ( -6312 -6325 -5406 ) ( -6312 -6325 -5418 ) common/nodraw 22 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2499
+// entity 2502
 {
 "classname" "detail"
 // brush 0
@@ -128811,7 +128853,7 @@
 ( -6464 -5461 -5412 ) ( -6312 -5461 -5406 ) ( -6312 -5461 -5418 ) common/nodraw 22 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2500
+// entity 2503
 {
 "classname" "detail"
 // brush 0
@@ -128851,7 +128893,7 @@
 ( -6660 -2593 -5412 ) ( -6660 -2745 -5406 ) ( -6660 -2745 -5418 ) common/nodraw -7 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2501
+// entity 2504
 {
 "classname" "detail"
 // brush 0
@@ -128891,7 +128933,7 @@
 ( -6876 -2593 -5412 ) ( -6876 -2745 -5406 ) ( -6876 -2745 -5418 ) common/nodraw -7 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2502
+// entity 2505
 {
 "classname" "detail"
 // brush 0
@@ -128931,7 +128973,7 @@
 ( -7092 -2593 -5412 ) ( -7092 -2745 -5406 ) ( -7092 -2745 -5418 ) common/nodraw -7 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2503
+// entity 2506
 {
 "classname" "detail"
 // brush 0
@@ -128971,7 +129013,7 @@
 ( -7308 -2593 -5412 ) ( -7308 -2745 -5406 ) ( -7308 -2745 -5418 ) common/nodraw -7 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2504
+// entity 2507
 {
 "classname" "detail"
 // brush 0
@@ -129011,7 +129053,7 @@
 ( -6444 -2593 -5412 ) ( -6444 -2745 -5406 ) ( -6444 -2745 -5418 ) common/nodraw -7 41 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 2505
+// entity 2508
 {
 "classname" "detail"
 // brush 0
@@ -129051,7 +129093,7 @@
 ( -6476 -2625 -5412 ) ( -6324 -2625 -5406 ) ( -6324 -2625 -5418 ) common/nodraw 10 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2506
+// entity 2509
 {
 "classname" "detail"
 // brush 0
@@ -129073,7 +129115,7 @@
 ( -6476 -1977 -5412 ) ( -6324 -1977 -5406 ) ( -6324 -1977 -5418 ) common/nodraw 10 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2507
+// entity 2510
 {
 "classname" "detail"
 // brush 0
@@ -129113,7 +129155,7 @@
 ( -6476 -2193 -5412 ) ( -6324 -2193 -5406 ) ( -6324 -2193 -5418 ) common/nodraw 10 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2508
+// entity 2511
 {
 "classname" "detail"
 // brush 0
@@ -129153,7 +129195,7 @@
 ( -6476 -2409 -5412 ) ( -6324 -2409 -5406 ) ( -6324 -2409 -5418 ) common/nodraw 10 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2509
+// entity 2512
 {
 "classname" "detail"
 // brush 0
@@ -129184,7 +129226,7 @@
 ( -3883.563477 -7379.161621 -5412 ) ( -3991.043945 -7271.681641 -5406 ) ( -3991.043945 -7271.681641 -5418 ) common/nodraw 25 41 0.00 0.707275 1 536870912 2224 0 
 }
 }
-// entity 2510
+// entity 2513
 {
 "classname" "detail"
 // brush 0
@@ -129224,7 +129266,7 @@
 ( -3730.828125 -7226.426270 -5412 ) ( -3838.309082 -7118.946289 -5406 ) ( -3838.309082 -7118.946289 -5418 ) common/nodraw -12 41 0.00 0.707031 1 536870912 2224 0 
 }
 }
-// entity 2511
+// entity 2514
 {
 "classname" "detail"
 // brush 0
@@ -129264,7 +129306,7 @@
 ( -3578.093750 -7073.691406 -5412 ) ( -3685.573730 -6966.210938 -5406 ) ( -3685.573730 -6966.210938 -5418 ) common/nodraw -1 40 -180.00 0.707031 -1 536870912 2224 0 
 }
 }
-// entity 2512
+// entity 2515
 {
 "classname" "detail"
 // brush 0
@@ -129295,7 +129337,7 @@
 ( -3532.838379 -6813.476563 -5406 ) ( -3425.358398 -6920.956055 -5412 ) ( -3532.838379 -6813.476563 -5418 ) common/nodraw 8 40 -180.00 0.707031 -1 536870912 2224 0 
 }
 }
-// entity 2513
+// entity 2516
 {
 "classname" "detail"
 // brush 0
@@ -129335,7 +129377,7 @@
 ( -4036.298340 -7531.896484 -5412 ) ( -4143.778809 -7424.416016 -5406 ) ( -4143.778809 -7424.416016 -5418 ) common/nodraw -32 39 -180.00 0.706055 -1 536870912 2224 0 
 }
 }
-// entity 2514
+// entity 2517
 {
 "classname" "detail"
 // brush 0
@@ -129375,7 +129417,7 @@
 ( -4956 -7644 -5412 ) ( -4956 -7492 -5406 ) ( -4956 -7492 -5418 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2515
+// entity 2518
 {
 "classname" "detail"
 // brush 0
@@ -129415,7 +129457,7 @@
 ( -4740 -7644 -5412 ) ( -4740 -7492 -5406 ) ( -4740 -7492 -5418 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2516
+// entity 2519
 {
 "classname" "detail"
 // brush 0
@@ -129455,7 +129497,7 @@
 ( -4524 -7644 -5412 ) ( -4524 -7492 -5406 ) ( -4524 -7492 -5418 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2517
+// entity 2520
 {
 "classname" "detail"
 // brush 0
@@ -129495,7 +129537,7 @@
 ( -4308 -7644 -5412 ) ( -4308 -7492 -5406 ) ( -4308 -7492 -5418 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2518
+// entity 2521
 {
 "classname" "detail"
 // brush 0
@@ -129535,7 +129577,7 @@
 ( -5172 -7644 -5412 ) ( -5172 -7492 -5406 ) ( -5172 -7492 -5418 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2519
+// entity 2522
 {
 "classname" "detail"
 // brush 0
@@ -129575,7 +129617,7 @@
 ( -6028 -7644 -5412 ) ( -6028 -7492 -5406 ) ( -6028 -7492 -5418 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2520
+// entity 2523
 {
 "classname" "detail"
 // brush 0
@@ -129615,7 +129657,7 @@
 ( -5812 -7644 -5412 ) ( -5812 -7492 -5406 ) ( -5812 -7492 -5418 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2521
+// entity 2524
 {
 "classname" "detail"
 // brush 0
@@ -129655,7 +129697,7 @@
 ( -5596 -7644 -5412 ) ( -5596 -7492 -5406 ) ( -5596 -7492 -5418 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2522
+// entity 2525
 {
 "classname" "detail"
 // brush 0
@@ -129695,7 +129737,7 @@
 ( -5380 -7644 -5412 ) ( -5380 -7492 -5406 ) ( -5380 -7492 -5418 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2523
+// entity 2526
 {
 "classname" "detail"
 // brush 0
@@ -129735,7 +129777,7 @@
 ( -6244 -7644 -5412 ) ( -6244 -7492 -5406 ) ( -6244 -7492 -5418 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2524
+// entity 2527
 {
 "classname" "detail"
 // brush 0
@@ -129775,7 +129817,7 @@
 ( -7100 -7644 -5412 ) ( -7100 -7492 -5406 ) ( -7100 -7492 -5418 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2525
+// entity 2528
 {
 "classname" "detail"
 // brush 0
@@ -129815,7 +129857,7 @@
 ( -6884 -7644 -5412 ) ( -6884 -7492 -5406 ) ( -6884 -7492 -5418 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2526
+// entity 2529
 {
 "classname" "detail"
 // brush 0
@@ -129855,7 +129897,7 @@
 ( -6668 -7644 -5412 ) ( -6668 -7492 -5406 ) ( -6668 -7492 -5418 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2527
+// entity 2530
 {
 "classname" "detail"
 // brush 0
@@ -129895,7 +129937,7 @@
 ( -6452 -7644 -5412 ) ( -6452 -7492 -5406 ) ( -6452 -7492 -5418 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2528
+// entity 2531
 {
 "classname" "detail"
 // brush 0
@@ -129935,7 +129977,7 @@
 ( -7316 -7644 -5412 ) ( -7316 -7492 -5406 ) ( -7316 -7492 -5418 ) common/nodraw -4 41 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2529
+// entity 2532
 {
 "classname" "detail"
 // brush 0
@@ -129957,7 +129999,7 @@
 ( -3578.093750 -7073.691406 -5412 ) ( -3685.573730 -6966.210938 -5406 ) ( -3685.573730 -6966.210938 -5418 ) common/nodraw -1 40 -180.00 0.707031 -1 536870912 2224 0 
 }
 }
-// entity 2530
+// entity 2533
 {
 "classname" "detail"
 // brush 0
@@ -129979,7 +130021,7 @@
 ( -3425.093750 -6920.691406 -5412 ) ( -3532.573730 -6813.210938 -5406 ) ( -3532.573730 -6813.210938 -5418 ) common/nodraw 23 40 -180.00 0.707031 -1 536870912 2224 0 
 }
 }
-// entity 2531
+// entity 2534
 {
 "origin" "-5936.40 -7483.20 -6569.00"
 "angle" "0"
@@ -129988,7 +130030,7 @@
 "scale" "1.20"
 "classname" "static_lamp_lightpost-sidemounted"
 }
-// entity 2532
+// entity 2535
 {
 "origin" "-4848.40 -7483.20 -6569.00"
 "angle" "0"
@@ -129997,7 +130039,7 @@
 "scale" "1.20"
 "classname" "static_lamp_lightpost-sidemounted"
 }
-// entity 2533
+// entity 2536
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -130005,7 +130047,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "-5554.80 -2631.80 -6680.00"
 }
-// entity 2534
+// entity 2537
 {
 "angle" "315"
 "testanim" "idle"
@@ -130014,7 +130056,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2535
+// entity 2538
 {
 "angle" "45"
 "testanim" "idle"
@@ -130023,7 +130065,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2536
+// entity 2539
 {
 "angle" "225"
 "testanim" "idle"
@@ -130032,7 +130074,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2537
+// entity 2540
 {
 "origin" "-3193.00 -3895.00 -6688.00"
 "testanim" "idle"
@@ -130040,7 +130082,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_hedgehog"
 }
-// entity 2538
+// entity 2541
 {
 "origin" "-3064.24 -3896.72 -6686.90"
 "angle" "270"
@@ -130049,7 +130091,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_barbwire-long"
 }
-// entity 2539
+// entity 2542
 {
 "origin" "-2581.24 -3896.72 -6686.90"
 "angle" "270"
@@ -130058,7 +130100,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_barbwire-long"
 }
-// entity 2540
+// entity 2543
 {
 "origin" "-2721.00 -3898.00 -6688.00"
 "testanim" "idle"
@@ -130066,7 +130108,7 @@
 "scale" "1.0"
 "classname" "static_obstacle_hedgehog"
 }
-// entity 2541
+// entity 2544
 {
 "classname" "detail"
 // brush 0
@@ -130088,7 +130130,7 @@
 ( -3376 -7061 -5412 ) ( -3224 -7061 -5406 ) ( -3224 -7061 -5418 ) common/nodraw 40 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2542
+// entity 2545
 {
 "classname" "detail"
 // brush 0
@@ -130128,7 +130170,7 @@
 ( -3376 -7277 -5412 ) ( -3224 -7277 -5406 ) ( -3224 -7277 -5418 ) common/nodraw 40 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2543
+// entity 2546
 {
 "classname" "detail"
 // brush 0
@@ -130168,7 +130210,7 @@
 ( -3376 -7493 -5412 ) ( -3224 -7493 -5406 ) ( -3224 -7493 -5418 ) common/nodraw 40 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2544
+// entity 2547
 {
 "classname" "detail"
 // brush 0
@@ -130208,7 +130250,7 @@
 ( -3376 -7709 -5412 ) ( -3224 -7709 -5406 ) ( -3224 -7709 -5418 ) common/nodraw 40 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2545
+// entity 2548
 {
 "classname" "detail"
 // brush 0
@@ -130248,7 +130290,7 @@
 ( -3376 -6845 -5412 ) ( -3224 -6845 -5406 ) ( -3224 -6845 -5418 ) common/nodraw 40 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2546
+// entity 2549
 {
 "classname" "detail"
 // brush 0
@@ -130270,7 +130312,7 @@
 ( -3224 -7061 -5406 ) ( -3376 -7061 -5412 ) ( -3224 -7061 -5418 ) common/nodraw 40 40 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 2547
+// entity 2550
 {
 "testanim" "idle"
 "origin" "-2592.00 1824.00 -6700.00"
@@ -130278,7 +130320,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2548
+// entity 2551
 {
 "testanim" "idle"
 "origin" "-382.00 393.00 -6742.00"
@@ -130286,7 +130328,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2549
+// entity 2552
 {
 "testanim" "idle"
 "origin" "-84.00 1809.00 -6742.00"
@@ -130294,7 +130336,7 @@
 "scale" "1.0"
 "classname" "static_natural_tree_oak"
 }
-// entity 2550
+// entity 2553
 {
 "testanim" "idle"
 "classname" "static_lamp_lightpost-triple"
@@ -130302,7 +130344,7 @@
 "model" "static//lightpost_triple.tik"
 "origin" "5835.20 -2197.80 -6680.00"
 }
-// entity 2551
+// entity 2554
 {
 "classname" "detail"
 // brush 0
