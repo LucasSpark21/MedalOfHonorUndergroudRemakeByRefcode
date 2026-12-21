@@ -11931,63 +11931,6 @@
 }
 // entity 150
 {
-"classname" "ai_german_afrikacorps_officer"
-"scale" "1.0"
-"model" "human//german_afrika_officer.tik"
-"testanim" "idle"
-"origin" "4879.00 -2681.00  0.00"
-"angle" "0"
-"type_idle" "idle"
-"type_attack" "turret"
-"type_disguise" "salute"
-"type_grenade" "grenade"
-"gun" "MP40"
-"sound_awareness" "30"
-"noticescale" "100"
-"fixedleash" "0"
-"enemysharerange" "10"
-"waittrigger" "0"
-"accuracy" "20"
-"ammo_grenade" "0"
-"disguise_range" "256"
-"disguise_period" "15"
-"disguise_level" "1"
-"gren_awareness" "10"
-}
-// entity 151
-{
-"ammo_grenade" "0"
-"health" "70"
-"maxdist" "448"
-"leash" "1216"
-"gun" "Mauser KAR 98K"
-"type_grenade" "grenade"
-"type_disguise" "salute"
-"type_attack" "cover"
-"type_idle" "patrol"
-"angle" "135"
-"origin" "5007.00 -2681.00  0.00"
-"testanim" "idle"
-"model" "human//german_afrika_private.tik"
-"scale" "1.0"
-"classname" "ai_german_afrikacorps_soldier"
-"mindist" "64"
-"hearing" "896"
-"sight" "896"
-"sound_awareness" "30"
-"noticescale" "100"
-"fixedleash" "0"
-"enemysharerange" "10"
-"waittrigger" "0"
-"accuracy" "20"
-"disguise_range" "256"
-"disguise_period" "15"
-"disguise_level" "1"
-"gren_awareness" "10"
-"$targetname" "lock_enemy"
-}
-// entity 152
-{
 "classname" "ai_german_afrikacorps_soldier"
 "scale" "1.0"
 "model" "human//german_afrika_private.tik"
@@ -12011,7 +11954,7 @@
 "disguise_level" "1"
 "gren_awareness" "10"
 }
-// entity 153
+// entity 151
 {
 "classname" "ai_german_afrikacorps_soldier"
 "scale" "1.0"
@@ -12036,7 +11979,7 @@
 "disguise_level" "1"
 "gren_awareness" "10"
 }
-// entity 154
+// entity 152
 {
 "ammo_grenade" "0"
 "health" "70"
@@ -12068,7 +12011,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 155
+// entity 153
 {
 "ammo_grenade" "0"
 "health" "70"
@@ -12100,7 +12043,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 156
+// entity 154
 {
 "ammo_grenade" "0"
 "health" "65"
@@ -12132,7 +12075,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 157
+// entity 155
 {
 "ammo_grenade" "0"
 "health" "70"
@@ -12164,7 +12107,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 158
+// entity 156
 {
 "ammo_grenade" "0"
 "health" "70"
@@ -12196,7 +12139,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 159
+// entity 157
 {
 "ammo_grenade" "0"
 "health" "70"
@@ -12228,7 +12171,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 160
+// entity 158
 {
 "ammo_grenade" "0"
 "health" "70"
@@ -12260,7 +12203,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 161
+// entity 159
 {
 "ammo_grenade" "0"
 "health" "70"
@@ -12292,7 +12235,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 162
+// entity 160
 {
 "ammo_grenade" "0"
 "health" "70"
@@ -12324,7 +12267,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 163
+// entity 161
 {
 "ammo_grenade" "0"
 "health" "70"
@@ -12356,7 +12299,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 164
+// entity 162
 {
 "ammo_grenade" "0"
 "health" "70"
@@ -12388,7 +12331,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 165
+// entity 163
 {
 "ammo_grenade" "0"
 "health" "70"
@@ -12420,7 +12363,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 166
+// entity 164
 {
 "ammo_grenade" "0"
 "health" "70"
@@ -12452,7 +12395,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 167
+// entity 165
 {
 "ammo_grenade" "0"
 "health" "70"
@@ -12484,7 +12427,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 168
+// entity 166
 {
 "ammo_grenade" "0"
 "health" "70"
@@ -12516,7 +12459,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 169
+// entity 167
 {
 "ammo_grenade" "0"
 "health" "70"
@@ -12548,7 +12491,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 170
+// entity 168
 {
 "ammo_grenade" "0"
 "health" "70"
@@ -12580,7 +12523,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 171
+// entity 169
 {
 "ammo_grenade" "0"
 "health" "70"
@@ -12612,7 +12555,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 172
+// entity 170
 {
 "ammo_grenade" "0"
 "health" "70"
@@ -12644,7 +12587,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 173
+// entity 171
 {
 "ammo_grenade" "0"
 "health" "70"
@@ -12676,7 +12619,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 174
+// entity 172
 {
 "ammo_grenade" "0"
 "health" "70"
@@ -12708,7 +12651,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 175
+// entity 173
 {
 "ammo_grenade" "0"
 "health" "70"
@@ -12740,7 +12683,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 176
+// entity 174
 {
 "origin" "1643.00 -1064.00 -79.00"
 "testanim" "idle"
@@ -12749,7 +12692,7 @@
 "classname" "ai_german_afrikacorps_officer"
 "health" "70"
 }
-// entity 177
+// entity 175
 {
 "ammo_grenade" "0"
 "health" "70"
@@ -12781,7 +12724,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 178
+// entity 176
 {
 "ammo_grenade" "0"
 "health" "70"
@@ -12813,7 +12756,7 @@
 "gren_awareness" "10"
 "$targetname" "lock_enemy"
 }
-// entity 179
+// entity 177
 {
 "$find_name" "goatsbutt"
 "disguise_accept_thread" "sentry1trigdisable"
@@ -12845,7 +12788,7 @@
 "voicetype" "d"
 "balconyheight" "128"
 }
-// entity 180
+// entity 178
 {
 "angle" "90"
 "origin" "713.41 -1373.20 120.05"
@@ -12854,7 +12797,7 @@
 "scale" "1.0"
 "classname" "static_furniture_table"
 }
-// entity 181
+// entity 179
 {
 "angle" "270"
 "origin" "7542.00 -961.00  0.00"
@@ -12863,7 +12806,7 @@
 "scale" "1.0"
 "classname" "static_vehicle_german_opeltruck"
 }
-// entity 182
+// entity 180
 {
 "angle" "180"
 "origin" "6975.00 -1398.00  0.00"
@@ -12872,7 +12815,7 @@
 "scale" "1.0"
 "classname" "static_vehicle_german_opeltruck"
 }
-// entity 183
+// entity 181
 {
 "angle" "180"
 "origin" "6591.00 -822.00  0.00"
@@ -12881,7 +12824,7 @@
 "scale" "1.0"
 "classname" "static_vehicle_german_opeltruck"
 }
-// entity 184
+// entity 182
 {
 "angle" "90"
 "origin" "6282.00 -319.00  0.00"
@@ -12890,7 +12833,7 @@
 "scale" "1.0"
 "classname" "static_vehicle_german_opeltruck"
 }
-// entity 185
+// entity 183
 {
 "classname" "static_lamp_lightbulb-caged"
 "scale" "1.50"
@@ -12899,7 +12842,7 @@
 "origin" "4761.00 -1041.00 137.00"
 "testanim" "idle"
 }
-// entity 186
+// entity 184
 {
 "origin" "4768.00 -1040.00 132.00"
 "testanim" "idle"
@@ -12907,7 +12850,7 @@
 "scale" "1.0"
 "classname" "static_corona_orange"
 }
-// entity 187
+// entity 185
 {
 "origin" "-2772.77 -1514.52 274.00"
 "testanim" "idle"
@@ -12915,7 +12858,7 @@
 "scale" "1.0"
 "classname" "static_lamp_fattablelamp"
 }
-// entity 188
+// entity 186
 {
 "origin" "-2788.80 -1390.40 224.00"
 "angle" "270"
@@ -12924,7 +12867,7 @@
 "scale" "1.10"
 "classname" "static_furniture_simplemetaldesk"
 }
-// entity 189
+// entity 187
 {
 "origin" "-2810.40 -1414.40 224.00"
 "angle" "90"
@@ -12933,7 +12876,7 @@
 "scale" "1.10"
 "classname" "static_furniture_bunkerchair"
 }
-// entity 190
+// entity 188
 {
 "classname" "static_furniture_coatrack"
 "scale" "1.0"
@@ -12942,7 +12885,7 @@
 "origin" "-2924.00 -1306.00 224.00"
 "angle" "90"
 }
-// entity 191
+// entity 189
 {
 "classname" "static_lamp_ceilinglamp1"
 "scale" "1.30"
@@ -12950,7 +12893,7 @@
 "testanim" "idle"
 "origin" "-2821.48 -1237.70 394.05"
 }
-// entity 192
+// entity 190
 {
 "origin" "-3015.48 -1237.70 394.05"
 "testanim" "idle"
@@ -12958,7 +12901,7 @@
 "scale" "1.30"
 "classname" "static_lamp_ceilinglamp1"
 }
-// entity 193
+// entity 191
 {
 "classname" "static_lamp_ceilinglamp1"
 "scale" "1.30"
@@ -12966,7 +12909,7 @@
 "testanim" "idle"
 "origin" "-2821.48 -1409.70 394.05"
 }
-// entity 194
+// entity 192
 {
 "origin" "-3135.48 -1453.70 394.05"
 "testanim" "idle"
@@ -12974,7 +12917,7 @@
 "scale" "1.30"
 "classname" "static_lamp_ceilinglamp1"
 }
-// entity 195
+// entity 193
 {
 "classname" "static_furniture_dresser"
 "scale" "1.0"
@@ -12983,7 +12926,7 @@
 "angle" "270"
 "origin" "-2804.00 -1516.00 224.00"
 }
-// entity 196
+// entity 194
 {
 "origin" "-2964.80 -1390.40 224.00"
 "angle" "270"
@@ -12992,7 +12935,7 @@
 "scale" "1.10"
 "classname" "static_furniture_simplemetaldesk"
 }
-// entity 197
+// entity 195
 {
 "origin" "-2986.40 -1414.40 224.00"
 "angle" "45"
@@ -13001,7 +12944,7 @@
 "scale" "1.10"
 "classname" "static_furniture_bunkerchair"
 }
-// entity 198
+// entity 196
 {
 "origin" "-3136.80 -1466.40 224.00"
 "angle" "270"
@@ -13010,7 +12953,7 @@
 "scale" "1.10"
 "classname" "static_furniture_simplemetaldesk"
 }
-// entity 199
+// entity 197
 {
 "origin" "-3150.40 -1482.40 224.00"
 "angle" "90"
@@ -13019,7 +12962,7 @@
 "scale" "1.10"
 "classname" "static_furniture_bunkerchair"
 }
-// entity 200
+// entity 198
 {
 "classname" "detail"
 // brush 0
@@ -13050,7 +12993,7 @@
 ( -3096 -1190 436 ) ( -3096 -1190 428 ) ( -3096 -1342 428 ) common/nodraw 8 -16 0.00 0.500000 0.500000 536870912 2224 0 
 }
 }
-// entity 201
+// entity 199
 {
 "classname" "detail"
 // brush 0
@@ -13081,7 +13024,7 @@
 ( -3096 -1090 436 ) ( -3096 -1090 428 ) ( -3096 -1242 428 ) common/nodraw 0 -16 0.00 0.500000 0.500000 536870912 2224 0 
 }
 }
-// entity 202
+// entity 200
 {
 "classname" "static_furniture_coatrack"
 "scale" "1.0"
@@ -13090,7 +13033,7 @@
 "origin" "-3056.00 -1398.00 224.00"
 "angle" "90"
 }
-// entity 203
+// entity 201
 {
 "classname" "static_furniture_dresser"
 "scale" "1.0"
@@ -13099,7 +13042,7 @@
 "angle" "180"
 "origin" "-3248.00 -1460.00 224.00"
 }
-// entity 204
+// entity 202
 {
 "classname" "detail"
 // brush 0
@@ -13130,7 +13073,7 @@
 ( -2584 -706 212 ) ( -2584 -706 204 ) ( -2584 -858 204 ) common/nodraw 0 -16 0.00 0.500000 0.500000 536870912 2224 0 
 }
 }
-// entity 205
+// entity 203
 {
 "classname" "detail"
 // brush 0
@@ -13161,7 +13104,7 @@
 ( -2664 -1430 212 ) ( -2664 -1430 204 ) ( -2664 -1278 204 ) common/nodraw -48 -14 -180.00 0.500000 -0.500000 536870912 2224 0 
 }
 }
-// entity 206
+// entity 204
 {
 "angle" "90"
 "origin" "612.00 -1308.00 120.00"
@@ -13170,7 +13113,7 @@
 "scale" "1.0"
 "classname" "static_furniture_bigbed"
 }
-// entity 207
+// entity 205
 {
 "classname" "static_furniture_dresser"
 "scale" "1.0"
@@ -13179,7 +13122,7 @@
 "angle" "90"
 "origin" "672.00 -936.00 120.00"
 }
-// entity 208
+// entity 206
 {
 "classname" "static_furniture_cabinet-large"
 "scale" "1.1"
@@ -13188,7 +13131,7 @@
 "origin" "466.51 -1346.71 120.00"
 "angle" "0"
 }
-// entity 209
+// entity 207
 {
 "origin" "716.23 -1376.52 167.00"
 "testanim" "idle"
@@ -13196,7 +13139,7 @@
 "scale" "1.0"
 "classname" "static_lamp_fattablelamp"
 }
-// entity 210
+// entity 208
 {
 "classname" "detail"
 // brush 0
@@ -13227,7 +13170,7 @@
 ( 258 -1112 332 ) ( 258 -1112 324 ) ( 410 -1112 324 ) common/nodraw 0 -33 -180.00 0.500000 -0.500000 536870912 2224 0 
 }
 }
-// entity 211
+// entity 209
 {
 "classname" "static_lamp_ceilinglamp1"
 "scale" "1.30"
@@ -13235,7 +13178,7 @@
 "testanim" "idle"
 "origin" "606.52 -1245.70 291.05"
 }
-// entity 212
+// entity 210
 {
 "classname" "static_lamp_ceilinglamp1"
 "scale" "1.30"
@@ -13243,7 +13186,7 @@
 "testanim" "idle"
 "origin" "606.52 -1021.70 291.05"
 }
-// entity 213
+// entity 211
 {
 "angle" "90"
 "origin" "464.00 -384.00 120.00"
@@ -13252,7 +13195,7 @@
 "scale" "1.0"
 "classname" "static_furniture_roundedchair"
 }
-// entity 214
+// entity 212
 {
 "angle" "270"
 "origin" "713.43 -226.93 120.05"
@@ -13261,7 +13204,7 @@
 "scale" "1.0"
 "classname" "static_furniture_table"
 }
-// entity 215
+// entity 213
 {
 "angle" "270"
 "origin" "612.00 -292.00 120.00"
@@ -13270,7 +13213,7 @@
 "scale" "1.0"
 "classname" "static_furniture_bigbed"
 }
-// entity 216
+// entity 214
 {
 "classname" "static_furniture_cabinet-large"
 "scale" "1.1"
@@ -13279,7 +13222,7 @@
 "origin" "466.51 -253.71 120.00"
 "angle" "0"
 }
-// entity 217
+// entity 215
 {
 "origin" "716.23 -223.52 167.00"
 "testanim" "idle"
@@ -13287,7 +13230,7 @@
 "scale" "1.0"
 "classname" "static_lamp_fattablelamp"
 }
-// entity 218
+// entity 216
 {
 "classname" "detail"
 // brush 0
@@ -13318,7 +13261,7 @@
 ( 410 -488 324 ) ( 258 -488 324 ) ( 258 -488 332 ) common/nodraw 0 -33 0.00 0.500000 0.500000 536870912 2224 0 
 }
 }
-// entity 219
+// entity 217
 {
 "classname" "static_lamp_ceilinglamp1"
 "scale" "1.30"
@@ -13326,7 +13269,7 @@
 "testanim" "idle"
 "origin" "606.52 -354.70 291.05"
 }
-// entity 220
+// entity 218
 {
 "classname" "static_lamp_ceilinglamp1"
 "scale" "1.30"
@@ -13334,9 +13277,26 @@
 "testanim" "idle"
 "origin" "606.52 -578.70 291.05"
 }
-// entity 221
+// entity 219
 {
 "origin" "-711.00 -1280.00 288.00"
+"angle" "-2"
+"model" "static//lightbulb_caged.tik"
+"scale" "1.50"
+"classname" "static_lamp_lightbulb-caged"
+"testanim" "idle"
+}
+// entity 220
+{
+"classname" "static_corona_orange"
+"scale" "1.0"
+"model" "static//corona_orange.tik"
+"testanim" "idle"
+"origin" "-704.00 -1279.00 283.00"
+}
+// entity 221
+{
+"origin" "-711.00 -1472.00 288.00"
 "angle" "-2"
 "model" "static//lightbulb_caged.tik"
 "scale" "1.50"
@@ -13349,11 +13309,11 @@
 "scale" "1.0"
 "model" "static//corona_orange.tik"
 "testanim" "idle"
-"origin" "-704.00 -1279.00 283.00"
+"origin" "-704.00 -1471.00 283.00"
 }
 // entity 223
 {
-"origin" "-711.00 -1472.00 288.00"
+"origin" "-359.00 -1472.00 288.00"
 "angle" "-2"
 "model" "static//lightbulb_caged.tik"
 "scale" "1.50"
@@ -13366,11 +13326,11 @@
 "scale" "1.0"
 "model" "static//corona_orange.tik"
 "testanim" "idle"
-"origin" "-704.00 -1471.00 283.00"
+"origin" "-352.00 -1471.00 283.00"
 }
 // entity 225
 {
-"origin" "-359.00 -1472.00 288.00"
+"origin" "-7.00 -1472.00 288.00"
 "angle" "-2"
 "model" "static//lightbulb_caged.tik"
 "scale" "1.50"
@@ -13383,11 +13343,11 @@
 "scale" "1.0"
 "model" "static//corona_orange.tik"
 "testanim" "idle"
-"origin" "-352.00 -1471.00 283.00"
+"origin" " 0.00 -1471.00 283.00"
 }
 // entity 227
 {
-"origin" "-7.00 -1472.00 288.00"
+"origin" "-7.00 -576.00 288.00"
 "angle" "-2"
 "model" "static//lightbulb_caged.tik"
 "scale" "1.50"
@@ -13400,11 +13360,11 @@
 "scale" "1.0"
 "model" "static//corona_orange.tik"
 "testanim" "idle"
-"origin" " 0.00 -1471.00 283.00"
+"origin" " 0.00 -575.00 283.00"
 }
 // entity 229
 {
-"origin" "-7.00 -576.00 288.00"
+"origin" "-359.00 -576.00 288.00"
 "angle" "-2"
 "model" "static//lightbulb_caged.tik"
 "scale" "1.50"
@@ -13417,11 +13377,11 @@
 "scale" "1.0"
 "model" "static//corona_orange.tik"
 "testanim" "idle"
-"origin" " 0.00 -575.00 283.00"
+"origin" "-352.00 -575.00 283.00"
 }
 // entity 231
 {
-"origin" "-359.00 -576.00 288.00"
+"origin" "-711.00 -576.00 288.00"
 "angle" "-2"
 "model" "static//lightbulb_caged.tik"
 "scale" "1.50"
@@ -13434,11 +13394,11 @@
 "scale" "1.0"
 "model" "static//corona_orange.tik"
 "testanim" "idle"
-"origin" "-352.00 -575.00 283.00"
+"origin" "-704.00 -575.00 283.00"
 }
 // entity 233
 {
-"origin" "-711.00 -576.00 288.00"
+"origin" "-7.00 -864.00 288.00"
 "angle" "-2"
 "model" "static//lightbulb_caged.tik"
 "scale" "1.50"
@@ -13451,11 +13411,11 @@
 "scale" "1.0"
 "model" "static//corona_orange.tik"
 "testanim" "idle"
-"origin" "-704.00 -575.00 283.00"
+"origin" " 0.00 -863.00 283.00"
 }
 // entity 235
 {
-"origin" "-7.00 -864.00 288.00"
+"origin" "-7.00 -1152.00 288.00"
 "angle" "-2"
 "model" "static//lightbulb_caged.tik"
 "scale" "1.50"
@@ -13468,26 +13428,9 @@
 "scale" "1.0"
 "model" "static//corona_orange.tik"
 "testanim" "idle"
-"origin" " 0.00 -863.00 283.00"
-}
-// entity 237
-{
-"origin" "-7.00 -1152.00 288.00"
-"angle" "-2"
-"model" "static//lightbulb_caged.tik"
-"scale" "1.50"
-"classname" "static_lamp_lightbulb-caged"
-"testanim" "idle"
-}
-// entity 238
-{
-"classname" "static_corona_orange"
-"scale" "1.0"
-"model" "static//corona_orange.tik"
-"testanim" "idle"
 "origin" " 0.00 -1151.00 283.00"
 }
-// entity 239
+// entity 237
 {
 "classname" "detail"
 // brush 0
@@ -13547,7 +13490,7 @@
   }
  }
 }
-// entity 240
+// entity 238
 {
 "classname" "detail"
 // brush 0
@@ -13564,7 +13507,7 @@
   }
  }
 }
-// entity 241
+// entity 239
 {
 "classname" "detail"
 // brush 0
@@ -13581,7 +13524,7 @@
   }
  }
 }
-// entity 242
+// entity 240
 {
 "classname" "detail"
 // brush 0
@@ -13594,7 +13537,7 @@
 ( 3776 -584 160 ) ( 3776 -584 0 ) ( 3776 -568 0 ) common/nodraw 24 -39 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 243
+// entity 241
 {
 "classname" "detail"
 // brush 0
@@ -13607,7 +13550,7 @@
 ( 3776 -392 0 ) ( 3776 -376 0 ) ( 3776 -376 160 ) common/nodraw 24 -39 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 244
+// entity 242
 {
 "classname" "detail"
 // brush 0
@@ -13629,7 +13572,7 @@
 ( 3784 -400 160 ) ( 3784 -592 160 ) ( 3784 -592 0 ) forteress/old_wall -101 -32 0.00 1.250000 1.250000 0 0 0 
 }
 }
-// entity 245
+// entity 243
 {
 "classname" "detail"
 // brush 0
@@ -13646,7 +13589,7 @@
   }
  }
 }
-// entity 246
+// entity 244
 {
 "classname" "detail"
 // brush 0
@@ -13663,7 +13606,7 @@
   }
  }
 }
-// entity 247
+// entity 245
 {
 "classname" "detail"
 // brush 0
@@ -13694,7 +13637,7 @@
 ( 3416 -1406 212 ) ( 3416 -1406 204 ) ( 3416 -1254 204 ) common/nodraw 0 -17 -180.00 0.500000 -0.500000 536870912 2224 0 
 }
 }
-// entity 248
+// entity 246
 {
 "classname" "detail"
 // brush 0
@@ -13725,7 +13668,7 @@
 ( 2754 -392 212 ) ( 2754 -392 204 ) ( 2906 -392 204 ) common/nodraw 0 -17 -180.00 0.500000 -0.500000 536870912 2224 0 
 }
 }
-// entity 249
+// entity 247
 {
 "origin" "4580.00 -1010.00  0.00"
 "angles" "0 0 0"
@@ -13734,7 +13677,7 @@
 "scale" "1.0"
 "classname" "static_furniture_simplemetaldesk"
 }
-// entity 250
+// entity 248
 {
 "angles" "0 0 0"
 "origin" "4580.64 -1029.54 50.83"
@@ -13743,7 +13686,7 @@
 "scale" "1.0"
 "classname" "static_furniture_typewriter"
 }
-// entity 251
+// entity 249
 {
 "angles" "0.00 180.00 0.00"
 "origin" "4591.28 -1024.46  0.00"
