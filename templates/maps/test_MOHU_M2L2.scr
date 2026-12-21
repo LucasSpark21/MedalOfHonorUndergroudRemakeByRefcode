@@ -60,6 +60,7 @@ takearchives:
 end
 
 move_chair:
+	$chair_moved playsound m3l2_blocked_door1
 	$chair_notmoved remove
 	$chair_moved show
 	waitthread global/objectives.scr::add_objectives 4 3 "[localized_mohu_m2l2_4]" $chair_moved.origin
