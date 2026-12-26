@@ -1,0 +1,198 @@
+main:
+    exec global/exploder.scr
+	exec global/ai.scr
+	exec global/ambient.scr test_MOHU_M4L2
+	exec global/door_locked.scr
+    exec global/loadout.scr maps/m4l2.scr
+
+	$with_no_knife hide
+	$safe_door_destroyed hide
+
+    level waittill prespawn
+	// Initialisation des booléens (0 = non atteint, 1 = atteint)
+	level.obj_done[1] = 0
+	level.obj_done[2] = 0
+	level.obj_done[3] = 0
+	level.obj_done[4] = 0
+	level.obj_done[5] = 0
+	
+	// Ordre d'apparition des objectifs (pour désigner le plus ancien non atteint)
+	level.obj_order_count = 0
+	
+	// Booléen indiquant si on vient d'indiquer au joueur que tout les objectifs ne sont pas atteints
+	level.printallobjectives_not_reached = 0
+
+	// Son
+    soundtrack music/MOHU_M4L2.mus
+
+    level waittill spawn
+    // Objectifs
+    level.cur_obj = 1
+    waitthread global/objectives.scr::add_objectives 1 2 "[localized_mohu_m4l2_1]"
+    waitthread queue_objective
+
+    level.cur_obj = 2
+    waitthread global/objectives.scr::add_objectives 2 2 "[localized_mohu_m4l2_2]" $with_no_knife.origin
+    waitthread queue_objective
+
+    level.cur_obj = 3
+    waitthread global/objectives.scr::add_objectives 3 2 "[localized_mohu_m4l2_3]" $explosive_1.origin
+    waitthread queue_objective
+
+    level.cur_obj = 4
+    waitthread global/objectives.scr::add_objectives 4 2 "[localized_mohu_m4l2_4]" $safe_content.origin
+    waitthread queue_objective
+
+    level.cur_obj = 5
+	waitthread global/objectives.scr::add_objectives 5 2 "[localized_mohu_m4l2_5]" $endlevel.origin
+	waitthread queue_objective
+
+    waitthread point_to_oldest
+end
+
+entered_in_castle:
+    level.cur_obj = 1
+    waitthread global/objectives.scr::add_objectives 1 3 "[localized_mohu_m4l2_1]"
+    waitthread mark_done
+    waitthread point_to_oldest
+
+	$entered_in_castle_1 remove
+	$entered_in_castle_2 remove
+    wait 4
+	$player stufftext "tmstartloop sound/music/mus_15a_mystery.mp3"
+end
+
+got_knife:
+	$with_no_knife playsound m3l2_blocked_door1
+	$with_knife remove
+	$with_no_knife show
+
+	level.cur_obj = 2
+	waitthread global/objectives.scr::add_objectives 2 3 "[localized_mohu_m4l2_2]"
+	waitthread mark_done
+	waitthread point_to_oldest
+end
+
+got_explosives:
+	$explosive_1 remove
+	$rexplosive_1 remove
+	$rexplosive_2 remove
+	$rexplosive_3 remove
+	$rexplosive_4 remove
+
+	waitthread global/items.scr::add_item "explosive"
+	level.explosivecount = 5
+	level.flags[explosives] = 1
+
+	level.cur_obj = 3
+	waitthread global/objectives.scr::add_objectives 3 3 "[localized_mohu_m4l2_3]"
+	waitthread mark_done
+	waitthread point_to_oldest
+end
+
+blow_safe:
+	if (level.explosivecount > 0) {
+		$bomb1_trigger waittill trigger
+		$bomb1 model "animate/explosive.tik"
+		$bomb1 playsound plantbomb
+		$bomb1 loopsound bombtick
+
+		$player stopwatch 5
+		wait 5
+		$player stoploopsound bombtick
+
+		$bomb1 stoploopsound bombtick
+		$bomb1 remove
+		waitthread global/exploder.scr::explode 1
+		radiusdamage $hurtobject1 256 384
+
+		$safe_door remove
+		$safe_door_destroyed show
+	} else {
+		iprintlnbold "[localized_mohu_common_no_explosives]"
+	}
+end
+
+take_safe_content:
+	$safe_content remove
+	$player playsound pickup_papers
+	
+	level.cur_obj = 4
+	waitthread global/objectives.scr::add_objectives 4 3 "[localized_mohu_m4l2_4]"
+	waitthread mark_done
+	waitthread point_to_oldest
+end
+
+valhalla_found:
+	iprintlnbold "[localized_mohu_m4l2_6]"
+	
+	$valhalla_found remove
+end
+
+endlevel:
+	// Vérifie que les objectifs 1 à 4 sont tous atteints
+	local.all_done = 1
+	local.i = 1
+	while (local.i <= 4) {
+		if (level.obj_done[local.i] == 0) {
+			local.all_done = 0
+		}
+		local.i++
+	}
+
+	if (local.all_done == 1) {
+		level.cur_obj = 5
+		waitthread global/objectives.scr::add_objectives 5 3 "[localized_mohu_m4l2_5]" $endlevel.origin
+		waitthread mark_done
+		exec global/missioncomplete.scr test_MOHU_M4L3 1
+	} else {
+		if (level.printallobjectives_not_reached == 0) {
+			level.printallobjectives_not_reached = 1
+			iprintlnbold "[localized_mohu_common_objectives_not_reached]"
+			waitthread wait_printable_objectives_not_reached
+		}	
+	}
+end
+
+// Temps d'attente avant de réafficher le message localized_mohu_common_objectives_not_reached
+wait_printable_objectives_not_reached:
+	wait 10
+	level.printallobjectives_not_reached = 0
+end
+
+// ---------------------------------------------------------------
+// Fonctions utilitaires
+// ---------------------------------------------------------------
+
+// Enregistre level.cur_obj dans l'ordre d'apparition
+queue_objective:
+	level.obj_order[level.obj_order_count] = level.cur_obj
+	level.obj_order_count++
+end
+
+// Marque level.cur_obj comme atteint
+mark_done:
+	level.obj_done[level.cur_obj] = 1
+end
+
+// Place le curseur sur l'objectif non atteint le plus ancien
+// (l'ouverture du coffre, objectif 4, n'est visée qu'en dernier recours)
+point_to_oldest:
+	local.found = 0
+	local.target = 0
+	local.i = 0
+	
+	while (local.i < level.obj_order_count && local.found == 0) {
+		local.n = level.obj_order[local.i]
+		if (level.obj_done[local.n] == 0) {
+			local.target = local.n
+			local.found = 1
+		}
+		local.i++
+	}
+
+	if (local.found == 1) {
+		level.cursor_obj = local.target
+		waitthread global/objectives.scr::current_objectives level.cursor_obj
+	}
+end

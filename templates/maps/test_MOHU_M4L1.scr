@@ -1,0 +1,50 @@
+main:
+    exec global/exploder.scr
+	exec global/ai.scr
+    exec global/ambient.scr test_MOHU_M4L1
+    exec global/loadout.scr maps/m4l2.scr
+    
+    level waittill prespawn
+	// Son
+    soundtrack music/MOHU_M4L1.mus
+
+    level waittill spawn
+    // Objectifs
+    waitthread global/objectives.scr::add_objectives 1 2 "[localized_mohu_m4l1_1]" $bomb1.origin
+    waitthread global/objectives.scr::current_objectives 1
+
+    // Inventaire
+    waitthread global/items.scr::add_item "explosive"
+	level.explosivecount = 20
+	level.flags[explosives] = 1
+
+    wait 4
+    $player stufftext "tmstartloop sound/music/mus_01a_suspense.mp3"
+
+    thread objective1
+end
+
+objective1:
+    $bomb1_trigger waittill trigger
+    $bomb1 model "animate/explosive.tik"
+    $bomb1 playsound plantbomb
+	$bomb1 loopsound bombtick
+	
+	$player stopwatch 5
+	wait 5
+	$player stoploopsound bombtick
+
+	$bomb1 stoploopsound bombtick
+    $bomb1 remove
+    waitthread global/exploder.scr::explode 1
+    radiusdamage $hurtobject1 256 384
+	
+	thread levelend
+end
+
+levelend:
+    waitthread global/objectives.scr::add_objectives 1 3 "[localized_mohu_m4l1_2]" $bomb1.origin
+    waitthread global/objectives.scr::current_objectives 0
+    wait 4
+    exec global/missioncomplete.scr test_MOHU_M4L2 1
+end
