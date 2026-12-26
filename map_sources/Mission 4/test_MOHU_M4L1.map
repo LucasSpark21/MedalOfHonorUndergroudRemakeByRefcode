@@ -6,6 +6,8 @@
 "ambientlight" "10 10 10"
 "suncolor" "60 60 60"
 "classname" "worldspawn"
+"testanim" "idle"
+"message" "Ascent to the Castle"
 // brush 0
 {
 ( 1161.051758 -696.386230 16 ) ( 1132.767578 -668.101990 16 ) ( 1127.110596 -673.759033 16 ) common/nodraw 0 0 0.00 1 1 536870912 2224 0 
