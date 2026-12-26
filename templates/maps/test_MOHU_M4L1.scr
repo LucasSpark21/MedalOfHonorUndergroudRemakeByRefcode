@@ -20,12 +20,9 @@ main:
 
     wait 4
     $player stufftext "tmstartloop sound/music/mus_01a_suspense.mp3"
-
-    thread objective1
 end
 
-objective1:
-    $bomb1_trigger waittill trigger
+blow_power:
     $bomb1 model "animate/explosive.tik"
     $bomb1 playsound plantbomb
 	$bomb1 loopsound bombtick

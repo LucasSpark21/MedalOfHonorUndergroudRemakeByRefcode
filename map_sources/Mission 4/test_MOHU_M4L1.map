@@ -2049,7 +2049,6 @@
 // entity 27
 {
 "angle" "270"
-"$trigger_name" "bomb1_trigger"
 "targetname" "bomb1"
 "testanim" "idle"
 "model" "items/pulse_explosive.tik"
@@ -2058,9 +2057,9 @@
 }
 // entity 28
 {
-"targetname" "bomb1_trigger"
-"setthread" "blowtrain"
-"classname" "trigger_use"
+"targetname" "blow_power"
+"setthread" "blow_power"
+"classname" "trigger_useonce"
 "#set" "1"
 // brush 0
 {
