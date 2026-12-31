@@ -1,20 +1,22 @@
 // Script de survol et de bombardement
-// EntitÃ©s Ã  crÃ©er dans le .map :
-//  - info_splinepath de dÃ©part A, avec targetname "bomberpath" et #set 105
-//  - info_splinepath B et C, reliÃ©s par la clÃ© target (A -> B -> C)
-//  - un point "bomber" (targetname "bomber", mÃªme #set 105) placÃ© au-dessus de la zone Ã  bombarder
-//  - une clÃ© mdl sur A, par exemple "vehicles/p47fly.tik"
+// Entités à créer dans le .map :
+//  - info_splinepath de départ A, avec targetname "bomberpath" et #set 105
+//  - info_splinepath B et C, reliés par la clé target (A -> B -> C)
+//  - un point "bomber" (targetname "bomber", même #set 105) placé au-dessus de la zone à bombarder
+//  - une clé mdl sur A, par exemple "vehicles/p47fly.tik"
 main:
 level waittill prespawn
 	exec global/exploder.scr
 	exec global/ai.scr
 
-    // Initialisation des lumiÃ¨res
+    // Initialisation des lumières
     $lamp_01 hide
 
 level waittill spawn
 	// Armes
+	$player item weapons/silencedpistol.tik
 	$player ammo pistol 24
+	$player useweaponclass pistol
 	
 	// Son
 	$player stufftext "tmstartloop sound/music/MOHU_Road_to_Tobruk.mp3"
@@ -37,18 +39,18 @@ switch_lights:
 
 
     // Message de confirmation (facultatif)
-    iprintln "Lampes allumÃ©es !"
+    iprintln "Lampes allumées !"
 end
 
 /*
 avions_qui_passent_1:
     exec global/bomber.scr
 	thread bombrun
-		// DÃ©lai avant le premier passage
+		// Délai avant le premier passage
 	wait 5
 
 	// Lance l'avion sur le trajet A -> B -> C et largue les bombes
-	// sur le point "bomber" qui porte le mÃªme #set (105)
+	// sur le point "bomber" qui porte le même #set (105)
 	thread global/bomber.scr::bomb 105
 
 	// Second passage optionnel, avec un autre #set
@@ -59,10 +61,10 @@ avions_qui_passent_1:
 end
 */
 /*
-Trajet : l'avion suit les info_splinepath reliÃ©s, du point portant bomberpath jusqu'Ã  C.
-Zone bombardÃ©e : les bombes tombent Ã  la position du point bomber qui partage le mÃªme #set. Placez-le donc sur la zone visÃ©e.
-DÃ©clenchement : la commande bomb lance l'avion une seule fois. Si vous voulez un dÃ©clenchement par le joueur, utilisez un trigger_multiple avec targetname bombertrigger et le mÃªme #set.
-NumÃ©ros : Ã©vitez les #set 100 Ã  103, dÃ©jÃ  utilisÃ©s par le planesflyby de votre autre script.
+Trajet : l'avion suit les info_splinepath reliés, du point portant bomberpath jusqu'à C.
+Zone bombardée : les bombes tombent à la position du point bomber qui partage le même #set. Placez-le donc sur la zone visée.
+Déclenchement : la commande bomb lance l'avion une seule fois. Si vous voulez un déclenchement par le joueur, utilisez un trigger_multiple avec targetname bombertrigger et le même #set.
+Numéros : évitez les #set 100 à 103, déjà utilisés par le planesflyby de votre autre script.
 */
 
 endlevel:
