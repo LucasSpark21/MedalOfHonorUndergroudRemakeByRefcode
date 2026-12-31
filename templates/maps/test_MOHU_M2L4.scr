@@ -1,0 +1,73 @@
+// Script de survol et de bombardement
+// Entités à créer dans le .map :
+//  - info_splinepath de départ A, avec targetname "bomberpath" et #set 105
+//  - info_splinepath B et C, reliés par la clé target (A -> B -> C)
+//  - un point "bomber" (targetname "bomber", même #set 105) placé au-dessus de la zone à bombarder
+//  - une clé mdl sur A, par exemple "vehicles/p47fly.tik"
+main:
+level waittill prespawn
+	exec global/exploder.scr
+	exec global/ai.scr
+//	exec global/ambient.scr m2l2a
+
+    // Initialisation des lumières
+    $lamp_01 hide
+
+level waittill spawn
+	// Armes
+	$player item weapons/silencedpistol.tik
+	$player ammo pistol 24
+	$player useweaponclass pistol
+	
+	
+	// Son
+	$player stufftext "tmstartloop sound/music/MOHU_Road_to_Tobruk.mp3"
+	soundtrack music/MOHU_M2L4.mus
+	
+	// Objectifs
+	//waitthread global/objectives.scr::add_objectives 1 2 "[localized_mohu_m2l4_1]"
+	waitthread global/objectives.scr::add_objectives 2 2 "[localized_mohu_m2l4_2]" $switch_lights.origin
+	waitthread global/objectives.scr::add_objectives 3 2 "[localized_mohu_m2l4_3]" $endlevel.origin
+	waitthread global/objectives.scr::current_objectives 2 //1
+end
+
+switch_lights:
+    // "Allumer les lampes"
+	$switch_lights playsound alarm_switch
+
+	wait 1
+	waitthread global/objectives.scr::add_objectives 2 3 "[localized_mohu_m2l4_2]"
+	waitthread global/objectives.scr::current_objectives 3
+	
+	   
+	
+    // Message de confirmation (facultatif)
+    iprintln "Lampes allumées !"
+end
+
+avions_qui_passent_1:
+    exec global/bomber.scr
+	thread bombrun
+		// Délai avant le premier passage
+	wait 5
+
+	// Lance l'avion sur le trajet A -> B -> C et largue les bombes
+	// sur le point "bomber" qui porte le même #set (105)
+	thread global/bomber.scr::bomb 105
+
+	// Second passage optionnel, avec un autre #set
+	// wait 30
+	// thread global/bomber.scr::bomb 106
+
+	/*
+Trajet : l'avion suit les info_splinepath reliés, du point portant bomberpath jusqu'à C.
+Zone bombardée : les bombes tombent à la position du point bomber qui partage le même #set. Placez-le donc sur la zone visée.
+Déclenchement : la commande bomb lance l'avion une seule fois. Si vous voulez un déclenchement par le joueur, utilisez un trigger_multiple avec targetname bombertrigger et le même #set.
+Numéros : évitez les #set 100 à 103, déjà utilisés par le planesflyby de votre autre script.
+	*/
+end
+
+endlevel:
+	waitthread global/objectives.scr::add_objectives 1 3 "[localized_mohu_m2l4_1]" $endlevel.origin
+	exec global/missioncomplete.scr test_MOHU_M4L1 1
+end

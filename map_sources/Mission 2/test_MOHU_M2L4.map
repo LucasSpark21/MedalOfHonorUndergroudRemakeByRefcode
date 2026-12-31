@@ -10440,7 +10440,7 @@
 {
 ( -2524 548 -64 ) ( -3052 548 -64 ) ( -3052 228 -64 ) common/nodraw 0 48 0.00 1 1 536870912 2224 0 
 ( -3086 228 144 ) ( -3086 548 144 ) ( -2558 548 144 ) mohtest/argentowr1 -48 -40 90.00 1 1 0 0 0 
-( -102 512 32 ) ( 426 512 32 ) ( 426 512 24 ) common/nodraw 0 0 0.00 1 1 536870912 2224 0 
+( -85 480 32 ) ( 443 480 32 ) ( 443 480 24 ) common/nodraw 0 0 0.00 1 1 536870912 2224 0 
 ( -3392 -2228 38 ) ( -3392 -1908 38 ) ( -3392 -1908 30 ) mohtest/argentowr1 -48 12 0.00 1 1 0 0 0 
 ( -3518 928 144 ) ( -3518 928 -64 ) ( -3454 928 -64 ) mohtest/argentowr1 16 -31 0.00 1 1 0 0 0 
 ( -3424 1628 -64 ) ( -3424 1628 144 ) ( -3424 512 144 ) mohtest/argentowr1 -48 -31 0.00 1 1 0 0 0 
@@ -11367,57 +11367,71 @@
 }
 // entity 1
 {
-"light" "20"
-"classname" "light"
-"origin" "-4368 7745 67"
-"_color" "1.000000 0.925490 0.623529"
+"setthread" "endlevel"
+"classname" "trigger_multiple"
+// brush 0
+{
+( -4080.698242 54.225922 -96 ) ( -4480.801758 -176.774124 -96 ) ( -4053.302246 -917.225830 -96 ) common/trigger 0 0 0.00 1 1 0 128 0 
+( -4053.302246 -938.225830 404 ) ( -4480.801758 -197.774124 404 ) ( -4080.698242 33.225922 404 ) common/trigger 0 0 0.00 1 1 0 128 0 
+( -4021.302246 -896.225830 310 ) ( -3621.198242 -665.225830 310 ) ( -3621.198242 -665.225830 278 ) common/trigger 0 0 0.00 1 1 0 128 0 
+( -3781.198242 -797.225830 310 ) ( -4208.698242 -56.774078 310 ) ( -4208.698242 -56.774078 278 ) common/trigger 0 0 0.00 1 1 0 128 0 
+( -4396.698242 546.225952 -64 ) ( -4796.801758 315.225891 -64 ) ( -4796.801758 315.225891 -96 ) common/trigger 0 0 0.00 1 1 0 128 0 
+( -4541.801758 223.225891 -64 ) ( -4114.302246 -517.225830 -64 ) ( -4114.302246 -517.225830 -96 ) common/trigger 0 0 0.00 1 1 0 128 0 
+}
 }
 // entity 2
 {
+"light" "20"
+"classname" "light"
+"origin" "-4368 7745 67"
+"_color" "1.000000 0.925490 0.623529"
+}
+// entity 3
+{
 "classname" "light"
 "origin" "-4368 7745 83"
 "light" "10"
 }
-// entity 3
+// entity 4
 {
 "light" "20"
 "classname" "light"
 "origin" "-4368 7745 67"
 "_color" "1.000000 0.925490 0.623529"
 }
-// entity 4
+// entity 5
 {
 "classname" "light"
 "origin" "-4368 7745 83"
 "light" "10"
 }
-// entity 5
+// entity 6
 {
 "light" "20"
 "classname" "light"
 "origin" "-4552 7745 171"
 "_color" "1.000000 0.925490 0.623529"
-}
-// entity 6
-{
-"classname" "light"
-"origin" "-4552 7745 187"
-"light" "10"
 }
 // entity 7
 {
+"classname" "light"
+"origin" "-4552 7745 187"
+"light" "10"
+}
+// entity 8
+{
 "light" "20"
 "classname" "light"
 "origin" "-4552 7745 171"
 "_color" "1.000000 0.925490 0.623529"
 }
-// entity 8
+// entity 9
 {
 "classname" "light"
 "origin" "-4552 7745 187"
 "light" "10"
 }
-// entity 9
+// entity 10
 {
 "classname" "script_model"
 "model" ""
@@ -11426,13 +11440,13 @@
 "origin" "99999 99999 99999"
 "angles" "0 0 180"
 }
-// entity 10
+// entity 11
 {
 "angle" "180"
 "origin" "-4224 7744 -66"
 "classname" "info_player_start"
 }
-// entity 11
+// entity 12
 {
 "angle" "270"
 "origin" "-4368.00 -63.00 -64.00"
@@ -11440,15 +11454,6 @@
 "model" "vehicles/stuka_dsrt_prop.tik"
 "scale" "1.0"
 "classname" "vehicle_german_airplane-stuka-desertcamo"
-}
-// entity 12
-{
-"radius" "60"
-"classname" "light"
-"origin" "-3918 -729 52"
-"_color" "1.000000 0.925197 0.796850"
-"light" "60"
-"spawnflags" "2"
 }
 // entity 13
 {
@@ -11461,6 +11466,15 @@
 }
 // entity 14
 {
+"radius" "60"
+"classname" "light"
+"origin" "-3918 -729 52"
+"_color" "1.000000 0.925197 0.796850"
+"light" "60"
+"spawnflags" "2"
+}
+// entity 15
+{
 "classname" "trigger_use"
 "$targetname" "door_locked"
 "$type" "metal"
@@ -11474,7 +11488,7 @@
 ( -3844 -721 32 ) ( -3844 -753 32 ) ( -3844 -753 0 ) notexture -56 -32 0.00 1 1 0 0 0 
 }
 }
-// entity 15
+// entity 16
 {
 "classname" "light"
 "origin" "-3247 -717 207"
@@ -11482,7 +11496,7 @@
 "light" "25"
 "spawnflags" "2"
 }
-// entity 16
+// entity 17
 {
 "classname" "light"
 "origin" "-3247 -717 87"
@@ -11490,7 +11504,7 @@
 "light" "80"
 "spawnflags" "0"
 }
-// entity 17
+// entity 18
 {
 "classname" "light"
 "origin" "-3440 -716 207"
@@ -11498,7 +11512,7 @@
 "light" "25"
 "spawnflags" "2"
 }
-// entity 18
+// entity 19
 {
 "classname" "light"
 "origin" "-3440 -716 87"
@@ -11506,7 +11520,7 @@
 "light" "80"
 "spawnflags" "0"
 }
-// entity 19
+// entity 20
 {
 "classname" "light"
 "origin" "-3648 -716 207"
@@ -11514,7 +11528,7 @@
 "light" "25"
 "spawnflags" "2"
 }
-// entity 20
+// entity 21
 {
 "classname" "light"
 "origin" "-3648 -716 87"
@@ -11522,7 +11536,7 @@
 "light" "80"
 "spawnflags" "0"
 }
-// entity 21
+// entity 22
 {
 "radius" "60"
 "classname" "light"
@@ -11532,7 +11546,7 @@
 "spawnflags" "2"
 "overbright_range" ".5"
 }
-// entity 22
+// entity 23
 {
 "classname" "vehicle_german_airplane-stuka-desertcamo"
 "scale" "1.0"
@@ -11542,7 +11556,7 @@
 "$targetname" "airplane2"
 "angle" "180"
 }
-// entity 23
+// entity 24
 {
 "classname" "trigger_use"
 "$targetname" "door_locked"
@@ -11557,7 +11571,7 @@
 ( -3844 -721 32 ) ( -3844 -753 32 ) ( -3844 -753 0 ) notexture -56 -32 0.00 1 1 0 0 0 
 }
 }
-// entity 24
+// entity 25
 {
 "classname" "light"
 "origin" "-3247 -717 207"
@@ -11565,7 +11579,7 @@
 "light" "25"
 "spawnflags" "2"
 }
-// entity 25
+// entity 26
 {
 "classname" "light"
 "origin" "-3247 -717 87"
@@ -11573,7 +11587,7 @@
 "light" "80"
 "spawnflags" "0"
 }
-// entity 26
+// entity 27
 {
 "classname" "light"
 "origin" "-3440 -716 207"
@@ -11581,7 +11595,7 @@
 "light" "25"
 "spawnflags" "2"
 }
-// entity 27
+// entity 28
 {
 "classname" "light"
 "origin" "-3440 -716 87"
@@ -11589,7 +11603,7 @@
 "light" "80"
 "spawnflags" "0"
 }
-// entity 28
+// entity 29
 {
 "classname" "light"
 "origin" "-3648 -716 207"
@@ -11597,7 +11611,7 @@
 "light" "25"
 "spawnflags" "2"
 }
-// entity 29
+// entity 30
 {
 "classname" "light"
 "origin" "-3648 -716 87"
@@ -11605,7 +11619,7 @@
 "light" "80"
 "spawnflags" "0"
 }
-// entity 30
+// entity 31
 {
 "radius" "60"
 "classname" "light"
@@ -11615,7 +11629,7 @@
 "spawnflags" "2"
 "overbright_range" ".5"
 }
-// entity 31
+// entity 32
 {
 "classname" "script_object"
 // brush 0
@@ -11646,7 +11660,7 @@
 ( -3830 -1045 -37 ) ( -3838 -1042 -41 ) ( -3830 -1042 -41 ) german/wheel_side -11 98 0.00 1 1 0 32768 0 
 }
 }
-// entity 32
+// entity 33
 {
 "classname" "script_object"
 // brush 0
@@ -11677,7 +11691,7 @@
 ( -3830 -742 -37 ) ( -3838 -739 -41 ) ( -3830 -739 -41 ) german/wheel_side -11 98 0.00 1 1 0 32768 0 
 }
 }
-// entity 33
+// entity 34
 {
 "classname" "script_object"
 // brush 0
@@ -11708,7 +11722,7 @@
 ( -3818 -742 -37 ) ( -3826 -739 -41 ) ( -3818 -739 -41 ) german/wheel_side -23 98 0.00 1 1 0 32768 0 
 }
 }
-// entity 34
+// entity 35
 {
 "classname" "script_object"
 // brush 0
@@ -11739,7 +11753,7 @@
 ( -3838 -700 -37 ) ( -3846 -697 -41 ) ( -3838 -697 -41 ) german/wheel_side -3 98 0.00 1 1 0 32768 0 
 }
 }
-// entity 35
+// entity 36
 {
 "classname" "script_object"
 // brush 0
@@ -11770,7 +11784,7 @@
 ( -3838 -393 -37 ) ( -3846 -390 -41 ) ( -3838 -390 -41 ) german/wheel_side -3 98 0.00 1 1 0 32768 0 
 }
 }
-// entity 36
+// entity 37
 {
 "classname" "script_object"
 // brush 0
@@ -11801,7 +11815,7 @@
 ( -3826 -393 -37 ) ( -3834 -390 -41 ) ( -3826 -390 -41 ) german/wheel_side -15 98 0.00 1 1 0 32768 0 
 }
 }
-// entity 37
+// entity 38
 {
 "classname" "script_object"
 // brush 0
@@ -11832,7 +11846,7 @@
 ( -3826 -700 -37 ) ( -3834 -697 -41 ) ( -3826 -697 -41 ) german/wheel_side -15 98 0.00 1 1 0 32768 0 
 }
 }
-// entity 38
+// entity 39
 {
 "classname" "light"
 "origin" "-2977 -49 474"
@@ -11840,7 +11854,7 @@
 "_color" "0.701961 0.600000 0.301961"
 "spawnflags" "2"
 }
-// entity 39
+// entity 40
 {
 "classname" "light"
 "origin" "-2864 -242 584"
@@ -11848,14 +11862,14 @@
 "light" "30"
 "spawnflags" "2"
 }
-// entity 40
+// entity 41
 {
 "classname" "light"
 "origin" "-2864 -242 514"
 "_color" "0.701961 0.600000 0.301961"
 "light" "60"
 }
-// entity 41
+// entity 42
 {
 "classname" "light"
 "origin" "-2978 -50 579"
@@ -11863,21 +11877,21 @@
 "_color" "1.000000 1.000000 0.768627"
 "spawnflags" "2"
 }
-// entity 42
+// entity 43
 {
 "classname" "light"
 "origin" "-2855 60 499"
 "light" "50"
 "_color" "0.701961 0.600000 0.301961"
 }
-// entity 43
+// entity 44
 {
 "classname" "light"
 "origin" "-2734 60 566"
 "light" "25"
 "_color" "1.000000 1.000000 0.768627"
 }
-// entity 44
+// entity 45
 {
 "classname" "light"
 "origin" "-3168 62 584"
@@ -11885,21 +11899,21 @@
 "light" "30"
 "spawnflags" "2"
 }
-// entity 45
+// entity 46
 {
 "classname" "light"
 "origin" "-3168 62 514"
 "_color" "0.701961 0.600000 0.301961"
 "light" "60"
 }
-// entity 46
+// entity 47
 {
 "classname" "light"
 "origin" "-2560 64 514"
 "_color" "0.701961 0.600000 0.301961"
 "light" "60"
 }
-// entity 47
+// entity 48
 {
 "classname" "light"
 "origin" "-2977 175 474"
@@ -11907,7 +11921,7 @@
 "_color" "0.701961 0.600000 0.301961"
 "spawnflags" "2"
 }
-// entity 48
+// entity 49
 {
 "classname" "light"
 "origin" "-2978 174 579"
@@ -11915,14 +11929,14 @@
 "_color" "1.000000 1.000000 0.768627"
 "spawnflags" "2"
 }
-// entity 49
+// entity 50
 {
 "classname" "light"
 "origin" "-2753 175 474"
 "light" "50"
 "_color" "0.701961 0.600000 0.301961"
 }
-// entity 50
+// entity 51
 {
 "classname" "light"
 "origin" "-2754 174 579"
@@ -11930,7 +11944,7 @@
 "_color" "1.000000 1.000000 0.768627"
 "spawnflags" "2"
 }
-// entity 51
+// entity 52
 {
 "classname" "light"
 "origin" "-2753 -49 474"
@@ -11938,7 +11952,7 @@
 "_color" "0.701961 0.600000 0.301961"
 "spawnflags" "2"
 }
-// entity 52
+// entity 53
 {
 "classname" "light"
 "origin" "-2754 -50 579"
@@ -11946,7 +11960,7 @@
 "_color" "1.000000 1.000000 0.768627"
 "spawnflags" "2"
 }
-// entity 53
+// entity 54
 {
 "angle" "270"
 "origin" "-4368.00 -63.00 -64.00"
@@ -11954,15 +11968,6 @@
 "model" "vehicles/stuka_dsrt_prop.tik"
 "scale" "1.0"
 "classname" "vehicle_german_airplane-stuka-desertcamo"
-}
-// entity 54
-{
-"radius" "60"
-"classname" "light"
-"origin" "-3918 -729 52"
-"_color" "1.000000 0.925197 0.796850"
-"light" "60"
-"spawnflags" "2"
 }
 // entity 55
 {
@@ -11975,6 +11980,15 @@
 }
 // entity 56
 {
+"radius" "60"
+"classname" "light"
+"origin" "-3918 -729 52"
+"_color" "1.000000 0.925197 0.796850"
+"light" "60"
+"spawnflags" "2"
+}
+// entity 57
+{
 "classname" "trigger_use"
 "$targetname" "door_locked"
 "$type" "metal"
@@ -11988,7 +12002,7 @@
 ( -3844 -721 32 ) ( -3844 -753 32 ) ( -3844 -753 0 ) notexture -56 -32 0.00 1 1 0 0 0 
 }
 }
-// entity 57
+// entity 58
 {
 "classname" "light"
 "origin" "-3247 -717 207"
@@ -11996,7 +12010,7 @@
 "light" "25"
 "spawnflags" "2"
 }
-// entity 58
+// entity 59
 {
 "classname" "light"
 "origin" "-3247 -717 87"
@@ -12004,7 +12018,7 @@
 "light" "80"
 "spawnflags" "0"
 }
-// entity 59
+// entity 60
 {
 "classname" "light"
 "origin" "-3440 -716 207"
@@ -12012,7 +12026,7 @@
 "light" "25"
 "spawnflags" "2"
 }
-// entity 60
+// entity 61
 {
 "classname" "light"
 "origin" "-3440 -716 87"
@@ -12020,7 +12034,7 @@
 "light" "80"
 "spawnflags" "0"
 }
-// entity 61
+// entity 62
 {
 "classname" "light"
 "origin" "-3648 -716 207"
@@ -12028,7 +12042,7 @@
 "light" "25"
 "spawnflags" "2"
 }
-// entity 62
+// entity 63
 {
 "classname" "light"
 "origin" "-3648 -716 87"
@@ -12036,7 +12050,7 @@
 "light" "80"
 "spawnflags" "0"
 }
-// entity 63
+// entity 64
 {
 "radius" "60"
 "classname" "light"
@@ -12046,7 +12060,7 @@
 "spawnflags" "2"
 "overbright_range" ".5"
 }
-// entity 64
+// entity 65
 {
 "classname" "vehicle_german_airplane-stuka-desertcamo"
 "scale" "1.0"
@@ -12056,7 +12070,7 @@
 "$targetname" "airplane2"
 "angle" "180"
 }
-// entity 65
+// entity 66
 {
 "classname" "trigger_use"
 "$targetname" "door_locked"
@@ -12071,7 +12085,7 @@
 ( -3844 -721 32 ) ( -3844 -753 32 ) ( -3844 -753 0 ) notexture -56 -32 0.00 1 1 0 0 0 
 }
 }
-// entity 66
+// entity 67
 {
 "classname" "light"
 "origin" "-3247 -717 207"
@@ -12079,7 +12093,7 @@
 "light" "25"
 "spawnflags" "2"
 }
-// entity 67
+// entity 68
 {
 "classname" "light"
 "origin" "-3247 -717 87"
@@ -12087,7 +12101,7 @@
 "light" "80"
 "spawnflags" "0"
 }
-// entity 68
+// entity 69
 {
 "classname" "light"
 "origin" "-3440 -716 207"
@@ -12095,7 +12109,7 @@
 "light" "25"
 "spawnflags" "2"
 }
-// entity 69
+// entity 70
 {
 "classname" "light"
 "origin" "-3440 -716 87"
@@ -12103,7 +12117,7 @@
 "light" "80"
 "spawnflags" "0"
 }
-// entity 70
+// entity 71
 {
 "classname" "light"
 "origin" "-3648 -716 207"
@@ -12111,7 +12125,7 @@
 "light" "25"
 "spawnflags" "2"
 }
-// entity 71
+// entity 72
 {
 "classname" "light"
 "origin" "-3648 -716 87"
@@ -12119,7 +12133,7 @@
 "light" "80"
 "spawnflags" "0"
 }
-// entity 72
+// entity 73
 {
 "radius" "60"
 "classname" "light"
@@ -12129,7 +12143,7 @@
 "spawnflags" "2"
 "overbright_range" ".5"
 }
-// entity 73
+// entity 74
 {
 "classname" "script_object"
 // brush 0
@@ -12160,7 +12174,7 @@
 ( -3830 -1045 -37 ) ( -3838 -1042 -41 ) ( -3830 -1042 -41 ) german/wheel_side -11 98 0.00 1 1 0 32768 0 
 }
 }
-// entity 74
+// entity 75
 {
 "classname" "script_object"
 // brush 0
@@ -12191,7 +12205,7 @@
 ( -3830 -742 -37 ) ( -3838 -739 -41 ) ( -3830 -739 -41 ) german/wheel_side -11 98 0.00 1 1 0 32768 0 
 }
 }
-// entity 75
+// entity 76
 {
 "classname" "script_object"
 // brush 0
@@ -12222,7 +12236,7 @@
 ( -3818 -742 -37 ) ( -3826 -739 -41 ) ( -3818 -739 -41 ) german/wheel_side -23 98 0.00 1 1 0 32768 0 
 }
 }
-// entity 76
+// entity 77
 {
 "classname" "script_object"
 // brush 0
@@ -12253,7 +12267,7 @@
 ( -3838 -700 -37 ) ( -3846 -697 -41 ) ( -3838 -697 -41 ) german/wheel_side -3 98 0.00 1 1 0 32768 0 
 }
 }
-// entity 77
+// entity 78
 {
 "classname" "script_object"
 // brush 0
@@ -12284,7 +12298,7 @@
 ( -3838 -393 -37 ) ( -3846 -390 -41 ) ( -3838 -390 -41 ) german/wheel_side -3 98 0.00 1 1 0 32768 0 
 }
 }
-// entity 78
+// entity 79
 {
 "classname" "script_object"
 // brush 0
@@ -12315,7 +12329,7 @@
 ( -3826 -393 -37 ) ( -3834 -390 -41 ) ( -3826 -390 -41 ) german/wheel_side -15 98 0.00 1 1 0 32768 0 
 }
 }
-// entity 79
+// entity 80
 {
 "classname" "script_object"
 // brush 0
@@ -12346,7 +12360,7 @@
 ( -3826 -700 -37 ) ( -3834 -697 -41 ) ( -3826 -697 -41 ) german/wheel_side -15 98 0.00 1 1 0 32768 0 
 }
 }
-// entity 80
+// entity 81
 {
 "classname" "light"
 "origin" "-2977 -49 474"
@@ -12354,7 +12368,7 @@
 "_color" "0.701961 0.600000 0.301961"
 "spawnflags" "2"
 }
-// entity 81
+// entity 82
 {
 "classname" "light"
 "origin" "-2864 -242 584"
@@ -12362,14 +12376,14 @@
 "light" "30"
 "spawnflags" "2"
 }
-// entity 82
+// entity 83
 {
 "classname" "light"
 "origin" "-2864 -242 514"
 "_color" "0.701961 0.600000 0.301961"
 "light" "60"
 }
-// entity 83
+// entity 84
 {
 "classname" "light"
 "origin" "-2978 -50 579"
@@ -12377,21 +12391,21 @@
 "_color" "1.000000 1.000000 0.768627"
 "spawnflags" "2"
 }
-// entity 84
+// entity 85
 {
 "classname" "light"
 "origin" "-2855 60 499"
 "light" "50"
 "_color" "0.701961 0.600000 0.301961"
 }
-// entity 85
+// entity 86
 {
 "classname" "light"
 "origin" "-2734 60 566"
 "light" "25"
 "_color" "1.000000 1.000000 0.768627"
 }
-// entity 86
+// entity 87
 {
 "classname" "light"
 "origin" "-3168 62 584"
@@ -12399,21 +12413,21 @@
 "light" "30"
 "spawnflags" "2"
 }
-// entity 87
+// entity 88
 {
 "classname" "light"
 "origin" "-3168 62 514"
 "_color" "0.701961 0.600000 0.301961"
 "light" "60"
 }
-// entity 88
+// entity 89
 {
 "classname" "light"
 "origin" "-2560 64 514"
 "_color" "0.701961 0.600000 0.301961"
 "light" "60"
 }
-// entity 89
+// entity 90
 {
 "classname" "light"
 "origin" "-2977 175 474"
@@ -12421,7 +12435,7 @@
 "_color" "0.701961 0.600000 0.301961"
 "spawnflags" "2"
 }
-// entity 90
+// entity 91
 {
 "classname" "light"
 "origin" "-2978 174 579"
@@ -12429,14 +12443,14 @@
 "_color" "1.000000 1.000000 0.768627"
 "spawnflags" "2"
 }
-// entity 91
+// entity 92
 {
 "classname" "light"
 "origin" "-2753 175 474"
 "light" "50"
 "_color" "0.701961 0.600000 0.301961"
 }
-// entity 92
+// entity 93
 {
 "classname" "light"
 "origin" "-2754 174 579"
@@ -12444,7 +12458,7 @@
 "_color" "1.000000 1.000000 0.768627"
 "spawnflags" "2"
 }
-// entity 93
+// entity 94
 {
 "classname" "light"
 "origin" "-2753 -49 474"
@@ -12452,7 +12466,7 @@
 "_color" "0.701961 0.600000 0.301961"
 "spawnflags" "2"
 }
-// entity 94
+// entity 95
 {
 "classname" "light"
 "origin" "-2754 -50 579"
@@ -12460,7 +12474,7 @@
 "_color" "1.000000 1.000000 0.768627"
 "spawnflags" "2"
 }
-// entity 95
+// entity 96
 {
 "angle" "90"
 "origin" "-1667.00 -67.00 -56.00"
@@ -12469,7 +12483,40 @@
 "scale" "1.0"
 "classname" "turretweapon_german_20mmflak"
 }
-// entity 96
+// entity 97
+{
+"targetname" "switch_lights"
+"setthread" "switch_lights"
+"classname" "trigger_useonce"
+// brush 0
+{
+( -2854 -25 456 ) ( -2891 -25 456 ) ( -2891 -61 456 ) common/trigger 21 -16 0.00 1 1 0 128 0 
+( -2925 -61 528 ) ( -2925 -25 528 ) ( -2888 -25 528 ) common/trigger 21 -16 0.00 1 1 0 128 0 
+( -2686 -176 538 ) ( -2649 -176 538 ) ( -2649 -176 38 ) common/trigger 21 6 0.00 1 1 0 128 0 
+( -2650 -180 984 ) ( -2650 -144 984 ) ( -2650 -144 484 ) common/trigger 16 6 0.00 1 1 0 128 0 
+( -2659 -128 538 ) ( -2696 -128 538 ) ( -2696 -128 38 ) common/trigger 21 6 0.00 1 1 0 128 0 
+( -2715 -58 528 ) ( -2715 -94 528 ) ( -2715 -94 28 ) common/trigger 16 6 0.00 1 1 0 128 0 
+}
+}
+// entity 98
+{
+"angle" "90"
+"origin" "-2680.35 -182.00 489.11"
+"testanim" "idle"
+"model" "static/switch2.tik"
+"scale" "1.0"
+"classname" "static_item_switch2"
+}
+// entity 99
+{
+"angle" "90"
+"origin" "-2681.00 -171.00 490.00"
+"testanim" "idle"
+"model" "static/switch1.tik"
+"scale" "1.0"
+"classname" "static_item_switch1"
+}
+// entity 100
 {
 "classname" "vis_leafgroup"
 // brush 0
@@ -12482,7 +12529,7 @@
 ( -5064 7880 968 ) ( -5064 6992 968 ) ( -5064 6992 -384 ) common/vis 0 0 0.00 1 1 268435456 2448 0 
 }
 }
-// entity 97
+// entity 101
 {
 "classname" "detail"
 // brush 0
@@ -12495,7 +12542,7 @@
 ( -3797 -235 146 ) ( -3770 -208 146 ) ( -3784 -222 177 ) mohcommon/barbwire 2 -2 -180.00 1 -0.350006 204800 35328 0 
 }
 }
-// entity 98
+// entity 102
 {
 "classname" "detail"
 // brush 0
@@ -12506,67 +12553,6 @@
 ( -3766 -210 180 ) ( -3766 -218 180 ) ( -3766 -218 148 ) common/nodraw 48 4 -180.00 1 -1 536870912 2224 0 
 ( -3478 -208 180 ) ( -3450 -208 180 ) ( -3450 -208 148 ) mohcommon/secfence -116 181 0.00 0.625000 0.718750 204800 33312 0 
 ( -3606 -212 180 ) ( -3606 -204 180 ) ( -3606 -204 148 ) common/nodraw 48 4 -180.00 1 -1 536870912 2224 0 
-}
-}
-// entity 99
-{
-"classname" "func_group"
-// brush 0
-{
-( -3604 -236 180 ) ( -3608 -236 180 ) ( -3608 -204 148 ) das_boot/ironwall1 -128 128 0.00 0.250000 0.250000 0 32768 0 
-( -3604 -236 176 ) ( -3604 -236 180 ) ( -3604 -204 148 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
-( -3608 -236 176 ) ( -3604 -236 176 ) ( -3604 -212 148 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
-( -3608 -236 180 ) ( -3608 -236 176 ) ( -3608 -212 148 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
-( -3604 -236 176 ) ( -3608 -236 176 ) ( -3608 -236 180 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
-( -3608 -212 148 ) ( -3604 -212 148 ) ( -3604 -204 148 ) common/nodraw 32 48 -180.00 1 -1 536870912 2224 0 +surfaceparm detail 
-}
-// brush 1
-{
-( -3604 -212 136 ) ( -3604 -204 136 ) ( -3608 -204 136 ) common/nodraw 32 48 -180.00 1 -1 536870912 2224 0 +surfaceparm detail 
-( -3604 -204 148 ) ( -3604 -212 148 ) ( -3608 -212 148 ) common/nodraw 32 48 -180.00 1 -1 536870912 2224 0 +surfaceparm detail 
-( -3604 -204 136 ) ( -3604 -204 148 ) ( -3608 -204 148 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
-( -3608 -204 136 ) ( -3608 -204 148 ) ( -3608 -212 148 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
-( -3604 -212 148 ) ( -3604 -212 136 ) ( -3608 -212 136 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
-( -3604 -204 148 ) ( -3604 -204 136 ) ( -3604 -212 136 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
-}
-}
-// entity 100
-{
-"classname" "detail"
-// brush 0
-{
-( -3770 -500 147 ) ( -3770 -84 147 ) ( -3770 -84 146 ) common/nodraw -20 7 0.00 1 1 536870912 2224 0 
-( -3797 36 177 ) ( -3797 -380 177 ) ( -3797 -380 176 ) common/nodraw -44 7 0.00 1 1 536870912 2224 0 
-( -3770 36 147 ) ( -3770 -380 147 ) ( -3797 -380 177 ) common/nodraw -44 7 0.00 1 1 536870912 2224 0 
-( -3801 446 175 ) ( -3802 446 175 ) ( -3780 446 149 ) mohcommon/barbwire 70 -3 -180.00 1 -0.350006 204800 35328 0 
-( -3770 -380 146 ) ( -3770 36 146 ) ( -3797 36 176 ) mohcommon/barbwire -87 -21 0.00 0.399902 0.300018 204800 35328 0 
-( -3770 -208 146 ) ( -3797 -235 146 ) ( -3784 -222 177 ) mohcommon/barbwire -105 -3 0.00 1 0.350006 204800 35328 0 
-}
-}
-// entity 101
-{
-"classname" "detail"
-// brush 0
-{
-( -3776 -180 -52 ) ( -3776 -208 -52 ) ( -3768 -208 -52 ) common/nodraw -22 -4 90.00 1 1 536870912 2224 0 
-( -3768 -196 132 ) ( -3776 -196 132 ) ( -3776 -168 132 ) common/nodraw -22 -4 90.00 1 1 536870912 2224 0 
-( -3766 -200 180 ) ( -3766 -172 180 ) ( -3766 -172 148 ) common/nodraw -20 7 0.00 1 1 536870912 2224 0 
-( -3772 118 180 ) ( -3780 118 180 ) ( -3780 118 148 ) common/nodraw 4 5 -180.00 1 -1 536870912 2224 0 
-( -3770 -172 180 ) ( -3770 -200 180 ) ( -3770 -200 148 ) mohcommon/secfence 186 179 -180.00 0.625000 -0.718750 204800 33312 0 
-( -3776 -204 180 ) ( -3768 -204 180 ) ( -3768 -204 148 ) common/nodraw 5 5 -180.00 1 -1 536870912 2224 0 
-}
-}
-// entity 102
-{
-"classname" "func_group"
-// brush 0
-{
-( -3766 118 148 ) ( -3798 118 180 ) ( -3798 122 180 ) das_boot/ironwall1 -128 128 0.00 0.250000 0.250000 0 32768 0 
-( -3766 118 148 ) ( -3774 118 148 ) ( -3798 118 176 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
-( -3798 118 176 ) ( -3774 118 148 ) ( -3774 122 148 ) das_boot/ironwall1 -64 -32 0.00 0.250000 0.250000 0 32768 0 
-( -3774 122 148 ) ( -3766 122 148 ) ( -3798 122 180 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
-( -3798 118 180 ) ( -3798 118 176 ) ( -3798 122 176 ) das_boot/ironwall1 -64 -32 0.00 0.250000 0.250000 0 32768 0 
-( -3774 118 148 ) ( -3766 118 148 ) ( -3766 122 148 ) common/nodraw 20 47 0.00 1 1 536870912 2224 0 +surfaceparm detail 
 }
 }
 // entity 103
@@ -12574,6 +12560,67 @@
 "classname" "func_group"
 // brush 0
 {
+( -3604 -236 180 ) ( -3608 -236 180 ) ( -3608 -204 148 ) das_boot/ironwall1 -128 128 0.00 0.250000 0.250000 0 32768 0 
+( -3604 -236 176 ) ( -3604 -236 180 ) ( -3604 -204 148 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
+( -3608 -236 176 ) ( -3604 -236 176 ) ( -3604 -212 148 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
+( -3608 -236 180 ) ( -3608 -236 176 ) ( -3608 -212 148 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
+( -3604 -236 176 ) ( -3608 -236 176 ) ( -3608 -236 180 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
+( -3608 -212 148 ) ( -3604 -212 148 ) ( -3604 -204 148 ) common/nodraw 32 48 -180.00 1 -1 536870912 2224 0 +surfaceparm detail 
+}
+// brush 1
+{
+( -3604 -212 136 ) ( -3604 -204 136 ) ( -3608 -204 136 ) common/nodraw 32 48 -180.00 1 -1 536870912 2224 0 +surfaceparm detail 
+( -3604 -204 148 ) ( -3604 -212 148 ) ( -3608 -212 148 ) common/nodraw 32 48 -180.00 1 -1 536870912 2224 0 +surfaceparm detail 
+( -3604 -204 136 ) ( -3604 -204 148 ) ( -3608 -204 148 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
+( -3608 -204 136 ) ( -3608 -204 148 ) ( -3608 -212 148 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
+( -3604 -212 148 ) ( -3604 -212 136 ) ( -3608 -212 136 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
+( -3604 -204 148 ) ( -3604 -204 136 ) ( -3604 -212 136 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
+}
+}
+// entity 104
+{
+"classname" "detail"
+// brush 0
+{
+( -3770 -500 147 ) ( -3770 -84 147 ) ( -3770 -84 146 ) common/nodraw -20 7 0.00 1 1 536870912 2224 0 
+( -3797 36 177 ) ( -3797 -380 177 ) ( -3797 -380 176 ) common/nodraw -44 7 0.00 1 1 536870912 2224 0 
+( -3770 36 147 ) ( -3770 -380 147 ) ( -3797 -380 177 ) common/nodraw -44 7 0.00 1 1 536870912 2224 0 
+( -3801 446 175 ) ( -3802 446 175 ) ( -3780 446 149 ) mohcommon/barbwire 70 -3 -180.00 1 -0.350006 204800 35328 0 
+( -3770 -380 146 ) ( -3770 36 146 ) ( -3797 36 176 ) mohcommon/barbwire -87 -21 0.00 0.399902 0.300018 204800 35328 0 
+( -3770 -208 146 ) ( -3797 -235 146 ) ( -3784 -222 177 ) mohcommon/barbwire -105 -3 0.00 1 0.350006 204800 35328 0 
+}
+}
+// entity 105
+{
+"classname" "detail"
+// brush 0
+{
+( -3776 -180 -52 ) ( -3776 -208 -52 ) ( -3768 -208 -52 ) common/nodraw -22 -4 90.00 1 1 536870912 2224 0 
+( -3768 -196 132 ) ( -3776 -196 132 ) ( -3776 -168 132 ) common/nodraw -22 -4 90.00 1 1 536870912 2224 0 
+( -3766 -200 180 ) ( -3766 -172 180 ) ( -3766 -172 148 ) common/nodraw -20 7 0.00 1 1 536870912 2224 0 
+( -3772 118 180 ) ( -3780 118 180 ) ( -3780 118 148 ) common/nodraw 4 5 -180.00 1 -1 536870912 2224 0 
+( -3770 -172 180 ) ( -3770 -200 180 ) ( -3770 -200 148 ) mohcommon/secfence 186 179 -180.00 0.625000 -0.718750 204800 33312 0 
+( -3776 -204 180 ) ( -3768 -204 180 ) ( -3768 -204 148 ) common/nodraw 5 5 -180.00 1 -1 536870912 2224 0 
+}
+}
+// entity 106
+{
+"classname" "func_group"
+// brush 0
+{
+( -3766 118 148 ) ( -3798 118 180 ) ( -3798 122 180 ) das_boot/ironwall1 -128 128 0.00 0.250000 0.250000 0 32768 0 
+( -3766 118 148 ) ( -3774 118 148 ) ( -3798 118 176 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
+( -3798 118 176 ) ( -3774 118 148 ) ( -3774 122 148 ) das_boot/ironwall1 -64 -32 0.00 0.250000 0.250000 0 32768 0 
+( -3774 122 148 ) ( -3766 122 148 ) ( -3798 122 180 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
+( -3798 118 180 ) ( -3798 118 176 ) ( -3798 122 176 ) das_boot/ironwall1 -64 -32 0.00 0.250000 0.250000 0 32768 0 
+( -3774 118 148 ) ( -3766 118 148 ) ( -3766 122 148 ) common/nodraw 20 47 0.00 1 1 536870912 2224 0 +surfaceparm detail 
+}
+}
+// entity 107
+{
+"classname" "func_group"
+// brush 0
+{
 ( -3798 -46 180 ) ( -3798 -42 180 ) ( -3766 -42 148 ) das_boot/ironwall1 -128 128 0.00 0.250000 0.250000 0 32768 0 
 ( -3798 -46 176 ) ( -3798 -46 180 ) ( -3766 -46 148 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
 ( -3798 -42 176 ) ( -3798 -46 176 ) ( -3774 -46 148 ) das_boot/ironwall1 -64 -32 0.00 0.250000 0.250000 0 32768 0 
@@ -12591,7 +12638,7 @@
 ( -3766 -46 148 ) ( -3766 -46 136 ) ( -3774 -46 136 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 104
+// entity 108
 {
 "classname" "func_group"
 // brush 0
@@ -12604,7 +12651,7 @@
 ( -3766 118 136 ) ( -3774 118 136 ) ( -3774 118 148 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 105
+// entity 109
 {
 "classname" "detail"
 // brush 0
@@ -12617,7 +12664,7 @@
 ( -3776 122 180 ) ( -3768 122 180 ) ( -3768 122 148 ) common/nodraw 4 5 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 106
+// entity 110
 {
 "classname" "func_group"
 // brush 0
@@ -12630,7 +12677,7 @@
 ( -3774 446 148 ) ( -3766 446 148 ) ( -3766 450 148 ) common/nodraw 20 47 0.00 1 1 536870912 2224 0 +surfaceparm detail 
 }
 }
-// entity 107
+// entity 111
 {
 "classname" "func_group"
 // brush 0
@@ -12652,7 +12699,7 @@
 ( -3766 282 148 ) ( -3766 282 136 ) ( -3774 282 136 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 108
+// entity 112
 {
 "classname" "func_group"
 // brush 0
@@ -12665,7 +12712,7 @@
 ( -3766 446 136 ) ( -3774 446 136 ) ( -3774 446 148 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 109
+// entity 113
 {
 "classname" "func_group"
 // brush 0
@@ -12678,7 +12725,7 @@
 ( -3766 -206 148 ) ( -3766 -206 136 ) ( -3772 -212 136 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 110
+// entity 114
 {
 "classname" "func_group"
 // brush 0
@@ -12694,7 +12741,7 @@
 ( -3766 -212 148 ) ( -3798 -225 163 ) ( -3766 -238 178 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 111
+// entity 115
 {
 "classname" "detail"
 // brush 0
@@ -12707,7 +12754,7 @@
 ( -3396 -222 177 ) ( -3410 -208 146 ) ( -3383 -235 146 ) mohcommon/barbwire 2 -1 -180.00 1 -0.350006 204800 35328 0 
 }
 }
-// entity 112
+// entity 116
 {
 "classname" "detail"
 // brush 0
@@ -12720,7 +12767,7 @@
 ( -3604 -208 148 ) ( -3604 -208 180 ) ( -3604 -216 180 ) common/nodraw 48 4 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 113
+// entity 117
 {
 "classname" "detail"
 // brush 0
@@ -12733,7 +12780,7 @@
 ( -3396 -222 177 ) ( -3383 -235 146 ) ( -3410 -208 146 ) mohcommon/barbwire -105 -3 0.00 1 0.350006 204800 35328 0 
 }
 }
-// entity 114
+// entity 118
 {
 "classname" "detail"
 // brush 0
@@ -12746,7 +12793,7 @@
 ( -3412 -204 148 ) ( -3412 -204 180 ) ( -3404 -204 180 ) common/nodraw 25 4 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 115
+// entity 119
 {
 "classname" "func_group"
 // brush 0
@@ -12759,7 +12806,7 @@
 ( -3414 122 148 ) ( -3414 118 148 ) ( -3406 118 148 ) common/nodraw 0 47 0.00 1 1 536870912 2224 0 +surfaceparm detail 
 }
 }
-// entity 116
+// entity 120
 {
 "classname" "func_group"
 // brush 0
@@ -12781,7 +12828,7 @@
 ( -3406 -46 136 ) ( -3414 -46 136 ) ( -3414 -46 148 ) das_boot/ironwall1 48 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 117
+// entity 121
 {
 "classname" "func_group"
 // brush 0
@@ -12794,7 +12841,7 @@
 ( -3406 118 148 ) ( -3406 118 136 ) ( -3414 118 136 ) das_boot/ironwall1 48 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 118
+// entity 122
 {
 "classname" "detail"
 // brush 0
@@ -12807,7 +12854,7 @@
 ( -3412 122 148 ) ( -3412 122 180 ) ( -3404 122 180 ) common/nodraw 24 4 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 119
+// entity 123
 {
 "classname" "func_group"
 // brush 0
@@ -12820,7 +12867,7 @@
 ( -3414 450 148 ) ( -3414 446 148 ) ( -3406 446 148 ) common/nodraw 0 47 0.00 1 1 536870912 2224 0 +surfaceparm detail 
 }
 }
-// entity 120
+// entity 124
 {
 "classname" "func_group"
 // brush 0
@@ -12842,7 +12889,7 @@
 ( -3406 282 136 ) ( -3414 282 136 ) ( -3414 282 148 ) das_boot/ironwall1 48 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 121
+// entity 125
 {
 "classname" "func_group"
 // brush 0
@@ -12855,7 +12902,7 @@
 ( -3406 446 148 ) ( -3406 446 136 ) ( -3414 446 136 ) das_boot/ironwall1 48 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 122
+// entity 126
 {
 "classname" "func_group"
 // brush 0
@@ -12868,7 +12915,7 @@
 ( -3408 -212 136 ) ( -3414 -206 136 ) ( -3414 -206 148 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 123
+// entity 127
 {
 "classname" "func_group"
 // brush 0
@@ -12884,7 +12931,7 @@
 ( -3414 -238 178 ) ( -3382 -225 163 ) ( -3414 -212 148 ) das_boot/ironwall1 48 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 124
+// entity 128
 {
 "classname" "func_group"
 // brush 0
@@ -12897,7 +12944,7 @@
 ( -3604 -204 60 ) ( -3604 -204 48 ) ( -3604 -212 48 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 125
+// entity 129
 {
 "classname" "detail"
 // brush 0
@@ -12910,7 +12957,7 @@
 ( -3797 -235 146 ) ( -3770 -208 146 ) ( -3784 -222 177 ) mohcommon/barbwire 2 -2 -180.00 1 -0.350006 204800 35328 0 
 }
 }
-// entity 126
+// entity 130
 {
 "classname" "detail"
 // brush 0
@@ -12923,7 +12970,7 @@
 ( -3606 -212 180 ) ( -3606 -204 180 ) ( -3606 -204 148 ) common/nodraw 48 4 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 127
+// entity 131
 {
 "classname" "func_group"
 // brush 0
@@ -12945,7 +12992,7 @@
 ( -3604 -204 148 ) ( -3604 -204 136 ) ( -3604 -212 136 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 128
+// entity 132
 {
 "classname" "detail"
 // brush 0
@@ -12958,7 +13005,7 @@
 ( -3770 -208 146 ) ( -3797 -235 146 ) ( -3784 -222 177 ) mohcommon/barbwire -105 -3 0.00 1 0.350006 204800 35328 0 
 }
 }
-// entity 129
+// entity 133
 {
 "classname" "detail"
 // brush 0
@@ -12971,7 +13018,7 @@
 ( -3776 -204 180 ) ( -3768 -204 180 ) ( -3768 -204 148 ) common/nodraw 5 5 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 130
+// entity 134
 {
 "classname" "func_group"
 // brush 0
@@ -12984,7 +13031,7 @@
 ( -3774 118 148 ) ( -3766 118 148 ) ( -3766 122 148 ) common/nodraw 20 47 0.00 1 1 536870912 2224 0 +surfaceparm detail 
 }
 }
-// entity 131
+// entity 135
 {
 "classname" "func_group"
 // brush 0
@@ -13006,7 +13053,7 @@
 ( -3766 -46 148 ) ( -3766 -46 136 ) ( -3774 -46 136 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 132
+// entity 136
 {
 "classname" "func_group"
 // brush 0
@@ -13019,7 +13066,7 @@
 ( -3766 118 136 ) ( -3774 118 136 ) ( -3774 118 148 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 133
+// entity 137
 {
 "classname" "detail"
 // brush 0
@@ -13032,7 +13079,7 @@
 ( -3776 122 180 ) ( -3768 122 180 ) ( -3768 122 148 ) common/nodraw 4 5 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 134
+// entity 138
 {
 "classname" "func_group"
 // brush 0
@@ -13045,7 +13092,7 @@
 ( -3774 446 148 ) ( -3766 446 148 ) ( -3766 450 148 ) common/nodraw 20 47 0.00 1 1 536870912 2224 0 +surfaceparm detail 
 }
 }
-// entity 135
+// entity 139
 {
 "classname" "func_group"
 // brush 0
@@ -13067,7 +13114,7 @@
 ( -3766 282 148 ) ( -3766 282 136 ) ( -3774 282 136 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 136
+// entity 140
 {
 "classname" "func_group"
 // brush 0
@@ -13080,7 +13127,7 @@
 ( -3766 446 136 ) ( -3774 446 136 ) ( -3774 446 148 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 137
+// entity 141
 {
 "classname" "func_group"
 // brush 0
@@ -13093,7 +13140,7 @@
 ( -3766 -206 148 ) ( -3766 -206 136 ) ( -3772 -212 136 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 138
+// entity 142
 {
 "classname" "func_group"
 // brush 0
@@ -13109,7 +13156,7 @@
 ( -3766 -212 148 ) ( -3798 -225 163 ) ( -3766 -238 178 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 139
+// entity 143
 {
 "classname" "detail"
 // brush 0
@@ -13122,7 +13169,7 @@
 ( -3396 -222 177 ) ( -3410 -208 146 ) ( -3383 -235 146 ) mohcommon/barbwire 2 -1 -180.00 1 -0.350006 204800 35328 0 
 }
 }
-// entity 140
+// entity 144
 {
 "classname" "detail"
 // brush 0
@@ -13135,7 +13182,7 @@
 ( -3604 -208 148 ) ( -3604 -208 180 ) ( -3604 -216 180 ) common/nodraw 48 4 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 141
+// entity 145
 {
 "classname" "detail"
 // brush 0
@@ -13148,7 +13195,7 @@
 ( -3396 -222 177 ) ( -3383 -235 146 ) ( -3410 -208 146 ) mohcommon/barbwire -105 -3 0.00 1 0.350006 204800 35328 0 
 }
 }
-// entity 142
+// entity 146
 {
 "classname" "detail"
 // brush 0
@@ -13161,7 +13208,7 @@
 ( -3412 -204 148 ) ( -3412 -204 180 ) ( -3404 -204 180 ) common/nodraw 25 4 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 143
+// entity 147
 {
 "classname" "func_group"
 // brush 0
@@ -13174,7 +13221,7 @@
 ( -3414 122 148 ) ( -3414 118 148 ) ( -3406 118 148 ) common/nodraw 0 47 0.00 1 1 536870912 2224 0 +surfaceparm detail 
 }
 }
-// entity 144
+// entity 148
 {
 "classname" "func_group"
 // brush 0
@@ -13196,7 +13243,7 @@
 ( -3406 -46 136 ) ( -3414 -46 136 ) ( -3414 -46 148 ) das_boot/ironwall1 48 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 145
+// entity 149
 {
 "classname" "func_group"
 // brush 0
@@ -13209,7 +13256,7 @@
 ( -3406 118 148 ) ( -3406 118 136 ) ( -3414 118 136 ) das_boot/ironwall1 48 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 146
+// entity 150
 {
 "classname" "detail"
 // brush 0
@@ -13222,7 +13269,7 @@
 ( -3412 122 148 ) ( -3412 122 180 ) ( -3404 122 180 ) common/nodraw 24 4 -180.00 1 -1 536870912 2224 0 
 }
 }
-// entity 147
+// entity 151
 {
 "classname" "func_group"
 // brush 0
@@ -13235,7 +13282,7 @@
 ( -3414 450 148 ) ( -3414 446 148 ) ( -3406 446 148 ) common/nodraw 0 47 0.00 1 1 536870912 2224 0 +surfaceparm detail 
 }
 }
-// entity 148
+// entity 152
 {
 "classname" "func_group"
 // brush 0
@@ -13257,7 +13304,7 @@
 ( -3406 282 136 ) ( -3414 282 136 ) ( -3414 282 148 ) das_boot/ironwall1 48 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 149
+// entity 153
 {
 "classname" "func_group"
 // brush 0
@@ -13270,7 +13317,7 @@
 ( -3406 446 148 ) ( -3406 446 136 ) ( -3414 446 136 ) das_boot/ironwall1 48 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 150
+// entity 154
 {
 "classname" "func_group"
 // brush 0
@@ -13283,7 +13330,7 @@
 ( -3408 -212 136 ) ( -3414 -206 136 ) ( -3414 -206 148 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 151
+// entity 155
 {
 "classname" "func_group"
 // brush 0
@@ -13299,7 +13346,7 @@
 ( -3414 -238 178 ) ( -3382 -225 163 ) ( -3414 -212 148 ) das_boot/ironwall1 48 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 152
+// entity 156
 {
 "classname" "func_group"
 // brush 0
@@ -13312,7 +13359,7 @@
 ( -3604 -204 60 ) ( -3604 -204 48 ) ( -3604 -212 48 ) das_boot/ironwall1 -128 -32 0.00 0.250000 0.250000 0 32768 0 
 }
 }
-// entity 153
+// entity 157
 {
 "classname" "detail"
 // brush 0
@@ -13325,7 +13372,7 @@
 ( -2243 892 176 ) ( -2243 892 177 ) ( -2270 892 147 ) mohcommon/barbwire 25 -1 -180.00 1 -0.350006 204800 35328 0 
 }
 }
-// entity 154
+// entity 158
 {
 "classname" "detail"
 // brush 0
@@ -13338,7 +13385,7 @@
 ( -2266 892 180 ) ( -2274 892 180 ) ( -2274 892 148 ) common/nodraw -33 7 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 155
+// entity 159
 {
 "classname" "func_group"
 // brush 0
@@ -13351,7 +13398,7 @@
 ( -2268 570 148 ) ( -2276 570 148 ) ( -2276 566 148 ) common/nodraw -5 0 -180.00 1 1 536870912 2224 0 +surfaceparm detail 
 }
 }
-// entity 156
+// entity 160
 {
 "classname" "func_group"
 // brush 0
@@ -13373,7 +13420,7 @@
 ( -2276 734 148 ) ( -2276 734 136 ) ( -2268 734 136 ) das_boot/ironwall1 24 -30 -180.00 0.250000 -0.250001 0 32768 0 
 }
 }
-// entity 157
+// entity 161
 {
 "classname" "func_group"
 // brush 0
@@ -13386,7 +13433,7 @@
 ( -2276 570 136 ) ( -2268 570 136 ) ( -2268 570 148 ) das_boot/ironwall1 24 -30 -180.00 0.250000 -0.250001 0 32768 0 
 }
 }
-// entity 158
+// entity 162
 {
 "classname" "detail"
 // brush 0
@@ -13399,7 +13446,7 @@
 ( -2266 566 180 ) ( -2274 566 180 ) ( -2274 566 148 ) common/nodraw -34 7 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 159
+// entity 163
 {
 "classname" "func_group"
 // brush 0
@@ -13412,7 +13459,7 @@
 ( -2268 242 148 ) ( -2276 242 148 ) ( -2276 238 148 ) common/nodraw -5 0 -180.00 1 1 536870912 2224 0 +surfaceparm detail 
 }
 }
-// entity 160
+// entity 164
 {
 "classname" "func_group"
 // brush 0
@@ -13434,7 +13481,7 @@
 ( -2276 406 148 ) ( -2276 406 136 ) ( -2268 406 136 ) das_boot/ironwall1 24 -30 -180.00 0.250000 -0.250001 0 32768 0 
 }
 }
-// entity 161
+// entity 165
 {
 "classname" "func_group"
 // brush 0
@@ -13447,7 +13494,7 @@
 ( -2276 242 136 ) ( -2268 242 136 ) ( -2268 242 148 ) das_boot/ironwall1 24 -30 -180.00 0.250000 -0.250001 0 32768 0 
 }
 }
-// entity 162
+// entity 166
 {
 "classname" "func_group"
 // brush 0
@@ -13469,7 +13516,7 @@
 ( -2276 80 148 ) ( -2276 80 136 ) ( -2268 80 136 ) das_boot/ironwall1 24 -30 -180.00 0.250000 -0.250001 0 32768 0 
 }
 }
-// entity 163
+// entity 167
 {
 "classname" "func_group"
 // brush 0
@@ -13482,7 +13529,7 @@
 ( -2268 896 148 ) ( -2276 896 148 ) ( -2276 892 148 ) common/nodraw -5 -4 -180.00 1 1 536870912 2224 0 +surfaceparm detail 
 }
 }
-// entity 164
+// entity 168
 {
 "classname" "func_group"
 // brush 0
@@ -13495,7 +13542,7 @@
 ( -2276 896 136 ) ( -2268 896 136 ) ( -2268 896 148 ) das_boot/ironwall1 24 -30 -180.00 0.250000 -0.250001 0 32768 0 
 }
 }
-// entity 165
+// entity 169
 {
 "classname" "detail"
 // brush 0
@@ -13508,7 +13555,7 @@
 ( -2247 -32 176 ) ( -2247 -32 177 ) ( -2274 -32 147 ) mohcommon/barbwire 25 -1 -180.00 1 -0.350006 204800 35328 0 
 }
 }
-// entity 166
+// entity 170
 {
 "classname" "detail"
 // brush 0
@@ -13521,7 +13568,7 @@
 ( -2259 -32 180 ) ( -2267 -32 180 ) ( -2267 -32 148 ) common/nodraw -34 7 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 167
+// entity 171
 {
 "classname" "func_group"
 // brush 0
@@ -13534,7 +13581,7 @@
 ( -2268 -356 148 ) ( -2276 -356 148 ) ( -2276 -360 148 ) mohtest/slatewldrty1 25 64 0.00 0.083008 0.083008 0 0 0 +surfaceparm detail 
 }
 }
-// entity 168
+// entity 172
 {
 "classname" "func_group"
 // brush 0
@@ -13547,7 +13594,7 @@
 ( -2276 -356 136 ) ( -2268 -356 136 ) ( -2268 -356 148 ) das_boot/ironwall1 24 -30 -180.00 0.250000 -0.250001 0 32768 0 
 }
 }
-// entity 169
+// entity 173
 {
 "classname" "func_group"
 // brush 0
@@ -13569,7 +13616,7 @@
 ( -2276 -192 148 ) ( -2276 -192 136 ) ( -2268 -192 136 ) das_boot/ironwall1 24 -30 -180.00 0.250000 -0.250001 0 32768 0 
 }
 }
-// entity 170
+// entity 174
 {
 "classname" "detail"
 // brush 0
@@ -13582,7 +13629,7 @@
 ( -2266 238 180 ) ( -2274 238 180 ) ( -2274 238 148 ) common/nodraw -34 7 0.00 1 1 536870912 2224 0 
 }
 }
-// entity 171
+// entity 175
 {
 "classname" "func_group"
 // brush 0
@@ -13604,46 +13651,10 @@
 ( -2276 -28 148 ) ( -2276 -28 136 ) ( -2268 -28 136 ) das_boot/ironwall1 24 -30 -180.00 0.250000 -0.250001 0 32768 0 
 }
 }
-// entity 172
-{
-"angle" "90"
-"origin" "-2146.40 971.60 -59.20"
-"testanim" "idle"
-"model" "static//tree_regularpalm.tik"
-"scale" "1.60"
-"classname" "static_natural_tree_regularpalm"
-}
-// entity 173
-{
-"classname" "static_natural_tree_regularpalm"
-"scale" "1.60"
-"model" "static//tree_regularpalm.tik"
-"testanim" "idle"
-"origin" "-1582.40 999.60 -59.20"
-"angle" "180"
-}
-// entity 174
-{
-"angle" "135"
-"origin" "-2150.40 2705.60 -67.20"
-"testanim" "idle"
-"model" "static//tree_regularpalm.tik"
-"scale" "1.60"
-"classname" "static_natural_tree_regularpalm"
-}
-// entity 175
-{
-"angle" "90"
-"origin" "-2538.40 2619.60 -59.20"
-"testanim" "idle"
-"model" "static//tree_regularpalm.tik"
-"scale" "1.60"
-"classname" "static_natural_tree_regularpalm"
-}
 // entity 176
 {
 "angle" "90"
-"origin" "-4634.40 5403.60 -59.20"
+"origin" "-2146.40 971.60 -59.20"
 "testanim" "idle"
 "model" "static//tree_regularpalm.tik"
 "scale" "1.60"
@@ -13655,10 +13666,46 @@
 "scale" "1.60"
 "model" "static//tree_regularpalm.tik"
 "testanim" "idle"
-"origin" "-4070.40 5399.60 -59.20"
+"origin" "-1582.40 999.60 -59.20"
 "angle" "180"
 }
 // entity 178
+{
+"angle" "135"
+"origin" "-2150.40 2705.60 -67.20"
+"testanim" "idle"
+"model" "static//tree_regularpalm.tik"
+"scale" "1.60"
+"classname" "static_natural_tree_regularpalm"
+}
+// entity 179
+{
+"angle" "90"
+"origin" "-2538.40 2619.60 -59.20"
+"testanim" "idle"
+"model" "static//tree_regularpalm.tik"
+"scale" "1.60"
+"classname" "static_natural_tree_regularpalm"
+}
+// entity 180
+{
+"angle" "90"
+"origin" "-4634.40 5403.60 -59.20"
+"testanim" "idle"
+"model" "static//tree_regularpalm.tik"
+"scale" "1.60"
+"classname" "static_natural_tree_regularpalm"
+}
+// entity 181
+{
+"classname" "static_natural_tree_regularpalm"
+"scale" "1.60"
+"model" "static//tree_regularpalm.tik"
+"testanim" "idle"
+"origin" "-4070.40 5399.60 -59.20"
+"angle" "180"
+}
+// entity 182
 {
 "classname" "static_natural_tree_regularpalm"
 "scale" "1.60"
@@ -13667,7 +13714,7 @@
 "origin" "-4254.40 2649.60 -75.20"
 "angle" "135"
 }
-// entity 179
+// entity 183
 {
 "angle" "225"
 "origin" "-4847.40 2638.60 -67.20"
@@ -13676,7 +13723,7 @@
 "scale" "1.60"
 "classname" "static_natural_tree_regularpalm"
 }
-// entity 180
+// entity 184
 {
 "classname" "vis_leafgroup"
 // brush 0
@@ -13689,7 +13736,7 @@
 ( -5208 7104 968 ) ( -5208 6216 968 ) ( -5208 6216 -384 ) common/vis 8 0 0.00 1 1 268435456 2448 0 
 }
 }
-// entity 181
+// entity 185
 {
 "classname" "vis_leafgroup"
 // brush 0
@@ -13702,7 +13749,7 @@
 ( -5592 5880 968 ) ( -5592 4992 968 ) ( -5592 4992 -384 ) common/vis 16 0 0.00 1 1 268435456 2448 0 
 }
 }
-// entity 182
+// entity 186
 {
 "classname" "vis_leafgroup"
 // brush 0
@@ -13715,7 +13762,7 @@
 ( -5168 3912 968 ) ( -5168 3024 968 ) ( -5168 3024 -384 ) common/vis 16 0 0.00 1 1 268435456 2448 0 
 }
 }
-// entity 183
+// entity 187
 {
 "classname" "vis_leafgroup"
 // brush 0
@@ -13728,7 +13775,7 @@
 ( -5584 3096 968 ) ( -5584 2208 968 ) ( -5584 2208 -384 ) common/vis 0 0 0.00 1 1 268435456 2448 0 
 }
 }
-// entity 184
+// entity 188
 {
 "classname" "vis_leafgroup"
 // brush 0
@@ -13741,7 +13788,7 @@
 ( -2608 3520 968 ) ( -2608 2632 968 ) ( -2608 2632 -384 ) common/vis 0 0 0.00 1 1 268435456 2448 0 
 }
 }
-// entity 185
+// entity 189
 {
 "classname" "vis_leafgroup"
 // brush 0
@@ -13754,7 +13801,7 @@
 ( -2448 1648 968 ) ( -2448 760 968 ) ( -2448 760 -384 ) common/vis 16 0 0.00 1 1 268435456 2448 0 
 }
 }
-// entity 186
+// entity 190
 {
 "classname" "vis_leafgroup"
 // brush 0
@@ -13767,7 +13814,7 @@
 ( -3864 816 968 ) ( -3864 -72 968 ) ( -3864 -72 -384 ) common/vis 32 0 0.00 1 1 268435456 2448 0 
 }
 }
-// entity 187
+// entity 191
 {
 "classname" "vis_leafgroup"
 // brush 0
