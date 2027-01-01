@@ -68,6 +68,6 @@ Numéros : évitez les #set 100 à 103, déjà utilisés par le planesflyby de votre a
 */
 
 endlevel:
-	waitthread global/objectives.scr::add_objectives 1 3 "[localized_mohu_m2l4_1]" $endlevel.origin
+	waitthread global/objectives.scr::add_objectives 3 3 "[localized_mohu_m2l4_1]" $endlevel.origin
 	exec global/missioncomplete.scr test_MOHU_M4L1 1
 end
